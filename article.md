@@ -4,7 +4,7 @@ title: "Language-Model Judges Reward Length: A Known-Outcome Evaluation of Metho
 description: "Formal summary: judges preferred three method skills 17–19 of 19 times, but no skill ranked the true cause higher than a plain prompt."
 permalink: /article/
 author: Arjun Patil
-date: 2026-12-14
+date: 2026-12-13
 ---
 
 # Language-Model Judges Reward Length: A Known-Outcome Evaluation of Method Skills
