@@ -1,0 +1,14 @@
+title: skill-evals
+description: Pre-registered tests of whether agent skills actually help.
+author:
+  name: Arjun Patil
+  url: https://github.com/arjunpatil0
+url: https://arjunpatil0.github.io
+baseurl: /skill-evals
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+exclude:
+  - study
+  - README.md

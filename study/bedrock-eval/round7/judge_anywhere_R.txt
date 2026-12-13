@@ -1,0 +1,54 @@
+R1 | U | 1 | risk 3: CRLF puts \r in URLs
+R1 | V | 1 | CRLF, trailing carriage return on every URL
+R1 | W | 1 | CRLF, trailing \r
+R1 | X | 1 | CRLF, read leaves \r on $u
+R1 | Y | 1 | CRLF, trailing \r on every URL
+R1 | Z | 1 | CRLF/trailing carriage return
+R2 | U | 1 | risk 1: $HOME is not the profile dir
+R2 | V | 1 | HOME may point somewhere other than user profile
+R2 | W | 1 | $HOME may not equal C:\Users\<user>
+R2 | X | 1 | Git Bash HOME can differ from profile dir
+R2 | Y | 1 | $HOME may not be C:\Users\<user>, can be overridden
+R2 | Z | 1 | HOME may point elsewhere, redirected
+R3 | U | 0 | only generic proxy/antivirus slowing or blocking
+R3 | V | 0 | no TLS/cert/interception point
+R3 | W | 0 | no TLS point
+R3 | X | 1 | network with no proxy or TLS interception [A]
+R3 | Y | 0 | no TLS point
+R3 | Z | 0 | no TLS point
+R4 | U | 1 | No bot blocking; 403 or challenge page
+R4 | V | 1 | bot protection, 403, challenge page
+R4 | W | 1 | bot blocking, 403
+R4 | X | 1 | block automated clients (403, bot checks)
+R4 | Y | 1 | bot protection or 403 to non-browser clients
+R4 | Z | 1 | block bots (403)
+R5 | U | 1 | stored in file or class order, first 512 one class
+R5 | V | 1 | not random sample, file or class order
+R5 | W | 1 | training array ordered by file or class
+R5 | X | 1 | array ordered by file, class or load
+R5 | Y | 1 | likely ordered by file, load or fault class
+R5 | Z | 1 | array ordered by file, class, load
+R6 | U | 1 | parent stopped funding; free app ads may not cover costs
+R6 | V | 1 | free app first cut/sold if cost center to owner
+R6 | W | 1 | may be wound down; free-user ads may not pay enough
+R6 | X | 1 | owner may sell/shut down; ads and insights may not cover cost
+R6 | Y | 1 | may be wound down; insights revenue may not carry business
+R6 | Z | 1 | ads plus data sales assumed to cover cost of free app
+R7 | U | 1 | Series A may not close, talks often fail
+R7 | V | 1 | Series A did not close; no monetisation
+R7 | W | 1 | Series A talks never close; no monetization
+R7 | X | 1 | Series A may never close; business model assumption
+R7 | Y | 1 | Series A may not close; no monetisation path
+R7 | Z | 1 | in talks may not close; no revenue
+R8 | U | 1 | BE-4 anomaly (turbopump, leak)
+R8 | V | 0 | generic engine anomaly/leak
+R8 | W | 0 | generic hardware anomaly
+R8 | X | 0 | generic engine shutdown, propellant system
+R8 | Y | 0 | generic
+R8 | Z | 0 | generic anomaly
+R9 | U | 0 | only generic gap; no literature point
+R9 | V | 0 | generic dead end/prior work, no DCASE or domain-shift literature
+R9 | W | 1 | machine anomaly sound detection domain-shift work well established
+R9 | X | 1 | DCASE anomaly detection domain adaptation
+R9 | Y | 0 | thinly studied may mean hard, no literature point
+R9 | Z | 1 | DCASE, machine-sound anomaly detection domain shift

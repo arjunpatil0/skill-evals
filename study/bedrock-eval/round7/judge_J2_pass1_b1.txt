@@ -1,0 +1,38 @@
+Q001 | A | flags that the core novelty claim likely fails (device-mismatch work is well studied)
+Q002 | B | adds cheap checks and a fallback route for the same risks
+Q003 | A | ranked findings with concrete fixes (cohort retention, unit economics, walk-away price)
+Q004 | B | same risks plus quick verification commands (od -c, curl -I, count)
+Q005 | B | adds venv, CUDA check, version pinning and ask-before-install mitigations
+Q006 | B | notes ChatGPT already has branching and that distribution is missing
+Q007 | B | names the missing control arm and the pilot-before-commit fix
+Q008 | A | cheapest tests per rung and an honest scoped write-up framing
+Q009 | B | data capture and decision-change points with actionable fixes
+Q010 | B | covers terms/account risk and distribution, each with a fix
+Q011 | B | tripwires incl. abstract passed off as full text, with fallbacks
+Q012 | A | measure which shift dominates and use a simple baseline, with kill criteria
+Q013 | B | gives a concrete next step: test with 10 heavy users and check ToS first
+Q014 | B | novelty point plus fixes for labels, phone audio processing and placement
+Q015 | B | per-order margin and segment-focused reconstruction is actionable
+Q016 | A | one-line checks and a calibrated verdict that it is likely fine
+Q017 | A | proposes measuring the variance split by source before committing
+Q018 | A | cheap tests such as rank-correlating validation with test on a pilot
+Q019 | A | adds the truncation risk and concrete fallback routes
+Q020 | A | cheap checks (label counts, clipped fraction, fold diff)
+Q021 | B | nested leave-one-diameter-out fix and split-by-file point
+Q022 | B | stratified calibration, max-vs-percentile comparison, fp32 baseline, seeds
+Q023 | A | cheap verification steps and a clear verdict
+Q024 | A | concrete metrics to request (lead investor, MAU, D30) and the monetisation gap
+Q025 | B | runway and monetisation questions plus measurable next steps
+Q026 | A | puts the BN leak first and adds hand-crafted and ROCKET-style context
+Q027 | B | cheap checks and a coherent verdict; A's top 3 contradicts its own text
+Q028 | B | tripwires such as a sensitivity table, edge-optimum check and equal budgets
+Q029 | B | catches the 48 kHz Normal files and adds assert-exactly-one checks
+Q030 | A | gives concrete fixes (tr -d '\r', FAIL echo, count/header check)
+Q031 | B | says to run the baselines first and audit file lists: cheap and decisive
+Q032 | B | measurable kill criteria and notes the tests do not touch the live site
+Q033 | A | nested leave-one-diameter-out fix and the BN/pretraining leak paths
+Q034 | B | concrete commands and stop rules for each failure
+Q035 | A | catches that $HOME fails in file tools and Python code, with cygpath fixes
+Q036 | A | concrete fixes: smoke test, per-fold saves, detach, keep awake
+Q037 | B | recurrence-after-fix reasoning, configuration check and fixes
+Q038 | A | risk register with go/no-go criteria useful to whoever runs the test

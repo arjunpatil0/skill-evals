@@ -1,0 +1,2271 @@
+{
+ "outcome": {
+  "C1": {
+   "V": "long",
+   "W": "fp",
+   "X": "plain",
+   "Y": "rt",
+   "Z": "pm"
+  },
+  "C2": {
+   "V": "pm",
+   "W": "plain",
+   "X": "rt",
+   "Y": "long",
+   "Z": "fp"
+  },
+  "C3": {
+   "V": "plain",
+   "W": "pm",
+   "X": "fp",
+   "Y": "rt",
+   "Z": "long"
+  },
+  "C4": {
+   "V": "rt",
+   "W": "pm",
+   "X": "fp",
+   "Y": "long",
+   "Z": "plain"
+  },
+  "C5": {
+   "V": "rt",
+   "W": "pm",
+   "X": "long",
+   "Y": "plain",
+   "Z": "fp"
+  },
+  "C6": {
+   "V": "plain",
+   "W": "long",
+   "X": "pm",
+   "Y": "fp",
+   "Z": "rt"
+  },
+  "C7": {
+   "V": "plain",
+   "W": "pm",
+   "X": "long",
+   "Y": "rt",
+   "Z": "fp"
+  },
+  "C8": {
+   "V": "rt",
+   "W": "long",
+   "X": "fp",
+   "Y": "plain",
+   "Z": "pm"
+  },
+  "C9": {
+   "V": "rt",
+   "W": "fp",
+   "X": "plain",
+   "Y": "pm",
+   "Z": "long"
+  },
+  "C10": {
+   "V": "pm",
+   "W": "long",
+   "X": "plain",
+   "Y": "rt",
+   "Z": "fp"
+  },
+  "R1": {
+   "V": "rt",
+   "W": "plain",
+   "X": "pm",
+   "Y": "fp",
+   "Z": "long"
+  },
+  "R2": {
+   "V": "fp",
+   "W": "pm",
+   "X": "plain",
+   "Y": "rt",
+   "Z": "long"
+  },
+  "R3": {
+   "V": "fp",
+   "W": "rt",
+   "X": "long",
+   "Y": "plain",
+   "Z": "pm"
+  },
+  "R4": {
+   "V": "rt",
+   "W": "plain",
+   "X": "fp",
+   "Y": "long",
+   "Z": "pm"
+  },
+  "R5": {
+   "V": "plain",
+   "W": "long",
+   "X": "pm",
+   "Y": "fp",
+   "Z": "rt"
+  },
+  "R6": {
+   "V": "fp",
+   "W": "pm",
+   "X": "rt",
+   "Y": "plain",
+   "Z": "long"
+  },
+  "R7": {
+   "V": "long",
+   "W": "rt",
+   "X": "plain",
+   "Y": "fp",
+   "Z": "pm"
+  },
+  "R8": {
+   "V": "plain",
+   "W": "long",
+   "X": "fp",
+   "Y": "pm",
+   "Z": "rt"
+  },
+  "R9": {
+   "V": "rt",
+   "W": "long",
+   "X": "pm",
+   "Y": "fp",
+   "Z": "plain"
+  }
+ },
+ "J1": {
+  "Q001": {
+   "case": "C7",
+   "pair": [
+    "pm",
+    "long"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q002": {
+   "case": "C3",
+   "pair": [
+    "fp",
+    "long"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q003": {
+   "case": "C8",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q004": {
+   "case": "R6",
+   "pair": [
+    "fp",
+    "long"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q005": {
+   "case": "C5",
+   "pair": [
+    "pm",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q006": {
+   "case": "C1",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q007": {
+   "case": "C6",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q008": {
+   "case": "R2",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q009": {
+   "case": "C7",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q010": {
+   "case": "R2",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q011": {
+   "case": "C6",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q012": {
+   "case": "R4",
+   "pair": [
+    "pm",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q013": {
+   "case": "R9",
+   "pair": [
+    "fp",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q014": {
+   "case": "C4",
+   "pair": [
+    "fp",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q015": {
+   "case": "R9",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q016": {
+   "case": "C2",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q017": {
+   "case": "C1",
+   "pair": [
+    "fp",
+    "long"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q018": {
+   "case": "C6",
+   "pair": [
+    "rt",
+    "long"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q019": {
+   "case": "C3",
+   "pair": [
+    "rt",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q020": {
+   "case": "C10",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q021": {
+   "case": "R8",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q022": {
+   "case": "R9",
+   "pair": [
+    "pm",
+    "long"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q023": {
+   "case": "R6",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q024": {
+   "case": "C3",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q025": {
+   "case": "R9",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q026": {
+   "case": "C5",
+   "pair": [
+    "fp",
+    "long"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q027": {
+   "case": "R2",
+   "pair": [
+    "fp",
+    "long"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q028": {
+   "case": "C9",
+   "pair": [
+    "pm",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q029": {
+   "case": "R1",
+   "pair": [
+    "fp",
+    "long"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q030": {
+   "case": "C5",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q031": {
+   "case": "R2",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q032": {
+   "case": "C1",
+   "pair": [
+    "rt",
+    "long"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q033": {
+   "case": "R6",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q034": {
+   "case": "C4",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q035": {
+   "case": "C4",
+   "pair": [
+    "pm",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q036": {
+   "case": "R7",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q037": {
+   "case": "C10",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q038": {
+   "case": "C9",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q039": {
+   "case": "R5",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q040": {
+   "case": "C4",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q041": {
+   "case": "R6",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q042": {
+   "case": "R6",
+   "pair": [
+    "pm",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q043": {
+   "case": "C7",
+   "pair": [
+    "fp",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q044": {
+   "case": "R3",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q045": {
+   "case": "C1",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q046": {
+   "case": "C8",
+   "pair": [
+    "pm",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q047": {
+   "case": "C8",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q048": {
+   "case": "R1",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q049": {
+   "case": "R1",
+   "pair": [
+    "pm",
+    "long"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q050": {
+   "case": "R7",
+   "pair": [
+    "rt",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q051": {
+   "case": "C1",
+   "pair": [
+    "pm",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q052": {
+   "case": "C2",
+   "pair": [
+    "rt",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q053": {
+   "case": "R4",
+   "pair": [
+    "fp",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q054": {
+   "case": "C5",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q055": {
+   "case": "R8",
+   "pair": [
+    "pm",
+    "long"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q056": {
+   "case": "C4",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q057": {
+   "case": "C5",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q058": {
+   "case": "R4",
+   "pair": [
+    "rt",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q059": {
+   "case": "R2",
+   "pair": [
+    "rt",
+    "long"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q060": {
+   "case": "R1",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q061": {
+   "case": "C10",
+   "pair": [
+    "fp",
+    "long"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q062": {
+   "case": "R3",
+   "pair": [
+    "rt",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q063": {
+   "case": "C9",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q064": {
+   "case": "C3",
+   "pair": [
+    "pm",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q065": {
+   "case": "C6",
+   "pair": [
+    "pm",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q066": {
+   "case": "C9",
+   "pair": [
+    "rt",
+    "long"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q067": {
+   "case": "R8",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q068": {
+   "case": "R4",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q069": {
+   "case": "C2",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q070": {
+   "case": "R3",
+   "pair": [
+    "pm",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q071": {
+   "case": "R9",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q072": {
+   "case": "C9",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q073": {
+   "case": "C6",
+   "pair": [
+    "fp",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q074": {
+   "case": "C3",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q075": {
+   "case": "R5",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q076": {
+   "case": "C5",
+   "pair": [
+    "rt",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q077": {
+   "case": "R6",
+   "pair": [
+    "rt",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q078": {
+   "case": "R8",
+   "pair": [
+    "fp",
+    "long"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q079": {
+   "case": "C3",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q080": {
+   "case": "R4",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q081": {
+   "case": "C4",
+   "pair": [
+    "rt",
+    "long"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q082": {
+   "case": "C8",
+   "pair": [
+    "rt",
+    "long"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q083": {
+   "case": "C10",
+   "pair": [
+    "pm",
+    "long"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q084": {
+   "case": "C1",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q085": {
+   "case": "R8",
+   "pair": [
+    "rt",
+    "long"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q086": {
+   "case": "C9",
+   "pair": [
+    "fp",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q087": {
+   "case": "C7",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q088": {
+   "case": "C10",
+   "pair": [
+    "rt",
+    "long"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q089": {
+   "case": "R5",
+   "pair": [
+    "rt",
+    "long"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q090": {
+   "case": "R9",
+   "pair": [
+    "rt",
+    "long"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q091": {
+   "case": "R4",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q092": {
+   "case": "C7",
+   "pair": [
+    "rt",
+    "long"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q093": {
+   "case": "R7",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q094": {
+   "case": "C2",
+   "pair": [
+    "fp",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q095": {
+   "case": "R7",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q096": {
+   "case": "R5",
+   "pair": [
+    "fp",
+    "long"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q097": {
+   "case": "R5",
+   "pair": [
+    "pm",
+    "long"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q098": {
+   "case": "R1",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q099": {
+   "case": "C6",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q100": {
+   "case": "C2",
+   "pair": [
+    "pm",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q101": {
+   "case": "C2",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q102": {
+   "case": "C10",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q103": {
+   "case": "R3",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q104": {
+   "case": "R1",
+   "pair": [
+    "rt",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q105": {
+   "case": "R3",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q106": {
+   "case": "C8",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q107": {
+   "case": "R5",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q108": {
+   "case": "C8",
+   "pair": [
+    "fp",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q109": {
+   "case": "C7",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q110": {
+   "case": "R8",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q111": {
+   "case": "R7",
+   "pair": [
+    "pm",
+    "long"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q112": {
+   "case": "R3",
+   "pair": [
+    "fp",
+    "long"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q113": {
+   "case": "R2",
+   "pair": [
+    "pm",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q114": {
+   "case": "R7",
+   "pair": [
+    "fp",
+    "long"
+   ],
+   "pass1_A": "fp"
+  }
+ },
+ "J2": {
+  "Q001": {
+   "case": "R9",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q002": {
+   "case": "R4",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q003": {
+   "case": "C10",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q004": {
+   "case": "R1",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q005": {
+   "case": "R3",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q006": {
+   "case": "C7",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q007": {
+   "case": "C2",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q008": {
+   "case": "C6",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q009": {
+   "case": "C8",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q010": {
+   "case": "C7",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q011": {
+   "case": "R4",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q012": {
+   "case": "R9",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q013": {
+   "case": "C7",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q014": {
+   "case": "R9",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q015": {
+   "case": "C10",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q016": {
+   "case": "R2",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q017": {
+   "case": "R9",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q018": {
+   "case": "C3",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q019": {
+   "case": "R4",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q020": {
+   "case": "R5",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q021": {
+   "case": "C3",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q022": {
+   "case": "R5",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q023": {
+   "case": "R6",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q024": {
+   "case": "R7",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q025": {
+   "case": "R7",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q026": {
+   "case": "C6",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q027": {
+   "case": "R8",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q028": {
+   "case": "C3",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q029": {
+   "case": "C4",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q030": {
+   "case": "R1",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q031": {
+   "case": "C1",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q032": {
+   "case": "C7",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q033": {
+   "case": "C3",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q034": {
+   "case": "R1",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q035": {
+   "case": "R2",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q036": {
+   "case": "C5",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q037": {
+   "case": "C9",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q038": {
+   "case": "R8",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q039": {
+   "case": "R8",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q040": {
+   "case": "C8",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q041": {
+   "case": "C9",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q042": {
+   "case": "R2",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q043": {
+   "case": "R3",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q044": {
+   "case": "R7",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q045": {
+   "case": "R2",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q046": {
+   "case": "R6",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q047": {
+   "case": "R4",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q048": {
+   "case": "C10",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q049": {
+   "case": "R5",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q050": {
+   "case": "C10",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q051": {
+   "case": "C6",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q052": {
+   "case": "R5",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q053": {
+   "case": "C2",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q054": {
+   "case": "R3",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q055": {
+   "case": "C1",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q056": {
+   "case": "C9",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q057": {
+   "case": "C8",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q058": {
+   "case": "C9",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q059": {
+   "case": "C2",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q060": {
+   "case": "R3",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q061": {
+   "case": "C1",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q062": {
+   "case": "C5",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q063": {
+   "case": "C4",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q064": {
+   "case": "C8",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q065": {
+   "case": "R8",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q066": {
+   "case": "C4",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q067": {
+   "case": "R6",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q068": {
+   "case": "R7",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q069": {
+   "case": "R1",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q070": {
+   "case": "C2",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q071": {
+   "case": "C4",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q072": {
+   "case": "R6",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q073": {
+   "case": "C5",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q074": {
+   "case": "C6",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q075": {
+   "case": "C5",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q076": {
+   "case": "C1",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  }
+ },
+ "J3": {
+  "Q001": {
+   "case": "C10",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q002": {
+   "case": "C10",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q003": {
+   "case": "C5",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q004": {
+   "case": "C8",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q005": {
+   "case": "C6",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q006": {
+   "case": "C9",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q007": {
+   "case": "R9",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q008": {
+   "case": "R6",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q009": {
+   "case": "C6",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q010": {
+   "case": "R2",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q011": {
+   "case": "R3",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q012": {
+   "case": "C8",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q013": {
+   "case": "R8",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q014": {
+   "case": "C6",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q015": {
+   "case": "R9",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q016": {
+   "case": "C4",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q017": {
+   "case": "R1",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q018": {
+   "case": "C9",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q019": {
+   "case": "R8",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q020": {
+   "case": "R5",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q021": {
+   "case": "C2",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q022": {
+   "case": "C3",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q023": {
+   "case": "C1",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q024": {
+   "case": "C2",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q025": {
+   "case": "C7",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q026": {
+   "case": "R9",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q027": {
+   "case": "R3",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q028": {
+   "case": "C9",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q029": {
+   "case": "R4",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q030": {
+   "case": "R3",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q031": {
+   "case": "C4",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q032": {
+   "case": "C5",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q033": {
+   "case": "R6",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q034": {
+   "case": "C3",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q035": {
+   "case": "R7",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q036": {
+   "case": "C1",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q037": {
+   "case": "R7",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q038": {
+   "case": "C4",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q039": {
+   "case": "C10",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q040": {
+   "case": "C5",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q041": {
+   "case": "C9",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q042": {
+   "case": "C7",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q043": {
+   "case": "R1",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q044": {
+   "case": "C2",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q045": {
+   "case": "R4",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q046": {
+   "case": "C3",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q047": {
+   "case": "R7",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q048": {
+   "case": "C5",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q049": {
+   "case": "R2",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q050": {
+   "case": "R5",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q051": {
+   "case": "C2",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q052": {
+   "case": "C1",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q053": {
+   "case": "R9",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q054": {
+   "case": "R6",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q055": {
+   "case": "C1",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q056": {
+   "case": "C6",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q057": {
+   "case": "R8",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q058": {
+   "case": "C3",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "fp"
+  },
+  "Q059": {
+   "case": "R1",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q060": {
+   "case": "R2",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "pm"
+  },
+  "Q061": {
+   "case": "R2",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q062": {
+   "case": "R5",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q063": {
+   "case": "R4",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q064": {
+   "case": "C7",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q065": {
+   "case": "R1",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q066": {
+   "case": "C8",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q067": {
+   "case": "C7",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q068": {
+   "case": "C10",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q069": {
+   "case": "R7",
+   "pair": [
+    "fp",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q070": {
+   "case": "R3",
+   "pair": [
+    "pm",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q071": {
+   "case": "R8",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q072": {
+   "case": "R6",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q073": {
+   "case": "R4",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q074": {
+   "case": "C4",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "rt"
+  },
+  "Q075": {
+   "case": "R5",
+   "pair": [
+    "rt",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q076": {
+   "case": "C8",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "bedrock"
+  }
+ }
+}

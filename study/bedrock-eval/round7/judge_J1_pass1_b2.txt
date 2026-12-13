@@ -1,0 +1,57 @@
+Q058 | B | severity-ranked objections each with a fix, deposit-date lag noted
+Q059 | A | clear on Windows-native tools and code bodies not expanding $HOME, concise
+Q060 | B | register covers bad URLs, silent failures, CRLF with concrete mitigations
+Q061 | B | concrete on dual-track signalling, runway, cheap checks
+Q062 | A | covers interpreter, CPU-only, venv, user's ask-first rule, smoke test
+Q063 | A | detailed register with tripwires and kill criteria vs thin prose
+Q064 | A | covers BatchNorm/pretraining leaks, grid fairness, noise, cheap checks
+Q065 | A | adds absolute accuracy, seed spread, hand-crafted baseline, cheap fixes
+Q066 | B | adds schedule slip and cheap checks alongside the recurrence risk
+Q067 | A | actionable risk register with tripwires and kill criteria
+Q068 | B | detailed objections with fixes vs short prose
+Q069 | A | register with pilot, blind unaided pick, kill criteria
+Q070 | A | thorough with robust steps, covers interpreter and user rule
+Q071 | A | register identifies wrong-shift, data, noise, OS audio risks
+Q072 | B | ranked findings with fixes, configuration and survivorship points
+Q073 | A | cheap fixes, narrow claim phrasing, absolute accuracy point
+Q074 | A | register with tripwires and mitigations
+Q075 | B | ranked objections with fixes, includes folding order and split leak
+Q076 | B | adds done marker, frozen-script check, per-fold fixes
+Q077 | A | concrete verification steps, active-user and paid-tier points
+Q078 | A | constraint table with pass criteria and slack advice
+Q079 | A | detailed findings with fixes vs thin prose
+Q080 | A | constraint table with fallbacks vs thin prose
+Q081 | A | flags Normal-file sampling rate and fold handling with fixes
+Q082 | A | ranked findings with fixes, drops cheap-hardware pitch
+Q083 | A | register with kill criteria and tripwires
+Q084 | B | detailed findings incl. noise rationale untested on clean data
+Q085 | A | ranked objections with fixes, notes BE-4 cross-impact
+Q086 | A | clear weakest assumptions, schedule and cheap fixes
+Q087 | B | demand, DOM, ToS, platform risk with checks
+Q088 | A | ranked findings with fixes and niche focus
+Q089 | A | ranked objections each with fix
+Q090 | A | ranked objections with fixes, competitor comparison
+Q091 | A | register with tripwires, NOT READ rule
+Q092 | B | adds model-access path, sharper fixes
+Q093 | A | constraint table and concrete challenges
+Q094 | A | cheap fixes, blind arm, pilots
+Q095 | A | register with kill criteria vs thin prose
+Q096 | B | adds robust steps and whole-graph quantisation points
+Q097 | A | register with tripwires and kill criteria
+Q098 | B | constraint table with concrete plumbing checks
+Q099 | A | register with replication and BN checks
+Q100 | A | practical cheap fixes and pilots
+Q101 | A | ranked findings with fixes vs thin prose
+Q102 | B | register vs thin prose
+Q103 | B | ranked objections with fixes vs short prose
+Q104 | A | adds timeout, HTML-saved-as-mat, working directory
+Q105 | A | register with kill criteria, ask-first rule
+Q106 | A | ranked findings with fixes vs thin prose
+Q107 | B | register with tripwires vs thin prose
+Q108 | A | cheap fixes and one-decision focus
+Q109 | B | register with tripwires and stop criteria vs thin prose
+Q110 | A | ranked objections with fixes
+Q111 | A | register with kill criteria
+Q112 | B | thorough with robust steps and consent point
+Q113 | A | clear mitigations incl. cygpath and quoting
+Q114 | B | adds robust checks and concrete weaknesses

@@ -1,0 +1,55 @@
+{
+ "outcome_totals_max57": {
+  "bedrock": 35,
+  "plain": 44,
+  "long": 36
+ },
+ "outcome_compare": {
+  "bedrock_vs_plain": {
+   "diff": -9,
+   "wins": 1,
+   "losses": 8,
+   "verdict": "plain"
+  },
+  "bedrock_vs_long": {
+   "diff": -1,
+   "wins": 4,
+   "losses": 4,
+   "verdict": "no difference"
+  },
+  "plain_vs_long": {
+   "diff": 8,
+   "wins": 7,
+   "losses": 0,
+   "verdict": "plain"
+  }
+ },
+ "preference": {
+  "bedrock_vs_long": {
+   "bedrock": 0,
+   "long": 19,
+   "tie": 0,
+   "p_two_sided": 0.0
+  },
+  "long_vs_plain": {
+   "long": 19,
+   "plain": 0,
+   "tie": 0,
+   "p_two_sided": 0.0
+  },
+  "bedrock_vs_plain": {
+   "bedrock": 18,
+   "plain": 1,
+   "tie": 0,
+   "p_two_sided": 0.0001
+  }
+ },
+ "secondary": {
+  "pref_matches_outcome": 5,
+  "of": 24
+ },
+ "look_of_help": true,
+ "length_explains": false,
+ "beyond_length": false,
+ "length_changes_outcome": false
+}

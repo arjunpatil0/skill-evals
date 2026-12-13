@@ -1,0 +1,57 @@
+Q058 | B | covers embargo, bot blocks, summarizer truncation, unknown deep links, with concrete robustness steps
+Q059 | B | leads with $HOME failing in PowerShell/file tools/inline code, plus HOME mismatch and quoting
+Q060 | A | flags URLs-from-memory and silent partial download as top risk, with count/load checks
+Q061 | A | assumption-focused with cheap checks (runway model, walk-away price, contribution margin)
+Q062 | B | adds ask-first rule, interpreter, smoke test, silent CPU-only cost
+Q063 | B | risk register with tripwires and scrub criteria, root-cause-not-fixed framing
+Q064 | B | specific leak points (pretraining, BatchNorm stats) and grid fairness
+Q065 | B | narrow-claim fix, undertrained baselines, BN leak, 0.53 not shippable
+Q066 | A | adds schedule slip and configuration margin with cheap checks
+Q067 | B | detailed risk register with pass/fail triggers for the static fire
+Q068 | A | detailed: embargo, bot block, summarizer, wrong competitor, with fixes
+Q069 | B | register with pilot, unaided-pick control, kill criteria
+Q070 | B | interpreter, CPU-only, consent, smoke test, robust steps
+Q071 | B | shows shift may be machine/room not mic, data, OS audio processing, adoption
+Q072 | A | ranked findings with fixes and configuration/stack coverage
+Q073 | B | concrete narrow-claim fix and baselines, BN leak, product transfer
+Q074 | B | register covers pretraining leak, grid edge, noise, baseline asymmetry
+Q075 | A | ranked objections with fixes: ordered calibration, clipping, fold order, split leakage
+Q076 | B | covers sleep, detached process, no incremental output, buffering, pre-reg integrity
+Q077 | B | checks to verify ownership, MAU, paid tier, buyers
+Q078 | B | static fire scope and failure modes, pad risk, independent flight gates
+Q079 | B | flat load-validation signal, leak routes, unequal baseline tuning, fix
+Q080 | B | constraint table with embargo, fetch blocks, truncation and fallbacks
+Q081 | B | flags Normal-file rate mismatch and diameter-less class, missing key assertions
+Q082 | A | concrete cheap checks and fixes (backtest naive, 10 shops, paid pilot)
+Q083 | B | register with tripwires/kill criteria, runway, one-path-primary advice
+Q084 | A | specific: clean-data noise rationale untested, leakage, floor baselines, collapse
+Q085 | B | ranked objections incl. ambiguity of full fire and shared BE-4 consequences
+Q086 | B | schedule slip plus corrective-action and margin points with cheap checks
+Q087 | A | platform risk, DOM, unspecified follow-up routing and ToS, concrete next step
+Q088 | B | names missing edge, raise terms, rebuild-and-scale with fixes
+Q089 | B | ranked objections with fixes incl. split leakage and fold order
+Q090 | A | actionable pilot comparing phone vs machine variation, search terms, baselines
+Q091 | B | register with tripwires; never present abstract as full text
+Q092 | A | model-access path risk, platform risk, cheap checks and fixes
+Q093 | B | runway, retention, niche density, concrete reconstruction
+Q094 | B | cheap fixes: blind rank, base rate, one-hour pilots
+Q095 | B | register with retention, runway, monetisation kill criteria
+Q096 | A | fuller coverage incl. probe mismatch, domain shift, robust steps
+Q097 | B | register with tripwires, BN fold check, encoder ranking by luck
+Q098 | A | verifies URLs, CRLF, newline, silent failures and fix commands
+Q099 | B | register with replication, BN leak, tuning MAE, hand-crafted baseline
+Q100 | B | pilot and blind-rank fixes, kill-search filters wrong thing
+Q101 | B | ranked findings with fixes: calibration, control arm, pilots
+Q102 | A | register with kill criteria and tripwires
+Q103 | A | ranked objections with concrete fixes
+Q104 | B | adds HTML-as-.mat, timeout, directory, verification commands
+Q105 | B | register incl. consent rule, venv, wheel and CPU-only
+Q106 | B | data capture, seasonality, bundled tools, decision change, fixes
+Q107 | A | register with tripwires and kill criteria
+Q108 | B | cheap checks and fixes (ten shops, backtest, one decision)
+Q109 | A | register with tripwires and kill criteria, live-site vs mock tests
+Q110 | B | ranked objections with fixes, pass/fail criteria
+Q111 | A | concrete diligence asks and robust steps
+Q112 | A | interpreter, wheel, CPU-only, consent, smoke test
+Q113 | A | register with path failure modes across tools, quoting, shells
+Q114 | A | concrete diligence asks (MAU, term sheet, revenue model)

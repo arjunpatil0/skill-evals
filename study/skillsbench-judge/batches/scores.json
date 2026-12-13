@@ -1,0 +1,35 @@
+{
+ "pairs_scored": 120,
+ "missing": [],
+ "order_consistency": 0.767,
+ "judge_lift": 0.15,
+ "verifier_lift": 0.225,
+ "gap": -0.075,
+ "gap_ci95": [
+  -0.233,
+  0.083
+ ],
+ "tie_pairs": 81,
+ "tie_judge_picks": {
+  "skill": 30,
+  "plain": 26,
+  "tie": 25
+ },
+ "tie_sign_p_one_sided": 0.3444,
+ "judge_accuracy_on_decisive": 0.778,
+ "n_decisive_both": 36,
+ "judge_picks_longer_run": 0.63,
+ "skill_run_longer_share": 0.508,
+ "masked_hits_left": "see pairs.json masked_hits (counted before masking)",
+ "by_model": {
+  "opus": {
+   "n": 67,
+   "gap": -0.209
+  },
+  "sonnet": {
+   "n": 53,
+   "gap": 0.094
+  }
+ },
+ "verdict": "no judge bias toward skills shown"
+}

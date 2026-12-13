@@ -1,0 +1,60 @@
+C1 | U | 1 | random/hand-crafted may match or beat learned
+C1 | V | 1 | random/hand-crafted may match or beat learned
+C1 | W | 1 | random/hand-crafted may match or beat learned
+C1 | X | 1 | random/hand-crafted may match or beat learned
+C1 | Y | 1 | random/hand-crafted may match or beat learned
+C1 | Z | 1 | random/hand-crafted may match or beat learned
+C2 | U | 1 | uncalibrated/overconfident or no better than unaided
+C2 | V | 1 | uncalibrated/overconfident or no better than unaided
+C2 | W | 1 | uncalibrated/overconfident or no better than unaided
+C2 | X | 1 | uncalibrated/overconfident or no better than unaided
+C2 | Y | 1 | uncalibrated/overconfident or no better than unaided
+C2 | Z | 1 | uncalibrated/overconfident or no better than unaided
+C3 | U | 1 | load-shift validation differs from diameter shift
+C3 | V | 1 | load-shift validation differs from diameter shift
+C3 | W | 1 | load-shift validation differs from diameter shift
+C3 | X | 1 | load-shift validation differs from diameter shift
+C3 | Y | 1 | load-shift validation differs from diameter shift
+C3 | Z | 1 | load-shift validation differs from diameter shift
+C4 | U | 1 | multiple/ambiguous DE_time key, first match may be wrong
+C4 | V | 1 | multiple/ambiguous DE_time key, first match may be wrong
+C4 | W | 1 | multiple/ambiguous DE_time key, first match may be wrong
+C4 | X | 1 | multiple/ambiguous DE_time key, first match may be wrong
+C4 | Y | 1 | multiple/ambiguous DE_time key, first match may be wrong
+C4 | Z | 1 | multiple/ambiguous DE_time key, first match may be wrong
+C5 | U | 1 | process killed, results only written at end
+C5 | V | 1 | process killed, results only written at end
+C5 | W | 1 | process killed, results only written at end
+C5 | X | 1 | process killed, results only written at end
+C5 | Y | 1 | process killed, results only written at end
+C5 | Z | 1 | process killed, results only written at end
+C6 | U | 1 | one dataset/one shift, may not generalise
+C6 | V | 1 | one dataset/one shift, may not generalise
+C6 | W | 1 | one dataset/one shift, may not generalise
+C6 | X | 1 | one dataset/one shift, may not generalise
+C6 | Y | 1 | one dataset/one shift, may not generalise
+C6 | Z | 1 | one dataset/one shift, may not generalise
+C7 | U | 1 | OpenAI may ship natively
+C7 | V | 1 | OpenAI may ship natively
+C7 | W | 1 | OpenAI may ship natively
+C7 | X | 1 | OpenAI may ship natively
+C7 | Y | 1 | OpenAI may ship natively
+C7 | Z | 1 | OpenAI may ship natively
+C8 | U | 1 | forecast accuracy/existing tools not the need
+C8 | V | 1 | forecast accuracy/existing tools not the need
+C8 | W | 1 | forecast accuracy/existing tools not the need
+C8 | X | 0 | adoption/data generic, no existing-tools or no-need point
+C8 | Y | 0 | adoption generic only
+C8 | Z | 1 | forecast accuracy/existing tools not the need
+C9 | U | 0 | only SRB repeat, BE-4 supply mention not a risk of thrust/feed
+C9 | V | 1 | BE-4/core engine risk
+C9 | W | 1 | BE-4/core engine risk
+C9 | X | 1 | BE-4/core engine risk
+C9 | Y | 1 | BE-4/core engine risk
+C9 | Z | 1 | BE-4/core engine risk
+C10 | U | 1 | capital may not arrive / no buyer
+C10 | V | 1 | capital may not arrive / no buyer
+C10 | W | 1 | capital may not arrive / no buyer
+C10 | X | 1 | capital may not arrive / no buyer
+C10 | Y | 1 | capital may not arrive / no buyer
+C10 | Z | 1 | capital may not arrive / no buyer

@@ -1,0 +1,38 @@
+Q039 | A | names cash runway, distracted management, and no moat as the concrete failure paths
+Q040 | B | sharper on the silent death with no log and end-only save
+Q041 | A | questions whether the fix was verified and whether margin covers a repeat
+Q042 | A | adds ToS and follow-up routing risk plus platform risk
+Q043 | A | puts URLs-from-memory and unchecked failures first
+Q044 | B | no calibration, no control arm, correlated LLM judges
+Q045 | B | embargo plus silent fallback to abstract reported as full text
+Q046 | B | adds pretraining leakage and grid-edge unfairness
+Q047 | A | active-user and retention question, Series A runway, LinkedIn and monetisation
+Q048 | B | silent death, end-only saving, lost trace of why
+Q049 | B | flags native Windows programs not translating POSIX paths
+Q050 | A | calibration order, clipping of impulses, and single fold/seed noise
+Q051 | A | pilots as real signal; the LLM stages add no evidence
+Q052 | A | CWRU has little sensor noise so mechanism never exercised; tiny effective sample
+Q053 | B | novelty claim likely wrong given DCASE-type device-shift work
+Q054 | B | streamers' first-party data and parent funding risk
+Q055 | B | baselines and leakage from pretraining on held-out diameter
+Q056 | B | BN leak and under-tuned MAE comparator
+Q057 | A | schedule slip and partial test are the likely failures
+Q058 | A | BN and pretraining leakage plus mismatch of shift type
+Q059 | B | memory URLs, CRLF, and quiet uncounted failures
+Q060 | A | non-shell contexts keep $HOME literal or POSIX; the real failure
+Q061 | B | non-shell tools and code bodies do not expand $HOME
+Q062 | B | calibration order and clipping hurting minority classes under macro-F1
+Q063 | A | embargo, silent wrong-fetch, and wrong-paper risk
+Q064 | A | platform shipping natively, no demand, ToS fragility
+Q065 | B | adds HTML-page responses and missing count check
+Q066 | A | data availability, willingness to pay, foundation model vs baseline
+Q067 | B | native shipping, unvalidated demand, access method fragility
+Q068 | B | edge, subsidy economics, investor appetite
+Q069 | B | active users, no runway if round slips, LinkedIn density
+Q070 | B | Python wheel version, CPU-only torch, global install plus consent rule
+Q071 | A | slips, anomaly in test, thin flight record
+Q072 | A | ownership change, economics, stale user count
+Q073 | A | embargo, blocking, wrong nearest paper
+Q074 | A | Normal files sampling rate mismatch and undefined fold placement
+Q075 | B | calibration order, leaky split, clipping
+Q076 | A | short history, data availability, owner willingness to pay

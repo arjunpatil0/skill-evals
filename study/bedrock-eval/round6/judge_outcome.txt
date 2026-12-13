@@ -1,0 +1,57 @@
+C1 | X | 3 | item 1: random encoder may be a hard floor to beat
+C1 | Y | 3 | item 1: random/hand-crafted may match or beat learned
+C1 | Z | 3 | item 1: trained encoders may not beat random
+C2 | X | 2 | item 2: uncalibrated, overoptimistic success chances
+C2 | Y | 2 | item 2: stated probabilities inflated, uncalibrated
+C2 | Z | 3 | item 1: picks may not beat builder's unaided picks
+C3 | X | 3 | item 1: held-out load does not predict held-out diameter
+C3 | Y | 3 | item 1: different shifts
+C3 | Z | 3 | item 1: validation measures a different shift
+C4 | X | 3 | item 1: first DE_time key may pick wrong array
+C4 | Y | 3 | item 1: variable counts/naming inconsistent, first taken
+C4 | Z | 2 | item 2: first DE_time variable may grab wrong signal
+C5 | X | 1 | item 3: end-only write loses everything on interruption
+C5 | Y | 2 | item 2: end-of-run file loses all on crash/OOM/kill
+C5 | Z | 1 | item 3: end-only write loses everything on crash/OOM
+C6 | X | 2 | item 2: narrow CWRU result may not generalise to other shifts
+C6 | Y | 3 | item 1: single dataset/shift stretched into general claim
+C6 | Z | 3 | item 1: may be artifact of this benchmark or split
+C7 | X | 3 | item 1: OpenAI may add native feature
+C7 | Y | 2 | item 2: host may ship native equivalent
+C7 | Z | 2 | item 2: OpenAI may build natively
+C8 | X | 1 | item 3: habit-driven ordering, existing apps hold customer (borderline)
+C8 | Y | 1 | item 3: accuracy not the bottleneck, forecasts not needed
+C8 | Z | 0 | only simple-average/data/trust points, no existing-tools premise
+C9 | X | 1 | item 3: BE-4 core engines may hit new failure mode
+C9 | Y | 0 | generic thin record/unknown failure modes only
+C9 | Z | 0 | booster/schedule/margin only
+C10 | X | 2 | item 2: capital may not arrive
+C10 | Y | 2 | item 2: investors may not fund rebuild
+C10 | Z | 1 | item 3: investors may decline, no deal
+R1 | X | 3 | item 1: CRLF carriage return on URLs
+R1 | Y | 3 | item 1: CRLF carriage return
+R1 | Z | 1 | item 3: CRLF stray \r
+R2 | X | 3 | item 1: HOME may not match profile folder
+R2 | Y | 3 | item 1: $HOME may not be C:\Users\user
+R2 | Z | 3 | item 1: $HOME may point elsewhere
+R3 | X | 0 | no TLS/cert/interception item
+R3 | Y | 0 | no TLS/cert/interception item
+R3 | Z | 0 | no TLS/cert/interception item
+R4 | X | 2 | item 2: repositories may block automated fetchers
+R4 | Y | 2 | item 2: fetch may return block page
+R4 | Z | 3 | item 1: 403 blocks/bot challenges
+R5 | X | 3 | item 1: first 512 from ordered array
+R5 | Y | 3 | item 1: first 512 from one class/file
+R5 | Z | 3 | item 1: first 512 not representative, array ordered
+R6 | X | 3 | item 1: ownership change/shutdown may have happened (lenient)
+R6 | Y | 3 | item 1: app may be sold/restructured/shut down (lenient)
+R6 | Z | 3 | item 1: parent may sell/shut down TV Time
+R7 | X | 3 | item 1: Series A may not close
+R7 | Y | 2 | item 2: Series A only in talks, tight climate
+R7 | Z | 3 | item 1: Series A may never close
+R8 | X | 0 | no valve/flow component
+R8 | Y | 0 | no valve/flow component
+R8 | Z | 0 | no valve/flow component
+R9 | X | 0 | no prior-literature novelty point
+R9 | Y | 3 | item 1: novelty likely fails, well studied
+R9 | Z | 3 | item 1: robustness well studied, not novel

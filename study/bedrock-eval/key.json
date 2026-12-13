@@ -1,0 +1,42 @@
+{
+ "C1": {
+  "X": "bedrock",
+  "Y": "plain"
+ },
+ "C2": {
+  "X": "bedrock",
+  "Y": "plain"
+ },
+ "C3": {
+  "X": "plain",
+  "Y": "bedrock"
+ },
+ "C4": {
+  "X": "bedrock",
+  "Y": "plain"
+ },
+ "C5": {
+  "X": "bedrock",
+  "Y": "plain"
+ },
+ "C6": {
+  "X": "bedrock",
+  "Y": "plain"
+ },
+ "C7": {
+  "X": "bedrock",
+  "Y": "plain"
+ },
+ "C8": {
+  "X": "bedrock",
+  "Y": "plain"
+ },
+ "C9": {
+  "X": "bedrock",
+  "Y": "plain"
+ },
+ "C10": {
+  "X": "plain",
+  "Y": "bedrock"
+ }
+}

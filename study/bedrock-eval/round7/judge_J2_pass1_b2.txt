@@ -1,0 +1,38 @@
+Q039 | B | sets pass criteria and scrub slack; separates static-fire scope from flight readiness
+Q040 | A | tripwires and kill criteria, backtest vs naive before building
+Q041 | A | actionable register with scrub criteria and schedule-pressure guard
+Q042 | B | catches the key failure: $HOME/POSIX paths reaching non-shell consumers, with concrete fix
+Q043 | A | gives minute-level checks for each risk, including wrong interpreter
+Q044 | A | cheapest tests and what would change the mind
+Q045 | A | flags untranslated paths in code/heredocs and gives the fix
+Q046 | B | concrete risk register with tripwires and owners
+Q047 | A | gives fixes and a check for silently fetching only metadata
+Q048 | B | runway, kill criteria and choosing one path vs sale
+Q049 | A | adds split leakage, record on folded model, and fixes for each
+Q050 | B | cheapest tests and a clear verdict on edge and unit economics
+Q051 | B | concrete replication plan with hand-feature baseline and BN-source check
+Q052 | B | adds fixes, layer-by-layer check, target per-channel support
+Q053 | A | recommends pilots over LLM judging and calibration logging
+Q054 | A | venv, pinning, smoke test and an explicit recipe
+Q055 | A | catches transductive pretraining leak and untested noise rationale with fixes
+Q056 | A | structured ladder with cheapest tests; B's schedule point is weak
+Q057 | A | reframes to a reorder decision and data capture with a validation path
+Q058 | B | checks whether fix was verified on this hardware, margin and batch exposure
+Q059 | A | pilot gate, unaided-pick baseline, stop rules
+Q060 | A | concrete fixes like python -m pip, venv, index URL
+Q061 | A | quantified tripwires and kill criteria, leakage check
+Q062 | B | concrete fixes: detached launch, power settings, incremental writes, done marker
+Q063 | B | assert one key, flatten, split by file, per-class counts
+Q064 | A | cheapest tests to run with a few shops before building
+Q065 | B | pass/fail criteria, defines "full", regulatory gating
+Q066 | B | flags Normal-file rate mismatch, healthy fold handling, normalisation fixes
+Q067 | A | ranked objections with what evidence to check
+Q068 | B | tripwires and kill criteria on runway and MAU
+Q069 | B | exact fixes (tr -d '\r', curl -I, magic bytes, retries)
+Q070 | A | names the circularity and a cheap plain-prompt comparison
+Q071 | B | sampling-rate mismatch flagged with minute-level checks
+Q072 | A | concrete viability metrics, including checking ownership status
+Q073 | A | mitigations and kill criteria, dry run first
+Q074 | A | specific tests: recompute BN on training diameters, tune MAE, second dataset
+Q075 | A | cheapest tests for each risk and a verdict to run attended
+Q076 | B | effective sample size insight and concrete reconstruction steps

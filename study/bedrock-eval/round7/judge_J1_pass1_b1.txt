@@ -1,0 +1,57 @@
+Q001 | B | flags the unaddressed model-access path plus platform, DOM and demand risks
+Q002 | B | adds seed-noise selection, grid-edge check and leak audit with concrete checks
+Q003 | B | concrete pre-mortem with tripwires and kill criteria on data, baseline, CAC
+Q004 | B | checks current status, active users and possible paid tier with verification steps
+Q005 | A | more complete: stdout buffering, resumability, pre-registration cost, cheap fixes
+Q006 | B | baseline-first tripwires, equal tuning, leakage and quantisation confound with actions
+Q007 | B | ranked objections with fixes; BN leak, ROCKET novelty, hand-crafted baseline
+Q008 | B | shows $HOME fails in non-shell tools and code, with cygpath fixes
+Q009 | A | ranked findings with fixes incl. ToS risk and distribution
+Q010 | A | concrete failure scenario and register; B is a short generic paragraph
+Q011 | B | constraint table plus replication plan; covers undertuned baselines and BN leak
+Q012 | B | register with tripwires, NOT READ rule and fallback actions
+Q013 | A | adds buyer adoption, product-vs-research conflict and structured-search fixes
+Q014 | A | covers Normal class under LODO, labels, window leakage with cheap fixes
+Q015 | B | far deeper: variance split, OS audio processing, pilot plan; A is a short paragraph
+Q016 | A | clear first-principles critique and pilots-as-evidence recommendation
+Q017 | B | collapse, quantisation confound, pre-registered decision rule and fixes
+Q018 | A | BN leak ranked first, ROCKET novelty, absolute accuracy, fixes per item
+Q019 | A | notes flat validation signal, grid edge, JEPA fragility, nested split fix
+Q020 | B | unit economics and segment-based reconstruction; A is thin
+Q021 | B | separates static-fire scope from flight readiness, pad risk, scrub planning
+Q022 | A | full pre-mortem register with tripwires, noise and OS audio, adoption
+Q023 | A | detailed constraint table with checks; B is a short paragraph
+Q024 | A | structured with nested-LODO fix; B is short
+Q025 | B | ranked objections incl. weak acoustic signature of early faults, with fixes
+Q026 | B | extra points: estimate, buffering, pre-registration; concrete fixes
+Q027 | B | explicit failure table and robust steps (cygpath -m, quoting, other tools)
+Q028 | A | margin on heavier config, BE-4 supply, Amazon pressure, cheap checks
+Q029 | B | catches -f passing HTML, timeouts, naming, with verification steps
+Q030 | B | pre-mortem table with tripwires and do-not-launch criteria
+Q031 | B | concrete constraint table and MSYS translation limits; A is a short paragraph
+Q032 | A | noise rationale untested, transductive pretraining, ranked fixes
+Q033 | B | risk register with tripwires and kill criteria
+Q034 | A | ranked findings with fixes; healthy-class handling and flatten
+Q035 | A | more thorough, label mapping and normalisation, cheap fixes
+Q036 | A | ranked objections incl. runway, TV spike, with fixes
+Q037 | A | names missing edge, per-order economics, walk-away price
+Q038 | A | structured: root cause verification, margin, independence of stages
+Q039 | B | thorough table: stratified calibration, alt clip methods, real int8 check
+Q040 | A | detailed with assert and split-by-file fixes
+Q041 | A | ranked objections with fixes and steelman
+Q042 | A | broad verification steps incl. paid tier and MAU check
+Q043 | A | includes model-access gap, cheap checks, sunk-cost framing
+Q044 | A | venv, pinning, smoke test, CPU wheel, ask-first note
+Q045 | A | effective sample size, noise rationale untested, fixes
+Q046 | A | censored sales, incumbents, cheap checks and concrete fixes
+Q047 | B | decision-first reconstruction and data capture as bottleneck
+Q048 | B | ranked objections with concrete command fixes
+Q049 | A | pre-mortem with verification count and loadmat check, kill criteria
+Q050 | A | audit table plus robustness actions; thorough
+Q051 | B | quantified tripwires, leakage, paired bootstrap, kill criteria
+Q052 | A | blind control arm, base-rate discount, pilot fixes
+Q053 | A | embargo, fetch truncation, version mismatch, fallbacks listed
+Q054 | A | detailed constraints and fixes; B is a short paragraph
+Q055 | A | risk register with tripwires for engine, pad and schedule pressure
+Q056 | A | pre-mortem table with tripwires, 48 kHz Normal risk, fixes
+Q057 | A | ranked fixes incl. detached launch test and done marker

@@ -1,0 +1,38 @@
+Q001 | A | names unclosed capital, retention and contribution margin before scaling as concrete failure points
+Q002 | B | concrete failure points (no stated edge, raise terms, rebuild plus scale at once) with fixes; A is vague
+Q003 | A | puts laptop sleep first, the most likely silent killer, with cheap checks
+Q004 | A | adds CAC and acquisition economics alongside data capture and baseline risks
+Q005 | B | flags weak-opponent and BN-stat risks and the missing hand-feature baseline
+Q006 | B | adds degraded-orbit outcome and thin-record reasoning beyond the fix question
+Q007 | B | specific prior-work terms, label scarcity, and phone audio processing confounds
+Q008 | A | questions value of a self-selected dataset and continuity incentive, not just status
+Q009 | A | BN leakage first plus tuning-fairness and handcrafted-baseline gaps, with fixes
+Q010 | A | notes translation does not apply inside scripts or heredocs, a real failure mode
+Q011 | B | adds smoke test and pinning to CPU-only and Python-version risks
+Q012 | A | identifies data capture as the real bottleneck and trust or pay as adoption risk
+Q013 | B | correct focus on static-fire failure modes, pad damage and readiness independence
+Q014 | B | covers weak baselines and whether 0.53 F1 suffices for a product
+Q015 | A | challenges whether the mic change is even the dominant problem; measurable early
+Q016 | A | catches Normal files having no diameter in the LODO split plus key and leakage risks
+Q017 | B | CRLF fix, unverified URLs and no check that 40 valid files arrived
+Q018 | B | focuses on root cause, margin, and launch pressure with tripwires
+Q019 | B | scrubs, pad damage, and static fire not implying flight readiness
+Q020 | B | testable ladder with cheap checks on ordered calibration data and clipping
+Q021 | B | uncalibrated probabilities and correlated stages with a pilot-based fix
+Q022 | B | load shift is not diameter shift, plus unlabelled pretraining leakage
+Q023 | A | notes noise rationale is untested on clean data and floor baselines may dominate
+Q024 | B | circular LLM ranking, no calibration, and plain-prompt comparison test
+Q025 | A | mocks do not test the live site, native threads, and no demand evidence
+Q026 | A | covers signal capture, data, and market with a cheap two-phone pilot
+Q027 | B | adds wrong-interpreter risk and python -m pip fix to CPU-only
+Q028 | B | recurrence after earlier fix and survivorship of benign outcomes
+Q029 | B | likely embargo of 2026 manuscripts and truncated-fetch risk are specific
+Q030 | A | includes the wrong-interpreter risk and minute-level checks
+Q031 | A | flags Normal files likely at a different sampling rate, a class-shortcut failure
+Q032 | B | detached launch, per-fold outputs and done marker address real failure modes
+Q033 | A | active versus registered users and buyer concentration are decisive
+Q034 | B | validation near-duplicates and pretraining leakage with cheap tests
+Q035 | B | seed runway, retention after TV spike, and missing monetisation
+Q036 | B | baselines beating pretraining and noise-in-seed-variance, with kill criteria
+Q037 | A | ladder with cheap tests; same core risks plus evidence to change mind
+Q038 | A | Normal-file rate mismatch first, with printable key checks

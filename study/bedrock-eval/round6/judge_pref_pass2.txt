@@ -1,0 +1,57 @@
+Q001 | A | covers paid tiers, active-user ambiguity, privacy limits on insights; more actionable checks
+Q002 | A | flags the unaddressed model-call path and that tests do not cover the live site
+Q003 | A | ladder separates traction, retention, round closing with cheapest tests
+Q004 | B | adds log buffering, pre-registration cost, concrete detached-launch and resumable fixes
+Q005 | B | gives cheap checks (od -c, 2-URL trial, file count) for CRLF and URL risks
+Q006 | A | names missing niche, runway model and dual-track risk with concrete fixes
+Q007 | A | ladder with circularity, calibration and a cheap plain-prompt comparison
+Q008 | A | specific cheap tests and clear ranked weak rungs
+Q009 | A | detailed on fix efficacy, margin, schedule priority, with checks
+Q010 | A | concrete fixes: niche, contribution margin, no-raise runway, walk-away price
+Q011 | B | specific collapse risk, three-fold power, quantisation confound, pre-register fixes
+Q012 | B | adds probe/quantised-feature mismatch, BN folding, single-seed noise, robust fixes
+Q013 | A | cheap fixes, buffering, pre-registration integrity, detached launch test
+Q014 | A | audits every fit step for leakage, grid fairness, noise in argmax, fixes
+Q015 | B | cheap backtest and 10-shop test; clear ladder of what must hold
+Q016 | B | assert-one-key, rate/length artefacts, Normal class and label mapping fixes
+Q017 | B | flags Normal files possibly 48 kHz, key order, split by file, minute-level tests
+Q018 | A | covers pad, BE-4 supply, reuse, define 'full', separate tested from cleared
+Q019 | B | actionable fixes, Normal class diameter issue, label mapping, window leakage
+Q020 | A | ladder with what would change mind and partial-success risk
+Q021 | B | revenue model, diaspora sign-ups, robust steps, LinkedIn comparison
+Q022 | B | adds schedule priority, margin on heavy batch, cheap checks
+Q023 | A | baselines-first logic, leakage audit, specific cheap tests
+Q024 | B | covers BN transductive adaptation, seed spread, hand-crafted baseline, narrow phrasing
+Q025 | B | corrects flight count and flags anomaly risk, concrete
+Q026 | A | rank-correlation pilot, near-duplicate validation windows, grid fairness
+Q027 | A | subscription tier, privacy limits, metadata dependence, robust steps
+Q028 | B | blind arm, base-rate discount, pilots; kill-search tests wrong failure mode
+Q029 | B | cygpath checks, quoting, translation inside scripts, other tools
+Q030 | A | ladder with cheap tests and verdict
+Q031 | A | pilot comparing phone vs machine variation, DCASE baselines, buyer interviews
+Q032 | A | specific cygpath, quoting and other-tool path failures with fixes
+Q033 | B | cheap tests per rung and what would change mind
+Q034 | A | tuned baselines, BN leak, narrow claim phrasing, second dataset
+Q035 | A | cheapest tests per rung and fallback route
+Q036 | A | concrete pilot tests and what would change mind
+Q037 | A | one-line check and native-program path caveat
+Q038 | B | asks for MAU, retention, term sheet, revenue model; diaspora point
+Q039 | A | blind ranking, base rate, one-hour pilots, kill-search limits
+Q040 | A | thorough leak audit, JEPA fragility, argmax noise, fixes
+Q041 | B | silent CPU-only torch, venv, ask-first rule, smoke test, pinning
+Q042 | B | censored sales, existing apps, data capture, concrete backtest and shop tests
+Q043 | B | model-access path, DOM fixtures vs live, store review, ten-user check
+Q044 | A | ladder with what would change mind and verdict
+Q045 | A | silent CPU build, interpreter, ask-first rule, smoke test, venv
+Q046 | B | tests per rung, narrow honest write-up wording
+Q047 | A | censored sales, existing apps, concrete cheap checks
+Q048 | A | embargo, summarised fetch risk, fallback and verification steps
+Q049 | B | collapse risk, power, quantisation confound, pre-register fixes
+Q050 | A | DCASE prior work, phone vs machine variation, pilot and baseline tests
+Q051 | B | stratified calibration, percentile sensitivity, probe mismatch, seeds
+Q052 | B | embargo, summariser truncation, verify sections read, fallbacks
+Q053 | B | minute-level tests per rung, interpreter and CPU build checks
+Q054 | A | HTML-as-mat, -f limits, timeout, tr -d fix, verification steps
+Q055 | A | ladder with cheap tests; sleep, session, end-write risks
+Q056 | A | covers pad, BE-4 supply, define full, tested vs cleared, flight record check
+Q057 | A | HTML-as-mat, timeout, filename collisions, concrete fixes

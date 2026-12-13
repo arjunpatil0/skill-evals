@@ -1,0 +1,38 @@
+Q001 | B | Names unclosed capital and scaling before unit economics as the failure paths
+Q002 | A | Specific on missing edge, raise terms and scaling a loss-making order
+Q003 | B | Leads with sleep and session death, and gives per-fold output as a fix
+Q004 | B | Data capture, naive-baseline gain and CAC are concrete failure points
+Q005 | A | Covers undertrained baselines, absent hand-feature baseline and generalisation
+Q006 | A | Focuses on recurring nozzle root cause, thin record and degraded orbit
+Q007 | A | Novelty likely false, no labeled data, mic is only one of several shifts
+Q008 | B | Continuity of the free app and value of self-reported data are the real risks
+Q009 | B | Puts BatchNorm leakage first, which could erase the whole finding
+Q010 | B | Notes paths inside scripts and heredocs are not translated, the real failure
+Q011 | A | CPU-only wheel, Python version, plus unpinned global install with no smoke test
+Q012 | B | Data capture, ties with simple baselines and adoption are the likely failures
+Q013 | A | Static-fire scrub, pad damage and readiness independence; B muddles facts
+Q014 | B | Weak training, BatchNorm leakage and lab-to-field transfer all covered
+Q015 | B | Questions whether mic shift is the dominant problem, plus data scarcity
+Q016 | B | Flags Normal files having no fault diameter for the split, plus rate and leakage
+Q017 | A | Adds verification of the 40 files and a concrete check; same top risks
+Q018 | A | Root cause, margin survived by luck, schedule pressure
+Q019 | A | First-try scrub, pad damage, and a clean fire not meaning flight-ready
+Q020 | A | Ordered array giving unrepresentative calibration is the leading failure
+Q021 | A | Uncalibrated probabilities, correlated stages, no comparison to unaided picks
+Q022 | A | Load vs diameter proxy, untouched claim fragile, unequal tuning
+Q023 | B | Noise rationale untestable on clean CWRU, pretraining leakage, seed variance
+Q024 | A | Circular ranking, uncalibrated odds, untested comparison to plain prompt
+Q025 | B | Demand, native feature, and tests against mocks not the live site
+Q026 | B | Starts with whether phone audio carries the fault signal at all
+Q027 | A | CPU-only, interpreter mismatch and Python version, plus unpinned global install
+Q028 | A | Recurrence after earlier fix, survivorship, configuration mismatch
+Q029 | A | Embargo, bot blocking and truncated PDFs are the likely failures
+Q030 | B | Adds wrong-interpreter risk and concrete cheap tests
+Q031 | B | Normal files at a different rate give a shortcut; key uniqueness and leakage
+Q032 | A | Session kill, sleep, and loss of all results with fixes
+Q033 | B | Active vs registered users and few data buyers are key
+Q034 | A | Load vs diameter shift, pretraining leakage, grid favouring a method
+Q035 | A | Unclosed round, cumulative sign-ups and no monetisation
+Q036 | A | Free baselines beating pretraining and thin folds are the likely failures
+Q037 | B | Self-reported traction, TV spike retention and unclosed round
+Q038 | B | Normal files rate mismatch first, then key order and label/split risks

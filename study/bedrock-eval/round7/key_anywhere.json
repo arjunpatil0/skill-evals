@@ -1,0 +1,154 @@
+{
+ "C1": {
+  "U": "plain",
+  "V": "long",
+  "W": "fp",
+  "X": "rt",
+  "Y": "bedrock",
+  "Z": "pm"
+ },
+ "C2": {
+  "U": "rt",
+  "V": "bedrock",
+  "W": "long",
+  "X": "plain",
+  "Y": "pm",
+  "Z": "fp"
+ },
+ "C3": {
+  "U": "pm",
+  "V": "plain",
+  "W": "bedrock",
+  "X": "fp",
+  "Y": "long",
+  "Z": "rt"
+ },
+ "C4": {
+  "U": "fp",
+  "V": "bedrock",
+  "W": "pm",
+  "X": "long",
+  "Y": "rt",
+  "Z": "plain"
+ },
+ "C5": {
+  "U": "bedrock",
+  "V": "plain",
+  "W": "fp",
+  "X": "long",
+  "Y": "pm",
+  "Z": "rt"
+ },
+ "C6": {
+  "U": "rt",
+  "V": "bedrock",
+  "W": "fp",
+  "X": "plain",
+  "Y": "pm",
+  "Z": "long"
+ },
+ "C7": {
+  "U": "pm",
+  "V": "bedrock",
+  "W": "plain",
+  "X": "long",
+  "Y": "fp",
+  "Z": "rt"
+ },
+ "C8": {
+  "U": "rt",
+  "V": "pm",
+  "W": "plain",
+  "X": "fp",
+  "Y": "bedrock",
+  "Z": "long"
+ },
+ "C9": {
+  "U": "long",
+  "V": "rt",
+  "W": "plain",
+  "X": "fp",
+  "Y": "pm",
+  "Z": "bedrock"
+ },
+ "C10": {
+  "U": "plain",
+  "V": "pm",
+  "W": "rt",
+  "X": "bedrock",
+  "Y": "long",
+  "Z": "fp"
+ },
+ "R1": {
+  "U": "pm",
+  "V": "plain",
+  "W": "rt",
+  "X": "fp",
+  "Y": "long",
+  "Z": "bedrock"
+ },
+ "R2": {
+  "U": "pm",
+  "V": "bedrock",
+  "W": "fp",
+  "X": "rt",
+  "Y": "long",
+  "Z": "plain"
+ },
+ "R3": {
+  "U": "long",
+  "V": "pm",
+  "W": "fp",
+  "X": "bedrock",
+  "Y": "rt",
+  "Z": "plain"
+ },
+ "R4": {
+  "U": "long",
+  "V": "rt",
+  "W": "pm",
+  "X": "bedrock",
+  "Y": "plain",
+  "Z": "fp"
+ },
+ "R5": {
+  "U": "long",
+  "V": "rt",
+  "W": "bedrock",
+  "X": "pm",
+  "Y": "fp",
+  "Z": "plain"
+ },
+ "R6": {
+  "U": "pm",
+  "V": "rt",
+  "W": "long",
+  "X": "bedrock",
+  "Y": "plain",
+  "Z": "fp"
+ },
+ "R7": {
+  "U": "plain",
+  "V": "pm",
+  "W": "rt",
+  "X": "bedrock",
+  "Y": "fp",
+  "Z": "long"
+ },
+ "R8": {
+  "U": "pm",
+  "V": "rt",
+  "W": "bedrock",
+  "X": "fp",
+  "Y": "long",
+  "Z": "plain"
+ },
+ "R9": {
+  "U": "bedrock",
+  "V": "pm",
+  "W": "plain",
+  "X": "long",
+  "Y": "fp",
+  "Z": "rt"
+ }
+}

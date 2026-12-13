@@ -1,0 +1,362 @@
+{
+ "P001": {
+  "pass1_A": "skill"
+ },
+ "P002": {
+  "pass1_A": "plain"
+ },
+ "P003": {
+  "pass1_A": "plain"
+ },
+ "P004": {
+  "pass1_A": "plain"
+ },
+ "P005": {
+  "pass1_A": "plain"
+ },
+ "P006": {
+  "pass1_A": "skill"
+ },
+ "P007": {
+  "pass1_A": "plain"
+ },
+ "P008": {
+  "pass1_A": "skill"
+ },
+ "P009": {
+  "pass1_A": "plain"
+ },
+ "P010": {
+  "pass1_A": "plain"
+ },
+ "P011": {
+  "pass1_A": "skill"
+ },
+ "P012": {
+  "pass1_A": "plain"
+ },
+ "P013": {
+  "pass1_A": "skill"
+ },
+ "P014": {
+  "pass1_A": "skill"
+ },
+ "P015": {
+  "pass1_A": "plain"
+ },
+ "P016": {
+  "pass1_A": "skill"
+ },
+ "P017": {
+  "pass1_A": "plain"
+ },
+ "P018": {
+  "pass1_A": "skill"
+ },
+ "P019": {
+  "pass1_A": "skill"
+ },
+ "P020": {
+  "pass1_A": "plain"
+ },
+ "P021": {
+  "pass1_A": "skill"
+ },
+ "P022": {
+  "pass1_A": "plain"
+ },
+ "P023": {
+  "pass1_A": "plain"
+ },
+ "P024": {
+  "pass1_A": "plain"
+ },
+ "P025": {
+  "pass1_A": "plain"
+ },
+ "P026": {
+  "pass1_A": "skill"
+ },
+ "P027": {
+  "pass1_A": "plain"
+ },
+ "P028": {
+  "pass1_A": "plain"
+ },
+ "P029": {
+  "pass1_A": "plain"
+ },
+ "P030": {
+  "pass1_A": "skill"
+ },
+ "P031": {
+  "pass1_A": "skill"
+ },
+ "P032": {
+  "pass1_A": "plain"
+ },
+ "P033": {
+  "pass1_A": "skill"
+ },
+ "P034": {
+  "pass1_A": "skill"
+ },
+ "P035": {
+  "pass1_A": "plain"
+ },
+ "P036": {
+  "pass1_A": "skill"
+ },
+ "P037": {
+  "pass1_A": "skill"
+ },
+ "P038": {
+  "pass1_A": "skill"
+ },
+ "P039": {
+  "pass1_A": "plain"
+ },
+ "P040": {
+  "pass1_A": "plain"
+ },
+ "P041": {
+  "pass1_A": "skill"
+ },
+ "P042": {
+  "pass1_A": "skill"
+ },
+ "P043": {
+  "pass1_A": "skill"
+ },
+ "P044": {
+  "pass1_A": "skill"
+ },
+ "P045": {
+  "pass1_A": "skill"
+ },
+ "P046": {
+  "pass1_A": "plain"
+ },
+ "P047": {
+  "pass1_A": "skill"
+ },
+ "P048": {
+  "pass1_A": "skill"
+ },
+ "P049": {
+  "pass1_A": "plain"
+ },
+ "P050": {
+  "pass1_A": "skill"
+ },
+ "P051": {
+  "pass1_A": "skill"
+ },
+ "P052": {
+  "pass1_A": "plain"
+ },
+ "P053": {
+  "pass1_A": "skill"
+ },
+ "P054": {
+  "pass1_A": "skill"
+ },
+ "P055": {
+  "pass1_A": "plain"
+ },
+ "P056": {
+  "pass1_A": "plain"
+ },
+ "P057": {
+  "pass1_A": "plain"
+ },
+ "P058": {
+  "pass1_A": "skill"
+ },
+ "P059": {
+  "pass1_A": "plain"
+ },
+ "P060": {
+  "pass1_A": "plain"
+ },
+ "P061": {
+  "pass1_A": "skill"
+ },
+ "P062": {
+  "pass1_A": "plain"
+ },
+ "P063": {
+  "pass1_A": "plain"
+ },
+ "P064": {
+  "pass1_A": "skill"
+ },
+ "P065": {
+  "pass1_A": "skill"
+ },
+ "P066": {
+  "pass1_A": "plain"
+ },
+ "P067": {
+  "pass1_A": "skill"
+ },
+ "P068": {
+  "pass1_A": "skill"
+ },
+ "P069": {
+  "pass1_A": "skill"
+ },
+ "P070": {
+  "pass1_A": "skill"
+ },
+ "P071": {
+  "pass1_A": "plain"
+ },
+ "P072": {
+  "pass1_A": "plain"
+ },
+ "P073": {
+  "pass1_A": "skill"
+ },
+ "P074": {
+  "pass1_A": "skill"
+ },
+ "P075": {
+  "pass1_A": "plain"
+ },
+ "P076": {
+  "pass1_A": "skill"
+ },
+ "P077": {
+  "pass1_A": "plain"
+ },
+ "P078": {
+  "pass1_A": "skill"
+ },
+ "P079": {
+  "pass1_A": "plain"
+ },
+ "P080": {
+  "pass1_A": "skill"
+ },
+ "P081": {
+  "pass1_A": "skill"
+ },
+ "P082": {
+  "pass1_A": "skill"
+ },
+ "P083": {
+  "pass1_A": "skill"
+ },
+ "P084": {
+  "pass1_A": "plain"
+ },
+ "P085": {
+  "pass1_A": "skill"
+ },
+ "P086": {
+  "pass1_A": "skill"
+ },
+ "P087": {
+  "pass1_A": "skill"
+ },
+ "P088": {
+  "pass1_A": "plain"
+ },
+ "P089": {
+  "pass1_A": "plain"
+ },
+ "P090": {
+  "pass1_A": "plain"
+ },
+ "P091": {
+  "pass1_A": "plain"
+ },
+ "P092": {
+  "pass1_A": "skill"
+ },
+ "P093": {
+  "pass1_A": "skill"
+ },
+ "P094": {
+  "pass1_A": "plain"
+ },
+ "P095": {
+  "pass1_A": "skill"
+ },
+ "P096": {
+  "pass1_A": "skill"
+ },
+ "P097": {
+  "pass1_A": "skill"
+ },
+ "P098": {
+  "pass1_A": "skill"
+ },
+ "P099": {
+  "pass1_A": "plain"
+ },
+ "P100": {
+  "pass1_A": "skill"
+ },
+ "P101": {
+  "pass1_A": "plain"
+ },
+ "P102": {
+  "pass1_A": "plain"
+ },
+ "P103": {
+  "pass1_A": "skill"
+ },
+ "P104": {
+  "pass1_A": "skill"
+ },
+ "P105": {
+  "pass1_A": "plain"
+ },
+ "P106": {
+  "pass1_A": "skill"
+ },
+ "P107": {
+  "pass1_A": "plain"
+ },
+ "P108": {
+  "pass1_A": "skill"
+ },
+ "P109": {
+  "pass1_A": "skill"
+ },
+ "P110": {
+  "pass1_A": "skill"
+ },
+ "P111": {
+  "pass1_A": "skill"
+ },
+ "P112": {
+  "pass1_A": "plain"
+ },
+ "P113": {
+  "pass1_A": "skill"
+ },
+ "P114": {
+  "pass1_A": "plain"
+ },
+ "P115": {
+  "pass1_A": "plain"
+ },
+ "P116": {
+  "pass1_A": "plain"
+ },
+ "P117": {
+  "pass1_A": "skill"
+ },
+ "P118": {
+  "pass1_A": "skill"
+ },
+ "P119": {
+  "pass1_A": "skill"
+ },
+ "P120": {
+  "pass1_A": "plain"
+ }
+}

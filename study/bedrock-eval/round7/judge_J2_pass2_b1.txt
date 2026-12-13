@@ -1,0 +1,38 @@
+Q001 | B | flags that cross-device mic robustness is likely well studied, which undercuts the core novelty
+Q002 | A | same risks plus cheap minute-level checks and a fallback route
+Q003 | B | ranked findings with concrete fixes (cohort retention, per-order economics, walk-away price)
+Q004 | B | adds the skipped-last-line bug on top of CRLF and stale URLs
+Q005 | A | risk register with mitigations (venv, CUDA index, version check) and approval step
+Q006 | B | adds the side-panel access method/ToS risk and cheap tests
+Q007 | A | deeper findings with fixes (control arm, calibrate on known outcomes, pilot first)
+Q008 | B | flags weak baselines and BN leak with cheap tests and an honest framing
+Q009 | A | specific, actionable findings (sample 20 shops, benchmark vs naive, stock-out censoring)
+Q010 | A | covers ToS/session-access risk and gives a fix for each risk
+Q011 | A | catches the danger of an abstract passed off as a full-text read, with tripwires
+Q012 | B | names the bigger risk that machine/room/placement shift dominates the mic shift, with a plan to measure it
+Q013 | A | covers follow-up routing/ToS and privacy, with a concrete validation step
+Q014 | A | novelty point backed by DCASE context plus fixes and the multi-shift point
+Q015 | A | unit-economics reasoning and a concrete segment-first strategy
+Q016 | B | one-line check, and flags the native Windows program path problem
+Q017 | B | measure variance by source to see if mic shift is the real bottleneck
+Q018 | B | same points plus cheap tests (rank correlation pilot, audit pretraining data)
+Q019 | B | adds the fetch-truncation risk and a fallback plan
+Q020 | B | gives cheap concrete checks (count labels, clipped fraction by class, fold diff)
+Q021 | A | gives fixes (nested LODO, split by file, equal baseline budget)
+Q022 | A | adds the fp32 baseline and seed-noise risk, with stratified-sampling fixes
+Q023 | B | gives minute-level checks for ownership and user counts
+Q024 | B | concrete asks (term sheet, MAU, D30) and LinkedIn/monetisation gap
+Q025 | A | adds runway and monetisation analysis and an action plan
+Q026 | B | ranks BN leak first and adds the hand-crafted and ROCKET baselines with fixes
+Q027 | B | puts the anomaly and pad-damage risk first and corrects the flight-history claim
+Q028 | A | gives tripwires and fixes (sensitivity table, per-fold pretraining, edge check)
+Q029 | A | flags the Normal-file sampling-rate mismatch and asserts one key per file
+Q030 | B | gives concrete fixes (tr -d \r, failure echo, count and header check)
+Q031 | A | says to run the baselines first and audit leakage, with cheap tests
+Q032 | A | kill criteria and notes that the tests run against mocks, not the live site
+Q033 | B | gives the nested leave-one-diameter-out fix and catches the BN/pretraining leak
+Q034 | A | full fix set incl. read-last-line idiom, loadmat check, name mapping
+Q035 | B | catches that $HOME fails in file tools and Python code, and gives cygpath fixes
+Q036 | B | gives concrete mitigations (smoke test, per-fold writes, log, keep awake)
+Q037 | A | notes the first fix already failed once and checks booster-count config, with fixes
+Q038 | B | covers pad damage and schedule-pressure waiver risks, with go/no-go criteria

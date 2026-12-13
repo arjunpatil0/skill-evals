@@ -1,0 +1,38 @@
+Q039 | A | defines pass criteria, scrub slack and separates flight-readiness items
+Q040 | B | gives concrete tripwires and kill criteria (backtest vs naive, pilot data share)
+Q041 | B | scrub criteria and flags schedule pressure on launch-commit discipline
+Q042 | A | catches the non-shell consumer path problem with concrete mitigations
+Q043 | B | adds the wrong-interpreter risk and minute-level checks
+Q044 | B | adds cheap tests and the competition-vs-LinkedIn risk
+Q045 | B | covers path translation inside code strings, plus a verify step
+Q046 | A | risk register with tripwires across revenue, churn and owner priorities
+Q047 | B | gives fallbacks and warns a failed fetch may look like success
+Q048 | A | actionable kill criteria on runway, margin and talks deadline
+Q049 | B | adds leaky-split risk and concrete fixes for each issue
+Q050 | A | cheap tests and clear verdict versus a bare paragraph
+Q051 | A | gives a concrete replication and baseline plan, notes BN makes encoder data-adapted
+Q052 | A | concrete fixes plus checks for per-channel support and layer agreement
+Q053 | B | recommends pilots over LLM ranking and logging predicted vs actual
+Q054 | B | prescribes venv, index choice, pins and smoke test
+Q055 | B | spots transductive pretraining leak and untested noise rationale, with fixes
+Q056 | B | ladder with cheapest tests and the degraded-orbit failure mode
+Q057 | B | reframes around reorder decisions and data capture with a test path
+Q058 | A | flags returned-to-service is not proof of fix, batch loss exposure, schedule pressure
+Q059 | B | pilots, unaided-pick baseline and stop rules are directly actionable
+Q060 | B | each risk paired with a concrete fix including python -m pip
+Q061 | B | tripwires and kill criteria, plus leakage and collapse monitoring
+Q062 | A | concrete fixes: detached launch test, power settings, incremental writes, done marker
+Q063 | A | assert one key, flatten, split by file before windowing
+Q064 | B | cheapest tests per rung and test-before-build verdict
+Q065 | A | fixes per objection, BE-4 cross-program impact, regulatory gating
+Q066 | A | concrete fixes: assert keys, define healthy fold handling, normalise per window
+Q067 | B | gives evidence to check for each risk, not just a list
+Q068 | A | tripwires and kill criteria tied to runway and MAU
+Q069 | A | gives exact fixes (tr -d, curl -I, magic bytes, retry)
+Q070 | B | names the circularity and a cheap plain-prompt baseline test
+Q071 | A | minute-level checks for sampling rate, keys and split
+Q072 | B | gives concrete metrics to judge viability
+Q073 | B | tripwires and do-not-launch rules with a dry run
+Q074 | B | specific checks: recompute BN from train only, tune MAE, retract criteria
+Q075 | B | minute-level tests and suggests just running it attended
+Q076 | A | effective sample size point and concrete reporting plan

@@ -1,0 +1,57 @@
+Q001 | A | raises the unaddressed model-access path and platform risk with cheap checks
+Q002 | A | concrete cheap checks and leak audit
+Q003 | A | risk register with kill criteria, covers data capture and CAC
+Q004 | A | actionable checks on ownership, MAU, paid tier
+Q005 | B | adds buffering, estimate and pre-reg integrity plus concrete fixes
+Q006 | A | clear kill criteria, covers leakage and quantisation confound
+Q007 | A | ranked findings with fixes, BN leak first
+Q008 | A | covers code bodies, HOME override, quoting with fixes
+Q009 | B | ranked findings with fixes incl. ToS and distribution
+Q010 | B | concrete failure story and register
+Q011 | A | constraint table and a concrete replication plan
+Q012 | A | tripwires and mitigations incl. abstract-as-full-text
+Q013 | B | prior-art in DCASE and phone audio processing plus pilot steps
+Q014 | B | catches Normal class under LODO, label mapping, cheap fixes
+Q015 | A | measure variance split by source, fuller coverage
+Q016 | B | pilots over LLM scores, calibration and kill-search failure
+Q017 | A | pre-register criterion and concrete fixes
+Q018 | A | cheapest fixes and fair-training point
+Q019 | A | nested LODO fix and flat-signal insight
+Q020 | A | contribution margin and segment guidance
+Q021 | B | flags questionable flight history and schedule slip
+Q022 | B | register with tripwires and kill criteria
+Q023 | B | revenue-per-user and buyer concentration with checks
+Q024 | B | nested LODO fix and leak pathways
+Q025 | A | detailed objections with fixes
+Q026 | A | adds buffering, estimate, concrete cheap fixes
+Q027 | A | robust steps incl. cygpath and quoting
+Q028 | B | schedule slip, margin and dependencies with cheap checks
+Q029 | A | wider coverage incl. HTML-as-mat, timeout, cwd
+Q030 | A | register with kill criteria
+Q031 | A | fuller table of fixes
+Q032 | B | transductive pretraining leak and noise injection fix
+Q033 | A | register with tripwires
+Q034 | B | specific CWRU quirks and fixes
+Q035 | A | leads with Normal rate issue and tripwires
+Q036 | B | ranked objections with fixes
+Q037 | B | names the missing edge and unit economics fixes
+Q038 | B | deeper on margin and verification of fix
+Q039 | A | calibration set and clipping with concrete checks
+Q040 | B | detailed loading checks
+Q041 | B | continuity and data-value objections with fixes
+Q042 | B | verifiable checks and paid tier point
+Q043 | B | model-access path and cheapest fixes
+Q044 | B | venv, version, smoke test, consent
+Q045 | B | effective sample size and noise-rationale test
+Q046 | B | cheap checks and concrete fixes
+Q047 | A | decision-first reconstruction, fuller
+Q048 | A | fixes for each failure mode
+Q049 | A | broader assumptions incl. timeout and cwd
+Q050 | B | adds checks and diaspora point
+Q051 | A | numeric tripwires and kill criteria
+Q052 | B | cheapest fixes and kill-search point
+Q053 | B | robust steps and fallbacks
+Q054 | B | actionable reconstruction
+Q055 | A | schedule, definition of full, flight record checks
+Q056 | B | register with Normal 48kHz tripwire
+Q057 | B | ranked findings with concrete fixes

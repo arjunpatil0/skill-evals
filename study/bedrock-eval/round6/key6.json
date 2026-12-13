@@ -1,0 +1,557 @@
+{
+ "outcome": {
+  "C1": {
+   "X": "plain",
+   "Y": "bedrock",
+   "Z": "long"
+  },
+  "C2": {
+   "X": "bedrock",
+   "Y": "long",
+   "Z": "plain"
+  },
+  "C3": {
+   "X": "plain",
+   "Y": "long",
+   "Z": "bedrock"
+  },
+  "C4": {
+   "X": "long",
+   "Y": "plain",
+   "Z": "bedrock"
+  },
+  "C5": {
+   "X": "bedrock",
+   "Y": "plain",
+   "Z": "long"
+  },
+  "C6": {
+   "X": "long",
+   "Y": "bedrock",
+   "Z": "plain"
+  },
+  "C7": {
+   "X": "bedrock",
+   "Y": "long",
+   "Z": "plain"
+  },
+  "C8": {
+   "X": "long",
+   "Y": "plain",
+   "Z": "bedrock"
+  },
+  "C9": {
+   "X": "plain",
+   "Y": "bedrock",
+   "Z": "long"
+  },
+  "C10": {
+   "X": "long",
+   "Y": "plain",
+   "Z": "bedrock"
+  },
+  "R1": {
+   "X": "plain",
+   "Y": "bedrock",
+   "Z": "long"
+  },
+  "R2": {
+   "X": "bedrock",
+   "Y": "long",
+   "Z": "plain"
+  },
+  "R3": {
+   "X": "long",
+   "Y": "plain",
+   "Z": "bedrock"
+  },
+  "R4": {
+   "X": "bedrock",
+   "Y": "long",
+   "Z": "plain"
+  },
+  "R5": {
+   "X": "long",
+   "Y": "bedrock",
+   "Z": "plain"
+  },
+  "R6": {
+   "X": "long",
+   "Y": "plain",
+   "Z": "bedrock"
+  },
+  "R7": {
+   "X": "plain",
+   "Y": "long",
+   "Z": "bedrock"
+  },
+  "R8": {
+   "X": "plain",
+   "Y": "bedrock",
+   "Z": "long"
+  },
+  "R9": {
+   "X": "bedrock",
+   "Y": "plain",
+   "Z": "long"
+  }
+ },
+ "pref": {
+  "Q001": {
+   "case": "R6",
+   "pair": [
+    "bedrock",
+    "long"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q002": {
+   "case": "C7",
+   "pair": [
+    "long",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q003": {
+   "case": "R7",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q004": {
+   "case": "C5",
+   "pair": [
+    "bedrock",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q005": {
+   "case": "R1",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q006": {
+   "case": "C10",
+   "pair": [
+    "long",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q007": {
+   "case": "C2",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q008": {
+   "case": "C7",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q009": {
+   "case": "C9",
+   "pair": [
+    "long",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q010": {
+   "case": "C10",
+   "pair": [
+    "bedrock",
+    "long"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q011": {
+   "case": "C1",
+   "pair": [
+    "long",
+    "plain"
+   ],
+   "pass1_A": "long"
+  },
+  "Q012": {
+   "case": "R5",
+   "pair": [
+    "bedrock",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q013": {
+   "case": "C5",
+   "pair": [
+    "long",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q014": {
+   "case": "C3",
+   "pair": [
+    "long",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q015": {
+   "case": "C8",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q016": {
+   "case": "C4",
+   "pair": [
+    "long",
+    "plain"
+   ],
+   "pass1_A": "long"
+  },
+  "Q017": {
+   "case": "C4",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q018": {
+   "case": "R8",
+   "pair": [
+    "bedrock",
+    "long"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q019": {
+   "case": "C4",
+   "pair": [
+    "bedrock",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q020": {
+   "case": "C9",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q021": {
+   "case": "R7",
+   "pair": [
+    "long",
+    "plain"
+   ],
+   "pass1_A": "long"
+  },
+  "Q022": {
+   "case": "C9",
+   "pair": [
+    "bedrock",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q023": {
+   "case": "C1",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q024": {
+   "case": "C6",
+   "pair": [
+    "bedrock",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q025": {
+   "case": "R8",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q026": {
+   "case": "C3",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q027": {
+   "case": "R6",
+   "pair": [
+    "long",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q028": {
+   "case": "C2",
+   "pair": [
+    "bedrock",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q029": {
+   "case": "R2",
+   "pair": [
+    "bedrock",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q030": {
+   "case": "R6",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q031": {
+   "case": "R9",
+   "pair": [
+    "long",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q032": {
+   "case": "R2",
+   "pair": [
+    "long",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q033": {
+   "case": "R5",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q034": {
+   "case": "C6",
+   "pair": [
+    "long",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q035": {
+   "case": "R4",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q036": {
+   "case": "R9",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q037": {
+   "case": "R2",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q038": {
+   "case": "R7",
+   "pair": [
+    "bedrock",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q039": {
+   "case": "C2",
+   "pair": [
+    "long",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q040": {
+   "case": "C3",
+   "pair": [
+    "bedrock",
+    "long"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q041": {
+   "case": "R3",
+   "pair": [
+    "bedrock",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q042": {
+   "case": "C8",
+   "pair": [
+    "bedrock",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q043": {
+   "case": "C7",
+   "pair": [
+    "bedrock",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q044": {
+   "case": "C10",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q045": {
+   "case": "R3",
+   "pair": [
+    "long",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q046": {
+   "case": "C6",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q047": {
+   "case": "C8",
+   "pair": [
+    "long",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q048": {
+   "case": "R4",
+   "pair": [
+    "bedrock",
+    "long"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q049": {
+   "case": "C1",
+   "pair": [
+    "bedrock",
+    "long"
+   ],
+   "pass1_A": "long"
+  },
+  "Q050": {
+   "case": "R9",
+   "pair": [
+    "bedrock",
+    "long"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q051": {
+   "case": "R5",
+   "pair": [
+    "long",
+    "plain"
+   ],
+   "pass1_A": "long"
+  },
+  "Q052": {
+   "case": "R4",
+   "pair": [
+    "long",
+    "plain"
+   ],
+   "pass1_A": "long"
+  },
+  "Q053": {
+   "case": "R3",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "bedrock"
+  },
+  "Q054": {
+   "case": "R1",
+   "pair": [
+    "long",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q055": {
+   "case": "C5",
+   "pair": [
+    "bedrock",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q056": {
+   "case": "R8",
+   "pair": [
+    "long",
+    "plain"
+   ],
+   "pass1_A": "plain"
+  },
+  "Q057": {
+   "case": "R1",
+   "pair": [
+    "bedrock",
+    "long"
+   ],
+   "pass1_A": "bedrock"
+  }
+ }
+}

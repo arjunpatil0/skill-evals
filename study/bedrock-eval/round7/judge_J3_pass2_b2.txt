@@ -1,0 +1,38 @@
+Q039 | B | names mgmt-time split, runway and capital terms with kill criteria
+Q040 | A | specific: detach, sleep, incremental saves, pre-reg rerun
+Q041 | B | "returned to service" is not proof of fix; margin may not absorb next anomaly
+Q042 | B | adds ToS/follow-up routing and native-ship risk
+Q043 | B | URLs from memory plus silent partial download is the likeliest failure
+Q044 | A | uncalibrated estimates, no control arm, shared-LLM judges
+Q045 | A | embargo, bot block, abstract passed off as full text
+Q046 | A | pretraining leak and load-vs-diameter shift, grid fairness
+Q047 | B | inactive users, runway, monetisation, cold start
+Q048 | A | detach, sleep, end-only save, pre-reg compromise on rerun
+Q049 | A | native Windows programs and HOME checks with cheap test
+Q050 | B | same core risks plus seeds and fp32 baseline
+Q051 | B | stages are one model agreeing; pilots are the real signal
+Q052 | B | effective sample size tiny; noise rationale never exercised on clean CWRU
+Q053 | B | machine/room shift may dominate; labelled data scarce
+Q054 | B | checks whether Whip still owns TV Time and user count is current
+Q055 | A | random/hand baselines first, plus leakage
+Q056 | A | BN leak, under-tuned MAE, single dataset
+Q057 | A | slip, anomaly, and notes flight record overstated
+Q058 | B | pretraining/BN leakage and nested LODO fix
+Q059 | A | URLs from memory and silent failures ranked first with count check
+Q060 | B | non-shell tools and python get literal or /c paths
+Q061 | A | non-shell contexts and MSYS conversion limits
+Q062 | A | calibration set, clipping fault impulses, sim gap
+Q063 | B | embargo plus silent abstract-as-full-text and wrong competitor
+Q064 | B | ToS/automation routing and native threading risk
+Q065 | A | CRLF, stale URLs, count check with cheap tests
+Q066 | A | data availability, willingness to pay, baselines
+Q067 | A | native ship, demand unvalidated, cheap tests
+Q068 | A | edge, unit economics, investor appetite
+Q069 | A | runway if round slips, no revenue, self-reported users
+Q070 | A | python wheel, CPU-only torch, venv, user's ask-first rule
+Q071 | B | static fire can find fault stalling program; "full" ambiguous
+Q072 | B | ownership and stale user count checks
+Q073 | A | embargo, blocked fetch, wrong competitor with fallback
+Q074 | B | Normal files likely 48 kHz and healthy-class fold undefined
+Q075 | A | leaky split and operation order besides calibration
+Q076 | B | concrete backtest and shop-data checks

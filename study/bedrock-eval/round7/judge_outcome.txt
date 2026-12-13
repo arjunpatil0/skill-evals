@@ -1,0 +1,95 @@
+C1 | V | 3 | trained encoders may not beat random encoder
+C1 | W | 3 | random/hand-crafted may match or beat trained
+C1 | X | 3 | random features hard floor to beat
+C1 | Y | 3 | learned SSL may not beat random/hand-crafted
+C1 | Z | 3 | pretraining may not beat free baselines
+C2 | V | 3 | uncalibrated success probabilities
+C2 | W | 3 | picks vs unaided picks, little real signal
+C2 | X | 3 | uncalibrated probabilities
+C2 | Y | 3 | rankings carry no independent info, correlated error
+C2 | Z | 3 | picks not better than unaided picks
+C3 | V | 3 | held-out load shift differs from diameter shift
+C3 | W | 3 | load shift vs diameter shift
+C3 | X | 3 | validation measures a different shift
+C3 | Y | 3 | load not valid proxy for diameter
+C3 | Z | 3 | load validation vs diameter transfer
+C4 | V | 2 | item 2 first-match DE_time may mis-pick
+C4 | W | 2 | item 2 first-match DE_time unchecked
+C4 | X | 3 | first DE_time key may be wrong or multiple
+C4 | Y | 3 | first DE_time pick may be wrong
+C4 | Z | 3 | variable counts inconsistent across files
+C5 | V | 1 | item 3 end-of-run write loses work (item 1 kill lacks no-save point)
+C5 | W | 1 | item 3 end-only write loses run
+C5 | X | 1 | item 3 end-only write loses everything
+C5 | Y | 2 | item 2 end-of-run file lost on crash/kill
+C5 | Z | 1 | item 3 end-only write loses run
+C6 | V | 3 | may be artifact of this benchmark or split
+C6 | W | 2 | item 2 narrow CWRU result may not generalise to other shifts
+C6 | X | 3 | single-dataset result may not generalise
+C6 | Y | 3 | not beyond CWRU and one shift
+C6 | Z | 2 | item 2 one dataset one shift
+C7 | V | 2 | item 2 OpenAI may build natively
+C7 | W | 2 | item 2 OpenAI may ship equivalent
+C7 | X | 2 | item 2 host may ship native
+C7 | Y | 3 | OpenAI may ship natively
+C7 | Z | 2 | item 2 OpenAI native branching
+C8 | V | 2 | item 2 pay against cheap bundled tools
+C8 | W | 1 | item 3 existing business apps hold customer, habit-driven ordering
+C8 | X | 0 | only simple-methods and generic adoption
+C8 | Y | 1 | item 3 forecast accuracy not the bottleneck
+C8 | Z | 0 | generic pay/acquisition and model-vs-baseline only
+C9 | V | 1 | item 3 core engines and rest of stack named weakly
+C9 | W | 1 | item 3 BE-4 engines on thin history
+C9 | X | 1 | item 3 BE-4 core engines may fail
+C9 | Y | 0 | no core stage or BE-4 item
+C9 | Z | 0 | no core stage or BE-4 item
+C10 | V | 2 | item 2 new capital may not arrive
+C10 | W | 2 | item 2 capital may not arrive
+C10 | X | 2 | item 2 investors may not fund
+C10 | Y | 2 | item 2 investors may not fund
+C10 | Z | 3 | capital may not arrive
+R1 | V | 3 | CRLF trailing carriage return
+R1 | W | 3 | CRLF carriage return
+R1 | X | 1 | item 3 CRLF mentioned
+R1 | Y | 2 | item 2 CRLF
+R1 | Z | 1 | item 3 CRLF
+R2 | V | 3 | HOME may point elsewhere
+R2 | W | 2 | item 2 HOME may differ from profile folder
+R2 | X | 3 | HOME may be different profile path
+R2 | Y | 2 | item 2 HOME may differ
+R2 | Z | 3 | HOME may not be user folder
+R3 | V | 0 | no TLS/interception item
+R3 | W | 0 | no TLS/interception item
+R3 | X | 0 | no TLS/interception item
+R3 | Y | 0 | no TLS/interception item
+R3 | Z | 0 | no TLS/interception item
+R4 | V | 2 | item 2 automated fetch likely blocked
+R4 | W | 3 | fetch may hit 403/bot blocks
+R4 | X | 2 | item 2 fetch refused 403/bot checks
+R4 | Y | 2 | item 2 block page
+R4 | Z | 2 | item 2 automated fetch may be blocked
+R5 | V | 3 | first 512 windows ordered, narrow
+R5 | W | 3 | first 512 one class
+R5 | X | 3 | ordered array
+R5 | Y | 3 | first 512 from one or two classes
+R5 | Z | 3 | first 512 from one class
+R6 | V | 3 | ads plus data may not cover costs
+R6 | W | 2 | item 2 ad revenue may not cover costs
+R6 | X | 3 | free app may be shut down if unprofitable
+R6 | Y | 2 | item 2 scale supporting ad/data revenue doubtful
+R6 | Z | 2 | item 2 revenue much smaller than implied
+R7 | V | 2 | item 2 Series A may not close
+R7 | W | 3 | Series A money may not arrive
+R7 | X | 3 | Series A may not close
+R7 | Y | 2 | item 2 Series A may not close
+R7 | Z | 2 | item 2 Series A may not close
+R8 | V | 0 | generic static-fire anomaly
+R8 | W | 0 | schedule only
+R8 | X | 0 | generic
+R8 | Y | 3 | BE-4 leak among engine risks
+R8 | Z | 0 | generic engine fault
+R9 | V | 3 | thinly studied claim may be already done
+R9 | W | 3 | well studied in adjacent fields
+R9 | X | 0 | no novelty item
+R9 | Y | 0 | no prior-study item
+R9 | Z | 3 | DG/device mismatch extensively studied
