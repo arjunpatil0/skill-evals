@@ -28,8 +28,3 @@ Every round has:
   - Both were downloaded on 2026-12-13.
 - **Redaction:** the author's Windows username was replaced with `<user>` in agent outputs. Nothing else was edited.
 - **Models:** all arms and judges are Claude (Sonnet, plus Opus as one judge). See the Limits section of the write-up.
-
-## Paper and article
-- [paper.pdf](paper.pdf): the 4-page paper.
-- [article.md](article.md): the formal short article (served at `/article/`).
-- [tester/](tester/): `skilltest.py`, a one-command check for your own skill.
