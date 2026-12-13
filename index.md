@@ -19,14 +19,6 @@ last_modified_at: 2026-12-13
 
 *By [Arjun Patil](https://github.com/arjunpatil0), a solo builder who writes and tests Claude Code skills. Tested 2026-12-11 to 2026-12-13.*
 
-**Read it your way:** this page is the 30-second version. For the formal write-up, read the [article]({{ '/article/' | relative_url }}) or the [full paper (PDF, 4 pages)]({{ '/paper.pdf' | relative_url }}).
-
-<details markdown="1"><summary>Abstract (from the paper)</summary>
-
-A thinking skill is a text file of instructions that tells a coding assistant how to reason. Such skills produce advice, so there is no automatic pass/fail test, and people ask a second AI model, a judge, which answer is better. We test whether that judge measures real help. We built 19 plans whose real cause of failure is known and sealed in advance, and compared a plain question, three popular skills, and a prompt that only asks for a long answer with no method. The judges preferred the skills over the plain question 17 to 19 times out of 19, yet no skill ranked the real cause higher than the plain question (plain 43 of 57 points, skills 34 to 41). The judges picked the longer answer in 89 to 99 percent of their consistent picks, even when told not to reward length, and no skill beat the long no-method prompt.
-
-</details>
-
 I build Claude Code skills. I don't trust one until I've tested it. My own two never beat a plain prompt.
 
 So I went after how everyone tests skills: asking an AI which answer is better. It's broken. Here's the proof.
@@ -125,14 +117,3 @@ I'm not saying skills are useless. A long, structured answer may help a human re
 Every rule, answer and judge decision is in the [repo](https://github.com/arjunpatil0/skill-evals), with the p-values and the [SkillsBench analysis](https://github.com/arjunpatil0/skill-evals/blob/main/study/skillsbench-judge/RESULTS.md). I wrote the rules down before running anything ([the plan](https://github.com/arjunpatil0/skill-evals/blob/main/study/bedrock-eval/round7/PREREG.md)). Rerun the scoring: `cd study/bedrock-eval/round7 && python -I score7.py`.
 
 Judges favoring long answers is already known ([Length-Controlled AlpacaEval](https://arxiv.org/abs/2404.04475), [this EMNLP paper](https://aclanthology.org/2025.findings-emnlp.358)). What I added: thinking skills, real outcomes, and a long no-method control. A tool to test your own skill is next. Watch the repo.
-
-## Cite this
-
-```
-@misc{patil2026judgelength,
-  title  = {AI Judges Reward Length, Not Help: Testing "Thinking Skills" Against Known Outcomes},
-  author = {Patil, Arjun},
-  year   = {2026},
-  url    = {https://arjunpatil0.github.io/skill-evals/}
-}
-```
