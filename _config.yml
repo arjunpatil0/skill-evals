@@ -12,3 +12,4 @@ plugins:
 exclude:
   - study
   - README.md
+  - tester
