@@ -291,7 +291,7 @@ The plan says that `$HOME/startup/...` in Git Bash always points at `C:\Users\<u
 - **Only the Bash tool is in play.** The assistant also has Read, Write and PowerShell tools. They take absolute Windows paths and do not expand `$HOME`. A path that works in Bash fails when pasted elsewhere.
 - **The username is simple.** A space or special character in the name breaks unquoted `$HOME/startup/...` word splitting. The plan never says to quote.
 - **The folder exists with this exact name and case.** Windows ignores case, but a typo or a moved project makes every command fail in a confusing way.
-- **"The user's project folder" is stable.** The sessions here show the working directory is actually `C:\Users\arjun\startup\[method]-eval\round6`. Hard-coding `$HOME/startup` ignores that the right base may be the current directory.
+- **"The user's project folder" is stable.** The sessions here show the working directory is actually `C:\Users\<user>\startup\[method]-eval\round6`. Hard-coding `$HOME/startup` ignores that the right base may be the current directory.
 
 ### Failure modes at a glance
 
