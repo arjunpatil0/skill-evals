@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" role="img" aria-labelledby="t d">
 <title id="t">Skill vs a long prompt with no method: the judge does not prefer the skill</title>
-<desc id="d">Sonnet AI judge picks, skill wins to long-prompt wins, out of 19 plans, with picks that flipped when the order was swapped dropped: FirstPrinciples 1 to 18, RedTeam 6 to 7, Premortem 5 to 9. No skill beat the long prompt.</desc>
+<desc id="d">AI judge picks, skill wins to long-prompt wins, out of 19 plans, with picks that flipped when the order was swapped dropped: FirstPrinciples 1 to 18, RedTeam 6 to 7, Premortem 5 to 9. No skill beat the long prompt.</desc>
 <style>
 text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#24292f}
 .h{font-size:22px;font-weight:700}
@@ -17,7 +17,7 @@ text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#2429
 <text class="h" x="24" y="38">Skill vs long prompt (as long or longer, no method)</text>
 <rect x="24" y="57" width="16" height="16" rx="3" fill="#257de0"/><text x="46" y="70" style="font-size:15px;font-weight:700;fill:#257de0">skill wins</text>
 <rect x="150" y="57" width="16" height="16" rx="3" fill="#8a8f98"/><text x="172" y="70" style="font-size:15px;font-weight:700;fill:#57606a">long prompt wins</text>
-<rect x="331" y="58" width="14" height="14" rx="3" fill="#fff" stroke="#c9ced4" stroke-width="1.5"/><text x="352" y="70" style="font-size:15px;fill:#57606a">judge flipped, not counted</text>
+<rect x="331" y="58" width="14" height="14" rx="3" fill="#fff" stroke="#c9ced4" stroke-width="1.5"/><text x="352" y="70" style="font-size:15px;fill:#57606a">judge changed its mind, not counted</text>
 <text class="l" x="176" y="115">FirstPrinciples</text>
 <rect class="sq" style="animation-delay:0.00s" x="190" y="100" width="18" height="18" rx="3" fill="#257de0"/>
 <rect class="sq" style="animation-delay:0.05s" x="212" y="100" width="18" height="18" rx="3" fill="#8a8f98"/>
@@ -82,5 +82,5 @@ text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#2429
 <rect class="sq" style="animation-delay:1.20s" x="587" y="225" width="16" height="16" rx="3" fill="#fff" stroke="#c9ced4" stroke-width="1.5"/>
 <text class="v fade" x="616" y="239"><tspan fill="#257de0">5</tspan>&#8211;<tspan fill="#57606a">9</tspan></text>
 <text class="n" x="190" y="300">Each square is one of the 19 plans, judged by the AI judge.</text>
-<text class="fade" x="24" y="336" style="font-size:17px;font-weight:700">Once length is matched, no skill beats the long prompt.</text>
+<text class="fade" x="24" y="336" style="font-size:17px;font-weight:700">Against a no-method long answer, no skill wins.</text>
 </svg>

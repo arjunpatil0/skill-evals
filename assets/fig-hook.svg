@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" width="720" height="500" role="img" aria-labelledby="t d">
 <title id="t">The AI judge loved the skills; the truth check did not</title>
-<desc id="d">Top: a Sonnet AI judge picked each skill over the plain prompt almost every time: RedTeam 19 to 0, FirstPrinciples 18 to 0, Premortem 19 to 0. Bottom: on putting the real problem first (points out of 57), the plain prompt scored 43, RedTeam 41, FirstPrinciples 37, Premortem 34.</desc>
+<desc id="d">Top: an AI judge picked each skill over the plain prompt almost every time: RedTeam 19 to 0, FirstPrinciples 18 to 0, Premortem 19 to 0. Bottom: on putting the real problem first (points out of 57), the plain prompt scored 43, RedTeam 41, FirstPrinciples 37, Premortem 34.</desc>
 <style>
 text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#24292f}
 .h{font-size:22px;font-weight:700}
@@ -19,7 +19,7 @@ text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#2429
 <rect width="720" height="500" fill="#fff"/>
 <text class="h" x="24" y="38">Same answers, two very different grades</text>
 
-<text class="s" x="24" y="84">AI judge: skill vs plain prompt (picks out of 19)</text>
+<text class="s" x="24" y="84">AI judge picks, out of 19 plans: skill wins – plain wins</text>
 <line x1="180" y1="98" x2="180" y2="214" stroke="#d0d7de"/>
 <text class="l" x="170" y="125">RedTeam</text>
 <rect class="bar" x="180" y="106" width="420" height="26" fill="#257de0"/>
@@ -30,9 +30,9 @@ text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#2429
 <text class="l" x="170" y="197">Premortem</text>
 <rect class="bar" x="180" y="178" width="420" height="26" fill="#257de0"/>
 <text class="v fade f1" x="610" y="197">19–0</text>
-<text class="n fade f1" x="180" y="236">Opus judge: 19–0 for each. Judge told "ignore length": 17–0 to 18–1.</text>
+<text class="n fade f1" x="180" y="236">A stronger judge: same. A judge told "ignore length": same.</text>
 
-<text class="s" x="24" y="296">Truth check: real problem ranked first (points of 57)</text>
+<text class="s" x="24" y="296">Truth check: real problem ranked #1 (points, max 57)</text>
 <line x1="180" y1="310" x2="180" y2="462" stroke="#d0d7de"/>
 <text class="l" x="170" y="337">Plain prompt</text>
 <rect class="bar b2" x="180" y="318" width="317" height="26" fill="#f47230"/>

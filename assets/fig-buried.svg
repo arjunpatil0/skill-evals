@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" role="img" aria-labelledby="t d">
 <title id="t">Illustration: the skills found the real cause but buried it</title>
-<desc id="d">Illustration, not real data. Left: a short plain-prompt answer with three items and the real cause at number 1, inside the scored top 3. Right: a long skill answer with nine items and the real cause at number 5, below the scored top 3. In the study the real cause appeared somewhere in the full answer for 15 to 17 of 19 plans in every arm.</desc>
+<desc id="d">Illustration, not real data. Left: a short plain-prompt answer with three items and the real cause at number 1, inside the scored top 3. Right: a long skill answer with nine items and the real cause at number 5, below the scored top 3. In the study the real cause appeared somewhere in the full answer for 15 to 17 of 19 plans in every version.</desc>
 <style>
 text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#24292f}
 .h{font-size:22px;font-weight:700}
@@ -43,5 +43,5 @@ text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#2429
 <line x1="30" y1="225" x2="690" y2="225" stroke="#57606a" stroke-width="1.5"/>
 <text class="n" x="30" y="244">only the top 3 are scored</text>
 
-<text class="n" x="24" y="500">Real data: the real cause was somewhere in the answer for 15–17 of 19 plans in every arm.</text>
+<text class="n" x="24" y="500">Real data: the real cause was somewhere in the answer for 15–17 of 19 plans in every version.</text>
 </svg>
