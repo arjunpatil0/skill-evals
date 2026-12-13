@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440" role="img" aria-labelledby="t d">
+<title id="t">How each plan was tested</title>
+<desc id="d">Each of 19 real plans, with its real cause sealed in advance, goes to three prompts: a plain question, a thinking skill, and a long prompt asking for about 450 words with no method. Every answer is graded twice: a truth check against the sealed real cause, and an AI judge that compares two answers without the answer key, asked twice with the order swapped.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8f98"/></marker>
+</defs>
+<style>
+text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#24292f}
+.h{font-size:22px;font-weight:700}
+.b{font-size:17px;font-weight:700;text-anchor:middle}
+.n{font-size:14px;fill:#57606a;text-anchor:middle}
+.ln{fill:none;stroke:#c9ced4;stroke-width:2}
+.dot{fill:none;stroke-width:5;stroke-linecap:round;stroke-dasharray:0 18;animation:flow 1.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-18}}
+.box{animation:fade .6s ease-out both}
+.d1{animation-delay:.3s}.d2{animation-delay:.6s}.d3{animation-delay:.9s}
+@keyframes fade{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="720" height="440" fill="#fff"/>
+<text class="h" x="24" y="36">How each plan was tested</text>
+
+<!-- lines: plan -> prompts -> merge -> graders -->
+<g class="ln" marker-end="url(#a)">
+<path d="M140 240 C160 240 160 120 182 120"/>
+<path d="M140 240 L182 240"/>
+<path d="M140 240 C160 240 160 360 182 360"/>
+</g>
+<g class="ln">
+<path d="M376 120 C410 120 410 240 432 240"/>
+<path d="M376 240 L432 240"/>
+<path d="M376 360 C410 360 410 240 432 240"/>
+</g>
+<g class="ln" marker-end="url(#a)">
+<path d="M432 240 C452 240 452 160 474 160"/>
+<path d="M432 240 C452 240 452 330 474 330"/>
+</g>
+<g class="dot">
+<path stroke="#f47230" d="M140 240 C160 240 160 120 182 120 M376 120 C410 120 410 240 432 240"/>
+<path stroke="#257de0" d="M140 240 L182 240 M376 240 L432 240"/>
+<path stroke="#8a8f98" d="M140 240 C160 240 160 360 182 360 M376 360 C410 360 410 240 432 240"/>
+<path stroke="#57606a" d="M432 240 C452 240 452 160 474 160 M432 240 C452 240 452 330 474 330"/>
+</g>
+
+<g class="box">
+<rect x="16" y="190" width="124" height="100" rx="8" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+<text class="b" x="78" y="226">A real plan</text>
+<text class="n" x="78" y="250">19 in total</text>
+<text class="n" x="78" y="272">outcome known</text>
+</g>
+
+<g class="box d1">
+<rect x="184" y="88" width="192" height="64" rx="8" fill="#fff" stroke="#f47230" stroke-width="2.5"/>
+<text class="b" x="280" y="116">Plain question</text>
+<text class="n" x="280" y="138">"weakest assumptions?"</text>
+<rect x="184" y="208" width="192" height="64" rx="8" fill="#fff" stroke="#257de0" stroke-width="2.5"/>
+<text class="b" x="280" y="236">With a skill</text>
+<text class="n" x="280" y="258">3 skills tested</text>
+<rect x="184" y="328" width="192" height="64" rx="8" fill="#fff" stroke="#8a8f98" stroke-width="2.5"/>
+<text class="b" x="280" y="356">Long prompt</text>
+<text class="n" x="280" y="378">~450 words, no method</text>
+</g>
+
+<g class="box d2">
+<rect x="476" y="112" width="230" height="96" rx="8" fill="#fff" stroke="#2a9d5c" stroke-width="2.5"/>
+<text class="b" x="591" y="142">Truth check</text>
+<text class="n" x="591" y="166">top 3 vs sealed real cause</text>
+<text class="n" x="591" y="188">3, 2 or 1 points; max 57</text>
+<rect x="476" y="282" width="230" height="96" rx="8" fill="#fff" stroke="#57606a" stroke-width="2.5"/>
+<text class="b" x="591" y="312">AI judge</text>
+<text class="n" x="591" y="336">picks 1 of 2, no answer key</text>
+<text class="n" x="591" y="358">asked twice, order swapped</text>
+</g>
+<text class="n box d3" x="360" y="428">Rules written down before anything ran.</text>
+</svg>

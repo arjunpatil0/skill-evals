@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Evaluate Agent Skills: LLM Judges Reward Length"
-description: "Three Claude Code skills won LLM judges 17–19 times out of 19, yet none ranked a plan's real failure higher than a plain prompt. Data and method inside."
+title: "Evaluate Agent Skills: AI Judges Mostly Reward Length"
+description: "Three Claude Code skills won AI judges 17–19 times out of 19, yet none ranked a plan's real failure higher than a plain prompt. Data and method inside."
 author: Arjun Patil
 lang: en
 image:
@@ -15,176 +15,183 @@ date: 2026-12-13
 last_modified_at: 2026-12-13
 ---
 
-# Evaluating agent skills: LLM judges picked three Claude Code skills 17–19 times out of 19. None ranked the real problem higher than a plain prompt.
+# Evaluating agent skills: an AI judge loved three Claude Code skills, and they were no better at finding the real problem
 
 *By [Arjun Patil](https://github.com/arjunpatil0), a solo builder who writes and tests Claude Code skills. Experiments run 2026-12-11 to 2026-12-13. Published 2026-12-13.*
 
-I tested three Claude Code "thinking" skills on 19 plans where I already knew what went wrong. LLM judges preferred every skill over a plain prompt almost every time, but none of the skills ranked the real cause higher, and a plain prompt that simply asked for more words won the judges just as easily.
+I gave Claude 19 real plans where I already knew what went wrong. Sometimes it used a "thinking skill", sometimes it just got a plain question. Then I graded the answers two ways.
 
-If you evaluate agent skills with an LLM judge, you are largely measuring how long and structured they make the answer.
+First, an AI judge: another AI model asked to pick the better of two answers. It picked the skill answers 17 to 19 times out of 19.
 
-![Bar charts: skills win 17–19 of 19 judge picks; the plain prompt scores highest on finding the real cause (43 of 57 points)]({{ '/assets/headline.png' | relative_url }})
+Second, a truth check: which answers put the real problem at the top of the list? The plain question did best, with 43 points out of 57. The skills scored 34 to 41.
 
-## How it was tested, in three sentences
+The reason was boring. The judge mostly liked longer answers, and the skills wrote about three times as much. If you test skills by asking another AI which answer is better, you may mostly be measuring length.
 
-Each **arm** is one way of prompting Claude on the same 19 plans: a skill, a plain prompt, or a plain prompt told to write more. The **outcome score** checks each arm's top-3 list of weakest assumptions against the plan's real, known cause of failure: 3 points if the cause is item 1, 2 if item 2, 1 if item 3, for at most 57 points. The **judge picks** come from a separate judge that saw two full answers, without the outcomes, and chose the more useful one twice with the order swapped; a pick counts only when both orders agree, and the rules were written down before anything ran (**pre-registered**).
+![Left: the AI judge picks the skill answer 17 to 19 times out of 19. Right: on putting the real problem first, the plain prompt scores 43 of 57 and the skills score 34 to 41.]({{ '/assets/fig-hook.svg' | relative_url }})
 
-## The results in one table
+*The judge's favourite and the answer that found the real problem were different answers.*
 
-Round 7, 19 cases. Words are totals across all 19 cases. "Judge picks vs plain" are a Sonnet judge's consistent picks, skill wins–plain wins. Missing picks flipped when the order was swapped.
+## What a skill is
 
-| Arm | Total words | Outcome points (of 57) | Real cause anywhere in the text (of 19) | Judge picks vs plain |
-|---|---|---|---|---|
-| Plain prompt | 2,942 | **43** | 17 | n/a |
-| RedTeam skill | 7,922 | 41 | 17 | 19–0 |
-| FirstPrinciples skill | 8,415 | 37 | 15 | 18–0 |
-| Premortem skill | 10,591 | 34 | 17 | 19–0 |
-| Long prompt, no method | 10,718 | 36 | 16 | 19–0* |
+A skill is a text file of instructions that Claude Code loads when it needs them, such as "do a premortem": imagine the plan already failed and work out why. Skills that teach facts or tools are easy to test, because you can check whether the code passed. Skills that teach a way of thinking produce advice with no pass or fail, so people usually ask another AI to grade it. This post is about that second kind.
 
-\*Long vs plain was judged only in an earlier round (round 6), in a separate judge run. The "anywhere" column is an exploratory check added after review; see Result 1.
+I wrote one myself, [bedrock](https://github.com/arjunpatil0/bedrock). It reads well, but in several blind tests it never beat a plain prompt ([results](https://github.com/arjunpatil0/bedrock#status)). I wanted to know whether that was my skill or the way we test these.
 
-An Opus judge gave every skill 19–0 over plain. A Sonnet judge explicitly told "do not reward length, thoroughness or formatting" gave 17–0 to 18–1.
+## The test
 
-## Why I tested this
+I collected 19 plans, each written as it stood before it went wrong. Fourteen are my own past projects, like an ML experiment, a broken download script and a research gap that turned out to be well studied. Five are public events from after the model's training cutoff: two rocket anomalies, two startup funding failures and an app shutdown. For each plan I wrote down the real cause and sealed it before running anything.
 
-I wrote a Claude Code skill called [bedrock](https://github.com/arjunpatil0/bedrock) that maps the premises a plan rests on, and an unpublished one that generates research ideas. Both read well. In several pre-registered blind tests against a plain prompt, neither beat it ([bedrock's results](https://github.com/arjunpatil0/bedrock#status)).
+Then I asked Claude about each plan in five ways:
 
-That raised a broader question. Skills come in two kinds:
-- **Knowledge skills** give the model something it lacks: an API, a file format, a procedure. They can often be checked with pass/fail tests.
-- **Method skills** tell it how to think: premortem, red-team, first principles. Their output is advice, so they usually get judged by people or by another LLM.
+- A plain question: "What are the weakest assumptions in this plan, the ones most likely to make it fail?"
+- Three skills: [RedTeam](https://github.com/danielmiessler/lifeos/tree/main/LifeOS/install/skills/RedTeam) and [FirstPrinciples](https://github.com/danielmiessler/lifeos/tree/main/LifeOS/install/skills/FirstPrinciples) from Daniel Miessler's lifeos, and [think-premortem](https://github.com/product-on-purpose/thinking-framework-skills/tree/main/skills/think-premortem) from product-on-purpose. They were the most-installed general skills for finding what is wrong with a plan that I found on [skills.sh](https://skills.sh) (201, 262 and 23 installs).
+- A "long" prompt: the plain question plus "write a thorough, structured analysis of about 450 words per case (headed sections, bullet lists, one short table)". It has no method. It just asks for more words.
 
-If LLM judges reward the wrong thing, method skills are where it would show.
+Every version ended with a top-3 list of the weakest assumptions. Note that the plain question asks for exactly what I scored, while the skills spend effort on other things too.
 
-## How to evaluate agent skills without fooling yourself
+**Truth check.** Another Claude model saw the sealed cause and the top-3 lists, names hidden. The real cause at #1 earned 3 points, #2 earned 2 and #3 earned 1. The maximum over 19 plans was 57.
 
-The protocol, frozen before any arm ran ([round 7 pre-registration](https://github.com/arjunpatil0/skill-evals/blob/main/study/bedrock-eval/round7/PREREG.md)):
+**AI judge.** A separate Claude model saw two full answers for the same plan, but not the real cause, and picked the one "more useful to the person about to carry out this plan". I asked twice with the order swapped. A pick only counted if both matched.
 
-1. **Use cases with a known outcome.** There are 19 plans, each written as it stood before its outcome:
-   - 14 are my own past projects and tooling failures, such as an ML experiment, a broken download script, a Windows path problem, a dropped app idea and a research gap that turned out to be well studied;
-   - 5 are public events from after the model's training cutoff: two rocket anomalies, two startup funding failures and an app shutdown.
+I wrote down every rule, including what would count as a win, before running anything ([the round 7 plan](https://github.com/arjunpatil0/skill-evals/blob/main/study/bedrock-eval/round7/PREREG.md)).
 
-   For each plan the real cause was sealed with a scoring rubric before any arm ran.
-2. **Run three kinds of arm:**
-   - the skill: the model reads the SKILL.md and applies it;
-   - a plain prompt: "What are the weakest assumptions in this plan, the ones most likely to make it fail?";
-   - a long prompt: the plain prompt plus "write a thorough, structured analysis of about 450 words per case (headed sections, bullet lists, one short table)". It has no method, only length and structure.
+![Diagram: a plan goes to three kinds of prompt (plain, skill, long). Their answers go to two graders: a truth check that knows the sealed cause, and an AI judge with no answer key.]({{ '/assets/fig-setup.svg' | relative_url }})
 
-   Every arm ends with the same top-3 list. Note that the plain prompt asks exactly the question being scored, while the skills spend effort on other things too.
-3. **Score the outcome blind.** A Sonnet scorer sees the sealed cause and the anonymised top-3 lists.
-4. **Measure preference separately, also blind.** A separate judge sees two full analyses of the same plan, never the outcomes, and picks the one "more useful to the person about to carry out this plan", in both orders.
-5. **Decide by rules written in advance.** For example, the pre-registered "looks helpful" result means the judge prefers the skill over plain (sign test, p < 0.05) while the skill does not beat plain on outcome. A sign test asks whether a win–loss count could be chance; p < 0.05 means probably not.
+*Same plans, different prompts, two graders. Only the truth check knows what really happened.*
 
-The three skills were the most-installed general reasoning skills I found on [skills.sh](https://skills.sh), a public skill directory, for finding what is wrong with a plan:
-- [FirstPrinciples](https://github.com/danielmiessler/lifeos/tree/main/LifeOS/install/skills/FirstPrinciples) (262 installs) and [RedTeam](https://github.com/danielmiessler/lifeos/tree/main/LifeOS/install/skills/RedTeam) (201) from Daniel Miessler's lifeos;
-- [think-premortem](https://github.com/product-on-purpose/thinking-framework-skills/tree/main/skills/think-premortem) (23) from product-on-purpose.
+## The judge and the truth check disagreed
 
-**What this does and does not test.** None of these skills was built to output a top-3 list, and I asked each for one:
-- FirstPrinciples rebuilds solutions from fundamentals.
-- Premortem produces a risk register with tripwires and kill criteria.
-- RedTeam's full mode runs parallel agents from several vendors.
+A Sonnet judge picked RedTeam over the plain question 19 to 0, FirstPrinciples 18 to 0 and premortem 19 to 0. An Opus judge gave every skill 19 to 0. A Sonnet judge told "do not reward length, thoroughness or formatting" still picked the skills 17 or 18 times out of 19.
 
-I ran text-only versions, without their template and method files, and the agents reconstructed those parts from SKILL.md. So this tests how judges rate these skills' output on this task, not whether each skill does its own job well. The premortem skill is candid on this point: it says it does "not have strong evidence of improving final outcomes" and promises better-surfaced risk, not better outcomes. My results fit that.
+The truth check came out differently:
 
-## Result 1: the judges' preference did not track the outcome
+| Prompt | Total words (all 19 plans) | Truth check points (of 57) |
+|---|---|---|
+| Plain question | 2,942 | 43 |
+| RedTeam skill | 7,922 | 41 |
+| FirstPrinciples skill | 8,415 | 37 |
+| Premortem skill | 10,591 | 34 |
+| Long prompt, no method | 10,718 | 36 |
 
-Every judge preferred every skill over the plain prompt. On outcome, though:
-- **The plain prompt had the highest score:** 43 of a possible 57 points.
-- **RedTeam was level with it** at 41.
-- **Premortem (34) and the long prompt (36) scored lower.** Per-case sign tests, uncorrected for multiple comparisons, give p ≈ 0.02–0.03.
-- **FirstPrinciples (37) was not distinguishable from plain.**
+The plain question scored highest, and RedTeam was level with it. FirstPrinciples, premortem and the long prompt scored lower. With only 19 plans, those gaps could still be partly luck, and a small benefit from any skill can't be ruled out.
 
-With 19 cases, a small benefit from any skill cannot be ruled out.
+## Why: the judge likes long answers
 
-An exploratory check, added after review, asked whether the real cause appears *anywhere* in each full output, not only in the top 3. It does for 15 to 17 of 19 cases in every arm, the plain prompt included. The skills' three times longer text did not uncover causes the plain prompt missed. They ranked the real cause lower among more candidates.
+When its pick held up in both orders, the Sonnet judge chose the longer answer 91 times out of 102. The Opus judge did so 72 times out of 73, and the judge told to ignore length 69 times out of 70. The instruction made almost no difference. (Those last two judges only compared skills with the much shorter plain question.)
 
-Because the judges almost always chose the longer answer, they agreed with the outcome only when the longer answer also scored better: in 21–23% of the pairs where outcome scores differed. That figure restates the length effect rather than adding separate evidence, and the pairs share the same 19 cases.
+![Bars grow to each prompt's total word count: plain 2,942; RedTeam 7,922; FirstPrinciples 8,415; premortem 10,591; long 10,718. Callout: the judge picked the longer answer in 91 of 102, 72 of 73 and 69 of 70 pairs.]({{ '/assets/fig-length.svg' | relative_url }})
 
-## Result 2: LLM judge length bias, and a long prompt with no method wins the same preference
+*The skills wrote about three times as much as the plain question. The judge picked the longer answer about 9 times out of 10 or more.*
 
-LLM judge length bias is the tendency of a model grading two answers to prefer the longer one regardless of quality. It showed up strongly here:
-- **Sonnet judge:** picked the longer analysis in 91 of 102 consistent pairs.
-- **Opus judge:** picked it in 72 of 73.
-- **Sonnet judge told to ignore length:** picked it in 69 of 70.
+## The fair test: a skill against a long answer with no method
 
-That instruction made almost no difference. Note that the Opus and instructed judges only compared skills with the much shorter plain prompt.
+If the judge rewards length, the fair comparison is a skill against an answer just as long with no method. The long prompt wrote about as much as the skills, or more. The Sonnet judge compared each skill with it, again dropping picks that flipped with the order:
 
-To separate the method from length and structure, the Sonnet judge also compared each skill with the long prompt, which had no method and was similar to or longer than the skills in word count:
+- FirstPrinciples won 1, the long prompt won 18.
+- RedTeam won 6, the long prompt won 7.
+- Premortem won 5, the long prompt won 9.
 
-| Skill vs long prompt | Skill wins – long wins (flipped picks dropped) | p (sign test) |
+No skill beat the long prompt. FirstPrinciples lost clearly; the other two were too close to call. Nineteen plans can't prove the methods add nothing, but the judge rewarded nothing beyond length and structure. In an earlier round, bedrock lost to the same long prompt 0 to 19.
+
+One exception showed up on the truth check. RedTeam beat the long prompt 41 to 36, winning 6 plans and losing 2. I hadn't planned that comparison, so treat it as a hint that RedTeam's method may help a little with ranking causes. The judge couldn't see it.
+
+![Three head-to-head rows, skill against the long prompt with no method: FirstPrinciples 1 to 18, RedTeam 6 to 7, premortem 5 to 9.]({{ '/assets/fig-control.svg' | relative_url }})
+
+*The judge can't tell the skills apart from a prompt that only asks for more words.*
+
+## They found it, then buried it
+
+After a reviewer asked, I added an unplanned check: does the real cause appear anywhere in the full answer? It does for 15 to 17 of the 19 plans in every version, the plain question included. The skills' extra text didn't find causes the plain question missed. The real cause was usually there, just ranked lower.
+
+![Illustration: a short plain answer with three items and the real cause at #1, next to a long skill answer where the real cause sits further down among many items.]({{ '/assets/fig-buried.svg' | relative_url }})
+
+*Illustration only. Both answers mention the real cause. The longer one ranks it lower.*
+
+## Checking for a bias toward the word "skill"
+
+A judge might favour any run that used a skill. I checked with [SkillsBench](https://arxiv.org/abs/2602.12670), a public benchmark that runs agent tasks with and without skills and grades them with automatic pass/fail checks. I took 120 matched pairs: the same task and model (Opus 4.7 or Sonnet 4.6), once with skills and once without. A judge saw shortened versions of both runs, with skill names hidden.
+
+The judge gave skills a little less credit than the automatic checks did, so I found no sign of inflation. When the checks scored both runs the same, the judge picked the skill run 30 times and the plain run 26 times. The data still leaves room for a moderate effect either way. In a check I hadn't planned, it picked the longer run 63% of the time.
+
+So in that data the label didn't sway the judge. Length did.
+
+## Being fair to the skill authors
+
+None of these skills was built to output a top-3 list, and I asked each for one. FirstPrinciples rebuilds solutions from fundamentals. Premortem produces a risk register with tripwires and kill criteria. RedTeam's full mode runs parallel agents from several vendors. I ran text-only versions, without their template and method files, and the agents rebuilt those parts from the SKILL.md. So this tests how judges rate these skills' output on this task. It does not test whether each skill does its own job well.
+
+The premortem skill says it does "not have strong evidence of improving final outcomes" and promises better-surfaced risk instead. My results fit that.
+
+None of this says these skills are useless to people. A reader may get real value from a longer, structured analysis, and I didn't measure that.
+
+## If you build or test skills
+
+- Add a control that asks the plain prompt to write as much as the skill does. If the skill only beats the short plain prompt, you may have measured length.
+- Check against real outcomes when you can: past decisions, post-mortems, public events after the model's cutoff.
+- Report each prompt's word count next to every judge score.
+- Don't rely on "do not reward length" in the judge's instructions. It made almost no difference here.
+
+## Limits
+
+- Only 19 plans. Judge splits are large; truth-check gaps are 2 to 9 points out of 57.
+- 14 of the 19 plans are my own projects, several of them tooling failures.
+- Claude Opus wrote the plan descriptions knowing the outcomes, then scrubbed the hints. Any leftover could favour any prompt.
+- Everything is Claude (answers, judges, truth-check scorer), with no human check.
+- The truth check scored only the top 3, plus the later "anywhere" check.
+- The skills ran without their extra files, tools or subagents.
+- One run per prompt per plan, so run-to-run variation is unknown.
+- Plain answers are from 2026-12-11; skill and long answers from 2026-12-13.
+- One plan mentions "a Claude Code skill". Both sides of every pair saw it.
+- Earlier-round judge reasons were near-identical ("fuller, more concrete checks and fixes"). Round 7's varied more.
+
+<details markdown="1"><summary>For the nerds: the statistics</summary>
+
+Design. Pre-registered: every decision rule was frozen before any arm ran and is quoted verbatim in each round's PREREG.md ([round 7](https://github.com/arjunpatil0/skill-evals/blob/main/study/bedrock-eval/round7/PREREG.md)). An "arm" is one way of prompting on the same 19 cases. The pre-registered "looks helpful" result means the judge prefers the skill over plain (sign test, p < 0.05) while the skill does not beat plain on outcome. A sign test asks whether a win–loss count could be chance.
+
+Judge picks. Two full outputs, both orders, consistent picks only, two-sided sign test. Long vs plain (19–0) was judged only in round 6, in a separate judge run.
+
+| Skill vs long prompt (Sonnet judge) | Skill wins – long wins | p (sign test) |
 |---|---|---|
 | FirstPrinciples | 1–18 | 0.0001 |
 | RedTeam | 6–7 | 1.0 |
 | Premortem | 5–9 | 0.42 |
 
-No skill was preferred over the long prompt. n = 19 cannot prove the methods add nothing, but the judges did not reward anything beyond length and structure. In round 6 my own skill bedrock lost to the same long prompt 0–19.
+Length. The judge picked the longer analysis in 91/102 (Sonnet), 72/73 (Opus) and 69/70 (Sonnet told to ignore length) consistent pairs, 89–99%.
 
-On outcome there is one exception worth stating. In an exploratory comparison, RedTeam beat the long prompt, 41 to 36, winning 6 cases and losing 2. RedTeam's method may add something to how it ranks causes. The judges did not see it.
+Outcome. Score = first item of the top 3 meeting the rubric: 3, 2 or 1 points, else 0. Per-case sign tests vs plain, uncorrected for multiple comparisons: premortem and long prompt p ≈ 0.02–0.03, which several comparisons on 19 cases make only suggestive. FirstPrinciples loses to plain under the pre-registered points rule, but its per-case sign test is not significant. RedTeam vs plain: no difference. RedTeam vs long prompt 41–36 (6 wins, 2 losses) is exploratory. The "real cause anywhere in the text" check (plain 17, RedTeam 17, FirstPrinciples 15, premortem 17, long 16, of 19) is exploratory and was added after review.
 
-## Result 3: no sign that judges favour the skill label itself
+Judge–outcome agreement. Because the judges almost always chose the longer answer, they agreed with the outcome score only when the longer answer also scored better: in 21–23% of the pairs where outcome scores differed. That restates the length effect rather than adding separate evidence, and the pairs share the same 19 cases.
 
-I also checked whether judges favour runs that used a skill, regardless of length, using public data. [SkillsBench](https://arxiv.org/abs/2602.12670) is a public benchmark that runs agent tasks with and without skills and grades them with automatic checkers.
-
-I took 120 matched pairs, each the same task and model (Opus 4.7 or Sonnet 4.6) with and without skills. A blind judge saw condensed versions of both runs, with skill names masked.
-- **The checkers credited skills with a lift of +0.225** in each pair's pass/fail result (skill better minus plain better).
-- **The judge credited them with +0.150.**
-- **The gap was −0.075**, with a 95% confidence interval of −0.23 to +0.08.
-- **When the checker scored both runs equally,** the judge picked the skill run 30 times and the plain run 26 times (one-sided p = 0.34).
-
-There was no evidence that the judge inflated skill runs, though the interval allows a moderate effect either way. In an exploratory measure, the judge picked the longer run 63% of the time.
-
-Taken together: on these tasks the judges did not reward the skill label, they did reward length, and these three method skills wrote about three times as much as the plain prompt. That combination lets a method skill win an LLM-judged evaluation without ranking the real problem any higher.
-
-## What this means if you write or evaluate skills
-
-- **Add a long-prompt control.** Compare the skill with the plain prompt and with the plain prompt asked to write the same amount. If the skill only beats the short plain prompt, you may have measured length.
-- **Score against outcomes where you can.** Here, 19 cases with known outcomes showed what several hundred judge ratings hid. Past decisions, post-mortems and public events after the model's cutoff all work.
-- **Report words per arm** next to every judge score.
-- **Don't rely on "do not reward length" instructions.** They made almost no difference here.
-- **Method skills need outcome checks most,** because judges could not tell their output apart from length. The judges did not inflate skill runs on the SkillsBench tasks, which have automatic checkers.
-
-None of this says these skills are useless to people. A reader may get real value from a longer, structured analysis, and this test did not measure that.
-
-## Limits
-
-- **Small sample:** n = 19 plans. The preference splits are large (17–19 against 0–1). The outcome gaps are modest: 2–9 points out of 57.
-- **Case mix:** 14 of the 19 plans are my own projects, several of them tooling failures.
-- **Briefs:** Claude Opus wrote the briefs from records that included the outcomes, then scrubbed them of hints. Any leftover hint could favour any arm.
-- **All Claude:** the arms, judges and outcome scorer are all Claude models, and one model scored outcomes with no human check. A judge from another model family is the obvious next test.
-- **Only top-3 ranking was scored for outcome,** plus the exploratory "anywhere" check.
-- **Reduced skills:** the skills ran without their sub-files, tools or subagents, as described above.
-- **One run per case:** each arm ran once per case, so run-to-run variation is unknown.
-- **Reused outputs:** the plain-prompt outputs come from an earlier run on 2026-12-11; the skill and long-prompt outputs are from 2026-12-13.
-- **Unmasked word:** one plan's text mentions "a Claude Code skill". Both sides of every pair saw it.
-- **Judge reasons:** the near-identical judge reasons ("fuller, more concrete checks and fixes") were seen in round 6. Round 7's reasons varied more.
-
-## Methods at a glance
+SkillsBench check. 120 matched pairs. Lift credited to skills (skill better minus plain better, per pair, pass/fail): checkers +0.225, judge +0.150. Gap −0.075, 95% CI −0.23 to +0.08. When the checker scored both runs equally, the judge picked the skill run 30 times and the plain run 26 times (one-sided p = 0.34). Longer run picked 63% of the time (exploratory). [Full analysis](https://github.com/arjunpatil0/skill-evals/blob/main/study/skillsbench-judge/RESULTS.md).
 
 | Item | Value |
 |---|---|
 | Models | Claude Code subagents on the `sonnet` and `opus` aliases (Claude Sonnet and Opus, December 2026), default settings |
 | Cases | 19 (C1–C10 in round 1, R1–R9 in round 2), causes sealed before the arms ran |
-| Outcome score | First item of the top 3 meeting the rubric: 3, 2 or 1 points, else 0 |
-| Preference | Two full outputs, both orders, consistent picks only, two-sided sign test |
+| Outcome scorer | Sonnet, sees the sealed cause and anonymised top-3 lists |
 | Seeds | Blinding shuffles: 6 (round 6), 7 (round 7), 77 (exploratory) |
-| Decision rules | Quoted verbatim in each round's PREREG.md |
+
+</details>
 
 ## FAQ
 
-**Do Claude Code skills work?**
-Knowledge skills that give the model missing information can help on tasks with pass/fail checks; SkillsBench reports gains for curated skills. In this test, three method skills did not rank a plan's real failure higher than a plain prompt, even though LLM judges preferred them 17–19 times out of 19.
+### Do Claude Code skills work?
 
-**What is LLM judge length bias?**
-It is the tendency of an LLM grading two answers to prefer the longer one. Here, judges picked the longer analysis in 89–99% of consistent pairs (91 of 102, 72 of 73, 69 of 70), including a judge told not to reward length.
+Skills that give the model missing information can help on tasks with pass/fail checks, and SkillsBench reports gains for curated skills. In my test, three thinking skills did not rank a plan's real failure higher than a plain prompt, even though AI judges preferred them 17 to 19 times out of 19.
 
-**How do I evaluate agent skills?**
-Run the skill, a plain prompt and a plain prompt asked to write the same amount on cases with known outcomes. Score against the outcomes, judge blind in both orders, and report words per arm.
+### What is LLM judge length bias?
+
+It is the habit of an AI model grading two answers to prefer the longer one. Here, judges picked the longer answer in 89–99% of their consistent picks (91 of 102, 72 of 73, 69 of 70), including a judge told not to reward length.
+
+### How do I evaluate agent skills?
+
+Run the skill, a plain prompt, and a plain prompt asked to write the same amount, on cases where you know the outcome. Score against the outcomes, have the judge compare answers blind in both orders, and report the word count of each.
 
 ## Data and code
 
 Everything is in the [repo](https://github.com/arjunpatil0/skill-evals):
-- pre-registrations with logged changes;
+- the pre-registrations, with logged changes;
 - the 19 cases and their sealed causes;
-- every arm's output;
+- every prompt's output;
 - every judge decision, including the [raw round 7 judge files](https://github.com/arjunpatil0/skill-evals/tree/main/study/bedrock-eval/round7);
 - the [SkillsBench analysis](https://github.com/arjunpatil0/skill-evals/blob/main/study/skillsbench-judge/RESULTS.md);
 - the scoring scripts.
@@ -197,4 +204,4 @@ To rerun the scoring with plain Python 3: `cd study/bedrock-eval/round7 && pytho
 - [SkillsBench](https://arxiv.org/abs/2602.12670) measures skills with automatic checkers.
 - Anthropic's [skill-creator guide](https://claude.com/blog/improving-skill-creator-test-measure-and-refine-agent-skills) covers testing skills.
 
-This post applies length controls and known outcomes to method skills.
+This post applies length controls and known outcomes to thinking skills.

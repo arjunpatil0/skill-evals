@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" role="img" aria-labelledby="t d">
+<title id="t">Illustration: the skills found the real cause but buried it</title>
+<desc id="d">Illustration, not real data. Left: a short plain-prompt answer with three items and the real cause at number 1, inside the scored top 3. Right: a long skill answer with nine items and the real cause at number 5, below the scored top 3. In the study the real cause appeared somewhere in the full answer for 15 to 17 of 19 plans in every arm.</desc>
+<style>
+text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#24292f}
+.h{font-size:22px;font-weight:700}
+.s{font-size:17px;font-weight:700}
+.r{font-size:15px;fill:#57606a;text-anchor:end}
+.n{font-size:14px;fill:#57606a}
+.it{fill:#e6e9ed}
+.rc{fill:#e3f4ea;stroke:#2a9d5c;stroke-width:2.5}
+.g{font-size:15px;font-weight:700;fill:#1f7a47}
+.in{animation:fade .4s ease-out both}
+@keyframes fade{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="720" height="520" fill="#fff"/>
+<rect x="590" y="14" width="114" height="28" rx="14" fill="#fff" stroke="#57606a" stroke-width="1.5"/>
+<text x="647" y="33" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#57606a">ILLUSTRATION</text>
+<text class="h" x="24" y="36">Found it, then buried it</text>
+
+<text class="s" x="30" y="84">Plain prompt: short answer</text>
+<text class="s" x="390" y="84">Skill: long answer</text>
+
+<g>
+<text class="r in" x="52" y="123">1</text><rect class="rc in" x="60" y="104" width="270" height="28" rx="5"/><text class="g in" x="74" y="123">real cause</text>
+<text class="r in" style="animation-delay:.15s" x="52" y="161">2</text><rect class="it in" style="animation-delay:.15s" x="60" y="142" width="230" height="28" rx="5"/>
+<text class="r in" style="animation-delay:.3s" x="52" y="199">3</text><rect class="it in" style="animation-delay:.3s" x="60" y="180" width="250" height="28" rx="5"/>
+</g>
+
+<g>
+<text class="r" x="412" y="123">1</text><rect class="it in" x="420" y="104" width="270" height="28" rx="5"/>
+<text class="r" x="412" y="161">2</text><rect class="it in" style="animation-delay:.15s" x="420" y="142" width="240" height="28" rx="5"/>
+<text class="r" x="412" y="199">3</text><rect class="it in" style="animation-delay:.3s" x="420" y="180" width="260" height="28" rx="5"/>
+<text class="r" x="412" y="261">4</text><rect class="it in" style="animation-delay:.45s" x="420" y="242" width="230" height="28" rx="5"/>
+<text class="r" x="412" y="299">5</text><rect class="rc in" style="animation-delay:1.6s" x="420" y="280" width="270" height="28" rx="5"/><text class="g in" style="animation-delay:1.6s" x="434" y="299">real cause</text>
+<text class="r" x="412" y="337">6</text><rect class="it in" style="animation-delay:.75s" x="420" y="318" width="250" height="28" rx="5"/>
+<text class="r" x="412" y="375">7</text><rect class="it in" style="animation-delay:.9s" x="420" y="356" width="220" height="28" rx="5"/>
+<text class="r" x="412" y="413">8</text><rect class="it in" style="animation-delay:1.05s" x="420" y="394" width="265" height="28" rx="5"/>
+<text class="r" x="412" y="451">9</text><rect class="it in" style="animation-delay:1.2s" x="420" y="432" width="235" height="28" rx="5"/>
+</g>
+
+<line x1="30" y1="225" x2="690" y2="225" stroke="#57606a" stroke-width="1.5"/>
+<text class="n" x="30" y="244">only the top 3 are scored</text>
+
+<text class="n" x="24" y="500">Real data: the real cause was somewhere in the answer for 15–17 of 19 plans in every arm.</text>
+</svg>

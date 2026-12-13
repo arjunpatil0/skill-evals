@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" width="720" height="500" role="img" aria-labelledby="t d">
+<title id="t">The AI judge loved the skills; the truth check did not</title>
+<desc id="d">Top: a Sonnet AI judge picked each skill over the plain prompt almost every time: RedTeam 19 to 0, FirstPrinciples 18 to 0, Premortem 19 to 0. Bottom: on putting the real problem first (points out of 57), the plain prompt scored 43, RedTeam 41, FirstPrinciples 37, Premortem 34.</desc>
+<style>
+text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#24292f}
+.h{font-size:22px;font-weight:700}
+.s{font-size:17px;font-weight:700}
+.l{font-size:16px;text-anchor:end}
+.v{font-size:16px;font-weight:700}
+.n{font-size:14px;fill:#57606a}
+.bar{transform-box:fill-box;transform-origin:left center;animation:grow 1.1s ease-out both}
+.b2{animation-delay:1.3s}
+.fade{animation:fade .5s ease-out both}
+.f1{animation-delay:1s}.f2{animation-delay:2.3s}
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes fade{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="720" height="500" fill="#fff"/>
+<text class="h" x="24" y="38">Same answers, two very different grades</text>
+
+<text class="s" x="24" y="84">AI judge: skill vs plain prompt (picks out of 19)</text>
+<line x1="180" y1="98" x2="180" y2="214" stroke="#d0d7de"/>
+<text class="l" x="170" y="125">RedTeam</text>
+<rect class="bar" x="180" y="106" width="420" height="26" fill="#257de0"/>
+<text class="v fade f1" x="610" y="125">19–0</text>
+<text class="l" x="170" y="161">FirstPrinciples</text>
+<rect class="bar" x="180" y="142" width="398" height="26" fill="#257de0"/>
+<text class="v fade f1" x="588" y="161">18–0</text>
+<text class="l" x="170" y="197">Premortem</text>
+<rect class="bar" x="180" y="178" width="420" height="26" fill="#257de0"/>
+<text class="v fade f1" x="610" y="197">19–0</text>
+<text class="n fade f1" x="180" y="236">Opus judge: 19–0 for each. Judge told "ignore length": 17–0 to 18–1.</text>
+
+<text class="s" x="24" y="296">Truth check: real problem ranked first (points of 57)</text>
+<line x1="180" y1="310" x2="180" y2="462" stroke="#d0d7de"/>
+<text class="l" x="170" y="337">Plain prompt</text>
+<rect class="bar b2" x="180" y="318" width="317" height="26" fill="#f47230"/>
+<text class="v fade f2" x="507" y="337">43</text>
+<text class="l" x="170" y="373">RedTeam</text>
+<rect class="bar b2" x="180" y="354" width="302" height="26" fill="#257de0"/>
+<text class="v fade f2" x="492" y="373">41</text>
+<text class="l" x="170" y="409">FirstPrinciples</text>
+<rect class="bar b2" x="180" y="390" width="273" height="26" fill="#257de0"/>
+<text class="v fade f2" x="463" y="409">37</text>
+<text class="l" x="170" y="445">Premortem</text>
+<rect class="bar b2" x="180" y="426" width="251" height="26" fill="#257de0"/>
+<text class="v fade f2" x="441" y="445">34</text>
+<line x1="600" y1="310" x2="600" y2="462" stroke="#d0d7de"/>
+<text class="n" x="600" y="484" text-anchor="middle">max 57</text>
+</svg>

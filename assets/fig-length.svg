@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440" role="img" aria-labelledby="t d">
+<title id="t">The skills wrote about three times as much as the plain prompt</title>
+<desc id="d">Total words across 19 plans: plain prompt 2,942; RedTeam 7,922; FirstPrinciples 8,415; Premortem 10,591; long prompt with no method 10,718. The AI judge picked the longer answer 91 of 102 times (Sonnet), 72 of 73 (Opus) and 69 of 70 (Sonnet told to ignore length).</desc>
+<style>
+text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#24292f}
+.h{font-size:22px;font-weight:700}
+.l{font-size:16px;text-anchor:end}
+.v{font-size:16px;font-weight:700}
+.big{font-size:28px;font-weight:700;text-anchor:middle}
+.n{font-size:14px;fill:#57606a;text-anchor:middle}
+.bar{transform-box:fill-box;transform-origin:left center;animation:grow 1.3s ease-out both}
+.fade{animation:fade .5s ease-out both;animation-delay:1.2s}
+.f2{animation-delay:1.7s}
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes fade{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="720" height="440" fill="#fff"/>
+<text class="h" x="24" y="38">Total words written across the 19 plans</text>
+<line x1="180" y1="58" x2="180" y2="250" stroke="#d0d7de"/>
+
+<text class="l" x="170" y="85">Plain prompt</text>
+<rect class="bar" x="180" y="66" width="115" height="26" fill="#f47230"/>
+<text class="v fade" x="305" y="85">2,942</text>
+<text class="l" x="170" y="123">RedTeam</text>
+<rect class="bar" x="180" y="104" width="310" height="26" fill="#257de0"/>
+<text class="v fade" x="500" y="123">7,922</text>
+<text class="l" x="170" y="161">FirstPrinciples</text>
+<rect class="bar" x="180" y="142" width="330" height="26" fill="#257de0"/>
+<text class="v fade" x="520" y="161">8,415</text>
+<text class="l" x="170" y="199">Premortem</text>
+<rect class="bar" x="180" y="180" width="415" height="26" fill="#257de0"/>
+<text class="v fade" x="605" y="199">10,591</text>
+<text class="l" x="170" y="237">Long prompt</text>
+<rect class="bar" x="180" y="218" width="420" height="26" fill="#8a8f98"/>
+<text class="v fade" x="610" y="237">10,718</text>
+
+<g class="fade f2">
+<rect x="24" y="286" width="672" height="138" rx="10" fill="#f6f8fa"/>
+<text x="360" y="318" text-anchor="middle" style="font-size:17px;font-weight:700">The judge picked the longer answer 9 times in 10 or more</text>
+<text class="big" x="136" y="366">91 / 102</text>
+<text class="n" x="136" y="394">Sonnet judge</text>
+<text class="big" x="360" y="366">72 / 73</text>
+<text class="n" x="360" y="394">Opus judge</text>
+<text class="big" x="584" y="366">69 / 70</text>
+<text class="n" x="584" y="394">told "ignore length"</text>
+</g>
+</svg>
