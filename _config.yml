@@ -13,3 +13,4 @@ exclude:
   - study
   - README.md
   - tester
+  - article.md
