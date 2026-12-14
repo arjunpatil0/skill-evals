@@ -13,9 +13,11 @@ date: 2026-12-13
 
 ## The question
 
-Plato has Socrates ask what would happen if a doctor and a pastry cook were tried before a jury of children. The cook would win, he says, and the doctor would die of hunger. The jury cannot tell what helps from what pleases.
+> "If the physician and the cook had to enter into a competition in which children were the judges, or men who had no more sense than children, as to which of them best understands the goodness or badness of food, the physician would be starved to death."
+>
+> — Plato, *Gorgias*, Socrates speaking (translated by Benjamin Jowett)
 
-Method skills face a jury of the same kind. A skill is a file of instructions that tells a coding assistant how to reason, for example by imagining that a plan has already failed and asking why. It produces advice, so no automatic test can mark it right or wrong. People ask a second language model, a judge, which answer is better. This article asks whether the judge can tell help from length.
+Method skills face judges of the same kind. A skill is a file of instructions that tells a coding assistant how to reason, for example by imagining that a plan has already failed and asking why. It produces advice, so no automatic test can mark it right or wrong. People ask a second language model, a judge, which answer is better. This article asks whether the judge can tell help from length.
 
 ## One case
 
