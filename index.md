@@ -15,6 +15,8 @@ date: 2026-12-13
 last_modified_at: 2026-12-14
 ---
 
+# Agent Skills: AI Judges Reward Length
+
 *By [Arjun Patil](https://github.com/arjunpatil0), a solo builder who writes and tests Claude Code skills. Tested 2026-12-11 to 2026-12-13.*
 
 **Read it your way:** this page is the short version. For the formal write-up, read the [article]({{ '/article/' | relative_url }}) or the [full paper (PDF, 4 pages)]({{ '/paper.pdf' | relative_url }}).
