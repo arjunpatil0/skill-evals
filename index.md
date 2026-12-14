@@ -15,8 +15,6 @@ date: 2026-12-13
 last_modified_at: 2026-12-14
 ---
 
-# The judge loved the skills. The truth did not.
-
 *By [Arjun Patil](https://github.com/arjunpatil0), a solo builder who writes and tests Claude Code skills. Tested 2026-12-11 to 2026-12-13.*
 
 **Read it your way:** this page is the short version. For the formal write-up, read the [article]({{ '/article/' | relative_url }}) or the [full paper (PDF, 4 pages)]({{ '/paper.pdf' | relative_url }}).
@@ -27,11 +25,9 @@ A thinking skill is a text file of instructions that tells a coding assistant ho
 
 </details>
 
-In Plato's *Gorgias*, Socrates imagines a trial. A doctor and a pastry cook are accused before a jury of children. The doctor offers bitter medicine and the truth. The cook offers sweets. The doctor, Socrates says, would die of hunger.
-
-I thought about that passage for three days, because I had just watched a machine take the jury's seat.
-
-## Two skills of mine, and a suspicion
+> "If the physician and the cook had to enter into a competition in which children were the judges, or men who had no more sense than children, as to which of them best understands the goodness or badness of food, the physician would be starved to death."
+>
+> — Plato, *Gorgias*, Socrates speaking (translated by Benjamin Jowett)
 
 I build Claude Code skills. A skill is a text file of instructions that Claude reads before it starts a task. I have written two. In blind tests, neither beat a plain prompt.
 
