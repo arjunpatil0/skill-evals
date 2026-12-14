@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Evaluate Agent Skills: AI Judges Mostly Reward Length"
+title: "Agent Skills: AI Judges Reward Length"
 description: "AI judges picked three Claude Code skills 17–19 times out of 19. A plain prompt still ranked the real problem highest. Full data inside."
 author: Arjun Patil
 lang: en
@@ -29,35 +29,34 @@ A thinking skill is a text file of instructions that tells a coding assistant ho
 >
 > — Plato, *Gorgias*, Socrates speaking (translated by Benjamin Jowett)
 
-I build Claude Code skills. A skill is a text file of instructions that Claude reads before it starts a task. I have written two. In blind tests, neither beat a plain prompt.
+**TLDR:** I asked an AI judge to compare answers written with three popular Claude Code skills against answers from a plain prompt. The judge picked the skills almost every time. Then I checked the answers against what really happened, and the plain prompt did best. The judge was mostly picking the longer answer.
 
-That should have settled it. Instead it left a question. Everyone who tests a skill does it the same way: they ask an AI which of two answers is better. If that judge cannot tell help from volume, then every skill that ever passed that test has proved nothing.
+I write Claude Code skills. A skill is a text file of instructions that Claude reads before it starts a task. I've written two, and in blind tests neither beat a plain prompt. The usual way to test a skill is to show two answers to an AI and ask which is better. If that judge can't tell a good answer from a long one, a pass on that test tells you very little. I tested the judge instead.
 
-So I stopped testing skills. I tested the judge.
+![The AI judge picked the skill answer 17 to 19 times out of 19. On ranking the real problem first, the plain prompt scored 43 of 57 and the skills scored 34 to 41.]({{ '/assets/fig-hook.svg' | relative_url }}){: width="720" height="500" style="height:auto"}
 
-![The AI judge picked the skill answer 17 to 19 times out of 19. On ranking the real problem first, the plain prompt scored 43 of 57 and the skills scored 34 to 41.]({{ '/assets/fig-hook.svg' | relative_url }})
+## Setup
 
-## The trial
+I collected 19 plans where I already knew why they failed. 14 are my own projects. 5 are public failures: two rocket anomalies, two startup shutdowns and one app shutdown. I wrote down the real cause of each one before running anything.
 
-I collected 19 plans where I already knew why they failed. Fourteen are my own projects. Five are public failures: two rocket anomalies, two startup shutdowns and one app shutdown. I sealed the real cause of each before I ran anything.
-
-For every plan I asked Claude for its weakest assumptions, in three ways.
+For each plan I asked Claude for the weakest assumptions, three ways:
 
 - **Plain:** one simple question.
-- **Skill:** RedTeam, FirstPrinciples or Premortem, the most-installed ones I found for this job.
-- **Long:** the plain question plus "write about 450 words with headings and bullets." No method. Only more words.
+- **Skill:** RedTeam, FirstPrinciples or Premortem. These were the most-installed skills I could find for this job.
+- **Long:** the plain question plus "write about 450 words with headings and bullets". There's no method in it, just more words.
 
-Two graders looked at the answers. The first knew the truth. It checked whether the real cause was first on the list: 3 points for first place, 2 for second, 1 for third, 57 at most. The second was an AI judge that did not know the truth. It read two answers and picked the better one. I asked every question twice with the order swapped, and threw out any pick that changed.
+Then two graders:
 
-![A real plan goes to a plain question, a skill and a long prompt. Every answer is graded by a truth check that knows the real cause and by an AI judge that doesn't.]({{ '/assets/fig-setup.svg' | relative_url }})
+- **Truth check.** It knows the real cause and checks whether it's first on the list. 3 points for first, 2 for second, 1 for third, so 57 is the maximum.
+- **AI judge.** It doesn't know the truth. It reads two answers and picks the better one. I asked every question twice with the order swapped, and threw out the picks that changed.
 
-## What the judge said
+![A real plan goes to a plain question, a skill and a long prompt. Every answer is graded by a truth check that knows the real cause and by an AI judge that doesn't.]({{ '/assets/fig-setup.svg' | relative_url }}){: width="720" height="440" style="height:auto"}
 
-Each skill beat the plain answer 18 or 19 times out of 19. A stronger judge gave all three 19 of 19. A judge told "do not reward length" still gave them 17 or 18.
+## Judge results
 
-By the judge's account, the skills were close to perfect.
+Each skill beat the plain answer 18 or 19 times out of 19. A stronger judge picked all three skills 19 out of 19. A judge told "do not reward length" still picked them 17 or 18 times.
 
-## What the truth said
+## Truth check results
 
 | Prompt | Words written (all 19 plans) | Points (max 57) |
 |---|---|---|
@@ -67,64 +66,56 @@ By the judge's account, the skills were close to perfect.
 | Long, no method | 10,718 | 36 |
 | Premortem | 10,591 | 34 |
 
-The plain question came first. RedTeam tied it. With only 19 plans, a few points could be luck, and a small benefit from a skill cannot be ruled out.
+Plain came first and RedTeam tied it. With only 19 plans a few points could be luck, so I can't rule out that a skill helps a little.
 
-## The weight of words
+## Length
 
-Look at the middle column. The skills wrote about three times as many words as the plain prompt. The judge chose the longer answer 91 times out of 102 in one comparison, 72 out of 73 in another, and 69 out of 70 in the third. Telling it to ignore length changed almost nothing.
+The middle column shows it. The skills wrote about three times as many words as the plain prompt. The judge picked the longer answer 91 times out of 102 in one comparison, 72 out of 73 in another and 69 out of 70 in the third. Telling it to ignore length barely moved those numbers.
 
-![Total words written: plain 2,942, RedTeam 7,922, FirstPrinciples 8,415, Premortem 10,591, long prompt 10,718. The AI judge picked the longer answer 91 of 102, 72 of 73 and 69 of 70 times.]({{ '/assets/fig-length.svg' | relative_url }})
+![Total words written: plain 2,942, RedTeam 7,922, FirstPrinciples 8,415, Premortem 10,591, long prompt 10,718. The AI judge picked the longer answer 91 of 102, 72 of 73 and 69 of 70 times.]({{ '/assets/fig-length.svg' | relative_url }}){: width="720" height="440" style="height:auto"}
 
-## The control
+## Skills against a long prompt
 
-If the judge rewards length, then the fair opponent for a skill is a long answer with no method in it. So I ran that match.
+If the judge likes length, the fair opponent for a skill is a long answer with no method. So I ran that. Skill wins to long-prompt wins:
 
-- FirstPrinciples won 1 to 18.
-- RedTeam won 6 to 7.
-- Premortem won 5 to 9.
+- FirstPrinciples: 1 to 18.
+- RedTeam: 6 to 7.
+- Premortem: 5 to 9.
 
-No skill beat "just write more." My own skill, bedrock, lost 0 to 19 in an earlier round.
+No skill beat the long answer. My own skill, bedrock, lost 0 to 19 in an earlier round.
 
-![Skill wins against long-prompt wins out of 19 plans: FirstPrinciples 1 to 18, RedTeam 6 to 7, Premortem 5 to 9.]({{ '/assets/fig-control.svg' | relative_url }})
+![Skill wins against long-prompt wins out of 19 plans: FirstPrinciples 1 to 18, RedTeam 6 to 7, Premortem 5 to 9.]({{ '/assets/fig-control.svg' | relative_url }}){: width="720" height="360" style="height:auto"}
 
-There is one exception. On the truth check, RedTeam beat the long answer 41 to 36. I had not planned that comparison, so it is a hint and not a result. RedTeam may help a little. The judge could not see it.
+One exception. On the truth check RedTeam beat the long answer 41 to 36. I hadn't planned that comparison, so it's a hint and not a result. RedTeam might help a little, and the judge couldn't see it.
 
-## Found, then buried
+## Where the real cause ranked
 
-A reviewer pushed me on this, so I went back and asked a different question. Does the real cause appear anywhere in the full answer, ranked or not? It does, for 15 to 17 of the 19 plans, in every version. The plain one included.
+A reviewer pushed me on this, so I checked whether the real cause shows up anywhere in the full answer, ranked or not. It does, for 15 to 17 of the 19 plans, in every version, plain included.
 
-The skills did not find more. They ranked the cause lower, somewhere past the top three, under a longer list of other worries.
+So the skills didn't find more. They put the cause lower, below the top three, under a longer list of other worries.
 
-![Illustration: a short plain answer with the real cause at #1, next to a long skill answer with the real cause at #5, below the scored top 3.]({{ '/assets/fig-buried.svg' | relative_url }})
+![Illustration: a short plain answer with the real cause at #1, next to a long skill answer with the real cause at #5, below the scored top 3.]({{ '/assets/fig-buried.svg' | relative_url }}){: width="720" height="520" style="height:auto"}
 
-## Three objections
+## Objections
 
-**"Maybe the judge likes the word skill."** I checked on SkillsBench, a public set of tasks with automatic pass/fail checks, using 120 matched pairs with and without skills. The judge showed no sign of favoring the skill. It favored the longer run, 63 percent of the time, in a check I had not planned. The sample is small, so a mild bias cannot be ruled out.
+**Maybe the judge just likes the word "skill".** I checked on SkillsBench, a public set of tasks with automatic pass/fail checks. 120 matched pairs, with and without skills. The judge showed no sign of favoring the skill. It favored the longer run 63% of the time, in a check I hadn't planned. The sample is small, so a mild bias is still possible.
 
-**"You tested the skills unfairly."** Partly, yes. None of these skills was built to produce a top-3 list, and I ran text-only versions without their extra files. So this tests how judges grade their output, not whether they do their own job. The premortem skill itself says it does "not have strong evidence of improving final outcomes." My results agree with it.
+**You tested the skills unfairly.** Partly. None of these skills was built to produce a top-3 list, and I ran text-only versions without their extra files. So this tests how judges grade their output, not whether they do their own job. The premortem skill itself says it does "not have strong evidence of improving final outcomes". My results agree with that.
 
-**"A long answer may help a human reader."** It may. I did not measure that, and I am not claiming skills are useless.
+**A long answer might help a human reader.** It might. I didn't measure it, and I'm not saying skills are useless.
 
-## A measure that became a target
+## Why
 
-Economists have a name for what happened here. When a measure becomes a target, it stops measuring. The judge's preference was meant to stand in for "this skill helps." Once it became the thing people check, length turned out to be the cheapest way to win it.
+The judge's preference was supposed to stand in for "this skill helps". Once you optimize for it, writing more is the cheapest way to win. That's Goodhart's law: when a measure becomes a target, it stops measuring. Nobody has to cheat for this to happen. That last part is my inference, not a result: a skill that makes the model write more will score well whether or not it helps, and its author may never find out.
 
-Nobody has to cheat for this to happen. That part is my inference, not a result: a skill that makes the model write more will score well whether or not it helps, and the one who wrote it may never learn why.
+I tested three skills and one kind of judge. People install files like these every day and trust them because the answers feel thorough, which is also what the judge felt. How many are in use with nothing behind them but a judge's approval? I don't know.
 
-## How many are out there
-
-I tested three skills and one judge. People install files like these every day. They trust them because the answers feel thorough, which is the same thing the judge felt.
-
-How many are in use right now with nothing behind them except a judge's approval, or the sensation of reading a long answer? I do not know. I tested three.
-
-If you build or test skills, four things would have caught this.
+## If you build or test skills
 
 - Add a control that asks the plain prompt to write as much as the skill does.
 - Check against real outcomes: past decisions, post-mortems, events after the model's training cutoff.
 - Report word counts next to every judge score.
-- Do not trust "ignore length" in the judge's prompt.
-
-And if you use skills, ask what you believe about the ones you use, and what that belief rests on.
+- Don't trust "ignore length" in the judge's prompt.
 
 ## Limits
 
