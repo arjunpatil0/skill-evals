@@ -6,6 +6,8 @@ Many people share and recommend AI "thinking skills". A skill is a text file of 
 
 **Write-up:** https://arjunpatil0.github.io/skill-evals/
 
+**Paper (preprint, not peer reviewed):** https://doi.org/10.5281/zenodo.25240213
+
 ![headline](assets/headline.png)
 
 ## Why it matters
