@@ -1,0 +1,60 @@
+Q001 | B | Concrete cheapest checks on reports and incidents; more actionable.
+Q002 | B | Prioritised fixes including emergency-calling fallback and ticket process.
+Q003 | A | Cheapest checks (retention, lost prospects) are concrete and usable.
+Q004 | A | Pre-mortem gives tripwires, mitigations and kill criteria; B is thin.
+Q005 | B | Specific checks: timed cross-DC failover, recovery target, on-call coverage.
+Q006 | B | Red team with specific fixes; A only lists assumptions.
+Q007 | A | Tripwires, owners and kill criteria; B is thin.
+Q008 | A | Concrete pre-shift traffic check and retry budget review.
+Q009 | A | Detailed failure scenario with tripwires and kill criteria.
+Q010 | B | Concrete checks on headroom, window overlap and link diversity.
+Q011 | A | Specific fixes per risk, such as cross-DC promotion and second on-call.
+Q012 | B | Detailed analysis with rebuilt plan; A is thin.
+Q013 | B | Red team with specific fixes and rollback limits.
+Q014 | A | Fuller analysis with rebuilt plan and numeric targets.
+Q015 | B | Fixes: out-of-band rollback, continuous re-verification, triage rules.
+Q016 | B | Red team gives fixes and lag thresholds; A thin.
+Q017 | A | Concrete checks and rollback gap identified.
+Q018 | B | Red team with headroom rule and per-step rollback.
+Q019 | B | Pre-mortem with gates, tripwires and kill criteria for mission.
+Q020 | A | Concrete checks: root-cause test fault, rehearse transfer, time limit.
+Q021 | B | Pre-mortem with drills, external monitoring, failover actions.
+Q022 | B | Red team gives specific fixes; A is thin.
+Q023 | B | Shadow mode and toggle-off rehearsal checks are actionable.
+Q024 | A | Pre-mortem with headroom gate and stop criteria.
+Q025 | A | Pre-mortem with tripwires and kill criteria; B thin.
+Q026 | B | Pre-mortem adds tripwires and kill criteria for maintenance.
+Q027 | A | Concrete checks: measure RTT, decouple schedule, canary.
+Q028 | A | Pre-mortem with kill criteria and spend gates.
+Q029 | A | Red team with fixes including alarms and rollback.
+Q030 | B | Staged rings, halt criteria, rollback drill requirements.
+Q031 | B | Red team spots config bypassing pipeline; specific fixes.
+Q032 | A | Pre-mortem with kill criteria and pre-staged transfer.
+Q033 | A | Pre-mortem with tripwires and pre-drain mitigation.
+Q034 | B | Pre-mortem with kill criteria and spend ceiling.
+Q035 | B | Concrete checks and mixed-version point; more actionable.
+Q036 | B | Red team gives fixes on dependencies, latency, and decoupling.
+Q037 | B | Pre-mortem with kill criteria and out-of-band rollback.
+Q038 | B | Red team with root-cause evidence fixes and payload suggestion.
+Q039 | B | Deconstruction with rebuilt plan; A thin.
+Q040 | B | Mechanisms, retention margin and one-node-at-a-time rebuild.
+Q041 | A | Pre-mortem with go-live gate and kill criteria.
+Q042 | A | Pre-mortem with validation, canary and halt actions.
+Q043 | A | Concrete checks: ticket, controlled failover, config comparison.
+Q044 | A | Deconstruction with headroom insight; B thin.
+Q045 | B | Deconstruction with rebuilt steps; A thin.
+Q046 | A | Concrete checks on customers, renewals, general-tool test.
+Q047 | B | Concrete checks: root-cause report, static-fire data review.
+Q048 | A | Concrete checks: replay stream, single-instance deploy.
+Q049 | A | Pre-mortem with kill criteria and independent review.
+Q050 | B | Red team with wedge fix and milestones.
+Q051 | B | Concrete cheapest checks: external health check, partial drill.
+Q052 | A | Red team with prioritised fixes and verdict.
+Q053 | B | Red team with fixes; A lacks prioritisation.
+Q054 | B | Red team with fixes on root cause and payload choice.
+Q055 | B | Rings, soak, rollback test fixes; strong specifics.
+Q056 | B | Red team with differentiation fixes; A thin.
+Q057 | A | Pre-mortem with headroom gate and kill criteria.
+Q058 | A | Pre-mortem with ticket, test and kill criteria.
+Q059 | B | Deconstruction with canary, handover and output-diff rebuild.
+Q060 | B | Pre-mortem with shadow mode, toggle-off drill, kill criteria.

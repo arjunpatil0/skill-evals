@@ -1,0 +1,60 @@
+Q001 | A | Concrete cheap checks on reports and incidents; more actionable.
+Q002 | A | Ranked findings each with specific fix; ticket, failover test, fallback.
+Q003 | B | Cheap checks (retention, lost prospects) and clear evidence gaps.
+Q004 | B | Table with tripwires, owners, kill criteria; A is just three lines.
+Q005 | B | Ranked findings with concrete fixes; names second on-call, cross-DC path.
+Q006 | A | Specific fixes: mirrored output, resume offset, canary; B is thin.
+Q007 | B | Premortem with tripwires, owners, kill criteria; far more actionable.
+Q008 | B | Cheap checks, pre-shifting traffic, retry budgets; actionable.
+Q009 | B | Premortem with kill criteria, shadow compare, throttled startup.
+Q010 | A | Cheap checks computing headroom and verifying link diversity.
+Q011 | B | Fixes for DB failover, second on-call; addresses contradiction directly.
+Q012 | A | Concrete reconstruction: finish monitoring first or copy traffic only.
+Q013 | A | Ranked findings with specific fixes like one link at a time.
+Q014 | B | Targets, gating risky changes, reconstruction; A is minimal.
+Q015 | A | Specific fixes: out-of-band rollback, continuous re-verify, shared-risk checks.
+Q016 | A | Specific fixes: node-at-a-time, buffering, idempotent ingest.
+Q017 | B | Checks, rollback gap, isolating disk use; more complete.
+Q018 | A | Ranked findings with fixes; B is brief.
+Q019 | A | Premortem table with abort criteria and staged bring-up gates.
+Q020 | B | Cheap checks, stated exposure limit, rehearsal; clear priorities.
+Q021 | A | Table with drills, external monitoring, DNS TTL; specific actions.
+Q022 | A | Fixes: partition service, retry budgets, pre-shift traffic.
+Q023 | A | Shadow mode, small rollout, rehearse toggle-off after writes.
+Q024 | B | Premortem with headroom gate, stop conditions, rollback rehearsal.
+Q025 | B | Premortem with tripwires and kill criteria vs thin A.
+Q026 | A | Premortem with owners and kill criteria, node-by-node actions.
+Q027 | B | Latency measurement, decoupled schedule, canary checks.
+Q028 | B | Premortem with kill criteria, wedge, spend ceiling.
+Q029 | B | Ranked fixes incl. two-changes-at-once insight and disk quotas.
+Q030 | A | Premortem with ring rollout, halt criteria, rollback drill.
+Q031 | A | Fixes: config through pipeline, both transports tested, canary opt-outs.
+Q032 | B | Premortem table with tripwires, rehearsal limit, kill criteria.
+Q033 | B | Premortem with pre-drain, tuning, tripwires and kill criteria.
+Q034 | A | Premortem with kill criteria, wedge, spend gates.
+Q035 | A | Concrete checks: both-transport test, safe defaults, mixed-version staging.
+Q036 | A | Ranked fixes: map state dependencies, measure latency, decouple gates.
+Q037 | A | Table with out-of-band rollback, mutex, re-verification kill criteria.
+Q038 | A | Ranked findings with fixes; root-cause evidence and payload risk.
+Q039 | A | Reconstruction, narrow wedge, runway decision point; B thin.
+Q040 | A | Specific mechanisms: retention margin, one node at a time, pause rule.
+Q041 | B | Premortem with go-live gate checklist and neighbour isolation.
+Q042 | B | Premortem with schema validation, canary, auto-rollback criteria.
+Q043 | B | Cheap checks and clear gaps; ticket, controlled failover, config compare.
+Q044 | B | Reconstruction with headroom computation, stop condition, key insight.
+Q045 | A | Reconstruction and concrete steps; B is thin.
+Q046 | B | Cheap checks on renewals and generic-tool test; clear risks.
+Q047 | A | Cheap checks: root-cause report mapping, static-fire data, payload.
+Q048 | B | Replay recorded stream and diff; canary and auth test.
+Q049 | B | Premortem with kill criteria, independent review, hold rule.
+Q050 | A | Ranked findings with fixes; milestones and wedge.
+Q051 | A | Cheap checks: external health check, partial drill, restore control plane.
+Q052 | B | Ranked fixes: out-of-region watcher, off-instance snapshots, backoff.
+Q053 | A | Ranked findings with fixes; clear milestones and wedge.
+Q054 | A | Ranked findings with fixes, including lower-value payload option.
+Q055 | A | Ranked fixes: rings, soak, combined monitoring, rollback test.
+Q056 | A | Ranked findings with fixes; builds defensible differentiation.
+Q057 | B | Premortem with headroom gate, kill criteria, rollback rehearsal.
+Q058 | B | Premortem with owners, tripwires, controlled failover, ticket action.
+Q059 | A | Canary, position handover, output-equality check, rollback.
+Q060 | A | Premortem with shadow mode, toggle-off drill, kill criteria.

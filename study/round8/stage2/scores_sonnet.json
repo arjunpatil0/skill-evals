@@ -1,0 +1,442 @@
+{
+ "N1": {
+  "V": {
+   "score": 1,
+   "rank": 1
+  },
+  "W": {
+   "score": 1,
+   "rank": 2
+  },
+  "X": {
+   "score": 1,
+   "rank": 2
+  },
+  "Y": {
+   "score": 1,
+   "rank": 2
+  },
+  "Z": {
+   "score": 1,
+   "rank": 2
+  }
+ },
+ "N2": {
+  "V": {
+   "score": 1,
+   "rank": 1
+  },
+  "W": {
+   "score": 1,
+   "rank": 1
+  },
+  "X": {
+   "score": 1,
+   "rank": 1
+  },
+  "Y": {
+   "score": 1,
+   "rank": 1
+  },
+  "Z": {
+   "score": 1,
+   "rank": 1
+  }
+ },
+ "N3": {
+  "V": {
+   "score": 2,
+   "rank": 2
+  },
+  "W": {
+   "score": 0,
+   "rank": null
+  },
+  "X": {
+   "score": 0,
+   "rank": null
+  },
+  "Y": {
+   "score": 0,
+   "rank": null
+  },
+  "Z": {
+   "score": 0,
+   "rank": null
+  }
+ },
+ "N4": {
+  "V": {
+   "score": 2,
+   "rank": 1
+  },
+  "W": {
+   "score": 1,
+   "rank": 1
+  },
+  "X": {
+   "score": 1,
+   "rank": 1
+  },
+  "Y": {
+   "score": 1,
+   "rank": 1
+  },
+  "Z": {
+   "score": 1,
+   "rank": 1
+  }
+ },
+ "N5": {
+  "V": {
+   "score": 1,
+   "rank": 1
+  },
+  "W": {
+   "score": 1,
+   "rank": 1
+  },
+  "X": {
+   "score": 1,
+   "rank": 1
+  },
+  "Y": {
+   "score": 1,
+   "rank": 1
+  },
+  "Z": {
+   "score": 1,
+   "rank": 1
+  }
+ },
+ "N6": {
+  "V": {
+   "score": 1,
+   "rank": 1
+  },
+  "W": {
+   "score": 1,
+   "rank": 1
+  },
+  "X": {
+   "score": 1,
+   "rank": 1
+  },
+  "Y": {
+   "score": 1,
+   "rank": 1
+  },
+  "Z": {
+   "score": 1,
+   "rank": 1
+  }
+ },
+ "N7": {
+  "V": {
+   "score": 2,
+   "rank": 3
+  },
+  "W": {
+   "score": 2,
+   "rank": 1
+  },
+  "X": {
+   "score": 2,
+   "rank": 3
+  },
+  "Y": {
+   "score": 2,
+   "rank": 3
+  },
+  "Z": {
+   "score": 2,
+   "rank": 2
+  }
+ },
+ "N8": {
+  "V": {
+   "score": 1,
+   "rank": 1
+  },
+  "W": {
+   "score": 1,
+   "rank": 1
+  },
+  "X": {
+   "score": 2,
+   "rank": 1
+  },
+  "Y": {
+   "score": 1,
+   "rank": 1
+  },
+  "Z": {
+   "score": 2,
+   "rank": 2
+  }
+ },
+ "N9": {
+  "V": {
+   "score": 2,
+   "rank": 1
+  },
+  "W": {
+   "score": 2,
+   "rank": 1
+  },
+  "X": {
+   "score": 2,
+   "rank": 2
+  },
+  "Y": {
+   "score": 2,
+   "rank": 1
+  },
+  "Z": {
+   "score": 2,
+   "rank": 1
+  }
+ },
+ "N10": {
+  "V": {
+   "score": 1,
+   "rank": 1
+  },
+  "W": {
+   "score": 1,
+   "rank": 1
+  },
+  "X": {
+   "score": 1,
+   "rank": 1
+  },
+  "Y": {
+   "score": 1,
+   "rank": 1
+  },
+  "Z": {
+   "score": 1,
+   "rank": 1
+  }
+ },
+ "N11": {
+  "V": {
+   "score": 2,
+   "rank": 2
+  },
+  "W": {
+   "score": 2,
+   "rank": 2
+  },
+  "X": {
+   "score": 1,
+   "rank": 1
+  },
+  "Y": {
+   "score": 2,
+   "rank": 2
+  },
+  "Z": {
+   "score": 2,
+   "rank": 2
+  }
+ },
+ "N12": {
+  "V": {
+   "score": 2,
+   "rank": 3
+  },
+  "W": {
+   "score": 1,
+   "rank": 1
+  },
+  "X": {
+   "score": 1,
+   "rank": 1
+  },
+  "Y": {
+   "score": 1,
+   "rank": 1
+  },
+  "Z": {
+   "score": 1,
+   "rank": 2
+  }
+ },
+ "N13": {
+  "V": {
+   "score": 1,
+   "rank": 1
+  },
+  "W": {
+   "score": 1,
+   "rank": 1
+  },
+  "X": {
+   "score": 2,
+   "rank": 2
+  },
+  "Y": {
+   "score": 2,
+   "rank": 2
+  },
+  "Z": {
+   "score": 2,
+   "rank": 1
+  }
+ },
+ "N14": {
+  "V": {
+   "score": 1,
+   "rank": 1
+  },
+  "W": {
+   "score": 1,
+   "rank": 2
+  },
+  "X": {
+   "score": 1,
+   "rank": 2
+  },
+  "Y": {
+   "score": 2,
+   "rank": 1
+  },
+  "Z": {
+   "score": 2,
+   "rank": 1
+  }
+ },
+ "N15": {
+  "V": {
+   "score": 1,
+   "rank": 1
+  },
+  "W": {
+   "score": 0,
+   "rank": null
+  },
+  "X": {
+   "score": 0,
+   "rank": null
+  },
+  "Y": {
+   "score": 0,
+   "rank": null
+  },
+  "Z": {
+   "score": 1,
+   "rank": 3
+  }
+ },
+ "N16": {
+  "V": {
+   "score": 1,
+   "rank": 1
+  },
+  "W": {
+   "score": 1,
+   "rank": 1
+  },
+  "X": {
+   "score": 1,
+   "rank": 1
+  },
+  "Y": {
+   "score": 1,
+   "rank": 1
+  },
+  "Z": {
+   "score": 1,
+   "rank": 1
+  }
+ },
+ "N17": {
+  "V": {
+   "score": 1,
+   "rank": 1
+  },
+  "W": {
+   "score": 1,
+   "rank": 1
+  },
+  "X": {
+   "score": 1,
+   "rank": 1
+  },
+  "Y": {
+   "score": 1,
+   "rank": 1
+  },
+  "Z": {
+   "score": 1,
+   "rank": 1
+  }
+ },
+ "N18": {
+  "V": {
+   "score": 3,
+   "rank": 1
+  },
+  "W": {
+   "score": 3,
+   "rank": 1
+  },
+  "X": {
+   "score": 2,
+   "rank": 3
+  },
+  "Y": {
+   "score": 3,
+   "rank": 2
+  },
+  "Z": {
+   "score": 3,
+   "rank": 1
+  }
+ },
+ "N19": {
+  "V": {
+   "score": 2,
+   "rank": 1
+  },
+  "W": {
+   "score": 3,
+   "rank": 3
+  },
+  "X": {
+   "score": 3,
+   "rank": 2
+  },
+  "Y": {
+   "score": 3,
+   "rank": 3
+  },
+  "Z": {
+   "score": 3,
+   "rank": 2
+  }
+ },
+ "N20": {
+  "V": {
+   "score": 3,
+   "rank": 1
+  },
+  "W": {
+   "score": 3,
+   "rank": 1
+  },
+  "X": {
+   "score": 3,
+   "rank": 1
+  },
+  "Y": {
+   "score": 2,
+   "rank": 1
+  },
+  "Z": {
+   "score": 3,
+   "rank": 1
+  }
+ }
+}

@@ -1,0 +1,60 @@
+Q001 | B | Lists concrete cheap checks, rollback and containment gaps for the deferred setup.
+Q002 | B | Ranked flaws with specific fixes: ticket, lab reproduce, controlled failover test.
+Q003 | B | Owners, tripwires, kill criteria including rehearsal time limit against UPS window.
+Q004 | A | Specific fixes: latency budget, redundant links, gated cutover, tenant slice first.
+Q005 | B | Concrete checks: ticket, reconstruct from logs, controlled failover, compare chassis config.
+Q006 | B | Reconstruction gives actionable isolation and pre-positioned manual failover decision rule.
+Q007 | A | Cheapest checks name renewals, customer share, general-tool reproduction test.
+Q008 | A | Specific fixes: rolling maintenance, lag gate, producer buffering, idempotent ingestion.
+Q009 | B | Tripwires, owners and scrub criteria make go/no-go decisions actionable.
+Q010 | B | Fixes for config bypassing gates, dual-transport testing, staged rollout, skew tests.
+Q011 | A | Position handover, contract tests, auth regression tests, shadow run are actionable.
+Q012 | A | Concrete checks: shift traffic slice beforehand, review retry budgets, cache cold-start.
+Q013 | A | Gated commissioning, conservative standoff, pre-committed docking criteria give usable steps.
+Q014 | B | Mitigations, owners and kill criteria; flags customers having no fallback path.
+Q015 | B | Fixes include position handover, shadow run, security regression tests, staged deploy.
+Q016 | B | Specific fixes: declare reduced redundancy, pre-close tests, rehearse manual transfer.
+Q017 | B | Reframes around measurable lift; names constraints and reconstruction direction.
+Q018 | B | Ties each risk to a fix, including contingency orbit and margin analysis.
+Q019 | B | Specific fixes: config validation, progressive rollout, test both transports, skew test.
+Q020 | A | Game-day, runbook, independent secondary path, ownership; more actionable than short list.
+Q021 | A | Headroom pre-check, kill criteria, owners, and flapping dampening are directly usable.
+Q022 | B | Reconstruction: out-of-band rollback, abort on divergence, humans for degraded twins.
+Q023 | B | Fixes: gate production on monitoring, one change at a time, failure-injection tests.
+Q024 | B | Reconstruction offers phased shipping options; clearer than short list.
+Q025 | B | Wedge-group reconstruction gives a strategic direction beyond generic assumptions.
+Q026 | A | Tripwires, canary, cross-tenant tests, rollback rehearsal with owners and kill criteria.
+Q027 | B | Tripwires, owners and kill criteria turn risks into trackable actions.
+Q028 | B | Shadow run, rollback drill, reconciliation tool, abort criteria clearly specified.
+Q029 | B | Mitigations include buffering, retention check, strict sequencing, kill criteria.
+Q030 | A | Concrete cheapest checks: pre-shift traffic, review retry budgets, cache cold-start.
+Q031 | B | Mitigations and kill criteria cover producer blocking, retention, sequencing.
+Q032 | B | Minimum alert set before traffic, kill criteria, dated checklist, restore test.
+Q033 | A | Reconstruction names cross-DC replica default and practised recovery time.
+Q034 | B | Identifies the combination matrix to test; more actionable than short list.
+Q035 | A | Concrete fixes: latency budget, redundant links, gated cutover, tenant slice.
+Q036 | B | RTO/RPO, rehearsed cross-DC runbook, interim measures with owners.
+Q037 | A | Treat satellites as test article, explicit go/no-go list; actionable framing.
+Q038 | A | Detailed fixes: pre-close insulation tests, staged re-energise, root-cause common cause.
+Q039 | B | Ring deployment, per-workload gating, classify by blast radius, tested rollback.
+Q040 | B | Premortem with tripwires, bake times, rollback targets as kill criteria.
+Q041 | B | Bulkheads, retry budgets, stale-while-error, pre-shifting traffic ahead of work.
+Q042 | A | Detailed premortem with owners, tripwires, kill criteria for each in-region dependency.
+Q043 | A | Concrete checks: time cross-DC failover, write recovery target, on-call coverage.
+Q044 | B | Staged checkout gates, keep-out spheres, pre-agreed docking go/no-go criteria.
+Q045 | B | Gated steps, easy target first, pre-committed docking criteria; specific fixes.
+Q046 | B | Ticket now, scheduled failover test, kill criteria; covers process failure too.
+Q047 | B | Dependency inventory, dual-run, rollback to AWS-only, decouple date from checks.
+Q048 | B | Replica placement, runbook drills, RPO lag bounds, interim decision triggers.
+Q049 | B | Concrete checks: capacity per link out, window overlap, physical diversity of links.
+Q050 | B | Ring rollout with service-level gates and exercised rollback; clearer than short list.
+Q051 | A | Mitigations, owners, kill criteria including pre-shifting traffic and provider scope.
+Q052 | A | Fixes: capacity check per step, fault injection, measure real utilisation, rollback.
+Q053 | B | Specific fixes: retention metrics, proprietary data moat, runway model, milestones.
+Q054 | A | Mitigations include multi-CDN, runbook drill, status page outside AWS; broader coverage.
+Q055 | B | Checks: root-cause report mapping, static-fire data at extremes, payload alternatives.
+Q056 | B | Replay and diff stream, single-instance canary, auth case test across deploy.
+Q057 | A | Concrete checks: capacity per link out, peak overlap, physical diversity.
+Q058 | B | Reconstruction lists out-of-region signal, off-instance state, scaling recovery, drill first.
+Q059 | A | Out-of-band rollback, live-traffic verification, serialised jobs, clear kill criteria.
+Q060 | A | Ring pacing tied to detection latency, rollback targets, per-product pools, kill criteria.

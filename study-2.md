@@ -50,4 +50,4 @@ So length explains part of the judge's taste, not all of it, and it depends on t
 - No human has rated anything yet.
 - I tested one task, naming the weakest assumptions, not what these skills were built for.
 
-Full details, tables and the pre-registration are in the [paper (PDF, 7 pages)]({{ '/paper.pdf' | relative_url }}).
+Full details, tables and the pre-registration are in the [paper (PDF, 8 pages)]({{ '/paper.pdf' | relative_url }}).

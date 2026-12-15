@@ -1,0 +1,60 @@
+Q001 | A | Lists concrete cheap checks: setup items, peak staging run, I/O limits.
+Q002 | A | Specific fixes: ticket, lab repro, failover test, config audit.
+Q003 | A | Mitigations, owners and kill criteria for each power-repair risk.
+Q004 | B | Gives concrete fixes: latency budget, redundant links, tenant-slice cutover.
+Q005 | A | Cheapest checks: open ticket, controlled failover, compare chassis configuration.
+Q006 | A | Reconstruction says pre-position manual failover and isolate blast radius.
+Q007 | B | Cheap checks on renewals and replicability; clearer evidence gaps.
+Q008 | B | Concrete fixes: rolling maintenance, buffering, reconciliation, idempotent ingestion.
+Q009 | A | Mitigations with scrub criteria and owners for launch decisions.
+Q010 | A | Specific fixes: config validation, test both transports, staged rollout.
+Q011 | B | Concrete fixes: persist stream position, contract tests, shadow run.
+Q012 | A | Ranked fixes: bulkheads, retry budgets, pre-shifting traffic before work.
+Q013 | B | Staged commissioning gates, abort criteria, pre-committed docking criteria.
+Q014 | A | Table with mitigations and owners; flags customers lack any alternate.
+Q015 | A | Ranked fixes including position handover, shadow run, draining.
+Q016 | A | Actionable fixes: declare reduced redundancy, rehearse transfer, pre-close tests.
+Q017 | A | Reconstruction points to proof of lift and expansion within customers.
+Q018 | A | Specific fixes: root-cause evidence, contingency orbit, lower-value payload.
+Q019 | A | Specific fixes for config, opt-out testing, canary, version skew.
+Q020 | B | Concrete fixes: game-day, independent secondary path, runbook, ownership.
+Q021 | B | Table with headroom pre-checks, dampening, kill criteria for the work.
+Q022 | A | Reconstruction: out-of-band rollback, divergence abort, human review for degraded pairs.
+Q023 | A | Ranked fixes: gate on setup, soak tests, dated checklist, rollback.
+Q024 | A | Reconstruction offers narrow traffic share and one-at-a-time shipping.
+Q025 | A | Reconstruction suggests wedge group; clearer next step than B.
+Q026 | B | Table with tripwires, canary, cross-tenant tests, rollback criteria.
+Q027 | A | Table with mitigations, owners and kill criteria for reliability work.
+Q028 | A | Fixes: shadow run, rollback drill, bypass path, consistency checks, abort criteria.
+Q029 | A | Table with one-node-at-a-time, buffering, retention, sequencing mitigations.
+Q030 | B | Checks like shifting traffic slice before work are directly actionable.
+Q031 | A | Table with mitigations and stop criteria for broker maintenance.
+Q032 | A | Table: minimum alerts before traffic, limits, restore test, dated checklist.
+Q033 | B | Reconstruction: cross-DC replica default, practised, with stated recovery time.
+Q034 | A | Reconstruction: enumerate config-transport-version combinations to verify.
+Q035 | B | Concrete fixes: latency budget, redundant links, gated cutover, tenant slice.
+Q036 | A | Fixes: cross-DC runbook, RTO/RPO, assume slip, load test DC loss.
+Q037 | B | Treat as test, explicit go/no-go list; deeper than A.
+Q038 | B | Specific fixes: reduced-redundancy declaration, root-cause generators, pre-close tests.
+Q039 | A | Fixes: production canary, per-workload gating, rings, pre-built rollback.
+Q040 | A | Table with ring bake times, rollback drills, kill criteria.
+Q041 | A | Ranked fixes including bulkheads, retry budgets, pre-shifting traffic.
+Q042 | B | Table with mitigations, owners and kill criteria for every self-dependency.
+Q043 | A | Reconstruction: cross-DC replica default, practised, stated recovery time.
+Q044 | A | Table with commissioning gates, keep-out spheres, docking go/no-go.
+Q045 | A | Gated steps, conservative standoff, pre-committed docking criteria.
+Q046 | A | Table with ticket, failover test, geo-redundancy and kill criteria.
+Q047 | A | Table: dependency inventory, latency SLO gate, dual-run, rollback.
+Q048 | A | Table with drill targets, off-site replica, interim measures, kill criteria.
+Q049 | A | Concrete checks: per-link capacity at peak, window overlap, link diversity.
+Q050 | A | Reconstruction: small first ring, service gates, exercised rollback.
+Q051 | B | Table with pre-shifting traffic, scope clarification, replica readiness checks.
+Q052 | B | Fixes: capacity check per step, fault injection, real utilisation, rollback.
+Q053 | A | Fixes per risk: retention metrics, data moat, runway model, milestones.
+Q054 | B | Table with multi-CDN, runbook, status page outside AWS, kill criteria.
+Q055 | A | Cheap checks: root-cause report mapping, static-fire data, payload choice.
+Q056 | A | Concrete checks: replay stream and diff, one-instance canary, auth test.
+Q057 | A | Table with headroom precheck, flap dampening, impairment blocks, kill criteria.
+Q058 | A | Reconstruction: out-of-region signals, off-instance state, scalable recovery, drill first.
+Q059 | B | Table: out-of-band rollback, live counter verification, serialise jobs.
+Q060 | B | Table with rings, bake times, rollback drills, kill criteria.

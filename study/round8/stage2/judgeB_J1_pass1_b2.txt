@@ -1,0 +1,60 @@
+Q061 | A | Names canary, health gates, automatic halt, tested rollback; B is thin.
+Q062 | B | Sharper evidence gaps and concrete cheapest checks on reports and incidents.
+Q063 | A | Specific fixes: generator root cause first, switching plan, rehearsed transfer.
+Q064 | A | Risk table with tripwires and kill criteria gives actionable go/no-go gates.
+Q065 | A | Concrete fixes, owner approval for approaches, docking stop rule.
+Q066 | B | Cheapest checks: ticket, reconstruct October event, controlled failover, config diff.
+Q067 | A | Cheapest checks like staging rolling restart and backfill confirmation.
+Q068 | B | Proposes out-of-region observer, bounded retries, drill-first reordering.
+Q069 | B | Config validation, test both transports, canary and rollback recommendations.
+Q070 | A | Flags toggle does not revert data; shadow mode, reconciliation, tested rollback.
+Q071 | A | Ranked fixes per risk: out-of-region watcher, off-instance replication, drills.
+Q072 | B | Identifies cause of test issue, minimise window, rehearsed transfer, load shedding.
+Q073 | A | Failure scenario with tripwires, kill criteria, runway trigger.
+Q074 | B | Prioritised fixes: abort rules, keep-out distances, docking stop rule.
+Q075 | A | Specific fixes: node-at-a-time, producer buffering, idempotent ingest, lag thresholds.
+Q076 | B | Tripwires, kill criteria, pre-drain recommendation, retry budgets.
+Q077 | B | Concrete fixes for each risk; sharper on in-house build threat.
+Q078 | A | Unfalsifiable-plan point plus fixes: numeric targets, error-budget freeze.
+Q079 | B | Config bypassing pipeline, test matrix, canary including opt-out customers.
+Q080 | B | Table with tripwires, kill criteria, runway trigger is actionable.
+Q081 | A | Clear deconstruction, tests alternate path, second customer route proposed.
+Q082 | A | Fixes for shared dependencies, origin overload, runbook, recovery target.
+Q083 | B | Latency budget, staged shift, decouple date; clear reasoning.
+Q084 | A | Table with block conditions, canary, auto-rollback, startup config validation.
+Q085 | B | Rings, soak times, rollback-untested kill criterion, per-service health.
+Q086 | A | Tripwires and kill criteria, pre-drain workloads, halt on A alarm.
+Q087 | A | Covers surviving-region capacity, manual redirect, retry amplification with fixes.
+Q088 | A | Fixes: out-of-band rollback, continuous re-verification, shared-risk-group check.
+Q089 | A | Ties go decision to evidence, not date; covers unknown failure modes.
+Q090 | A | Shadow mode, verified off-switch, bypass, exit criteria.
+Q091 | A | Numeric targets, staged rollouts, freeze trigger, protected capacity.
+Q092 | A | Detailed risk table with tripwires, staged drills, out-of-region checks.
+Q093 | A | Fixes including verifying backup before taking feeder out, switching plan.
+Q094 | A | Rings, soak, combined-metric monitoring, rollback test fixes.
+Q095 | A | Concrete audit and rollback-with-link-down checks, shared fault domains.
+Q096 | A | Measures renewals and share of wallet; tests second segment.
+Q097 | A | Parallel run, authorisation checks, resume offset, replay throttling fixes.
+Q098 | B | Tripwires, no-go criteria, decouple cutover from opening date.
+Q099 | A | Root-cause review, test coverage margin, pre-agreed hold rule.
+Q100 | B | Clear rebuild: standing cross-DC replica, rehearsed runbook, plan without new space.
+Q101 | A | Risk table with tripwires, staged drills at 10/50/full.
+Q102 | A | Fixes: ticket now, emergency-call fallback, audit config, periodic failover tests.
+Q103 | A | Failover table, DNS TTL watch, external probes, drill targets.
+Q104 | B | Per-site mutex, re-verification, out-of-band rollback, triage rules.
+Q105 | A | Deconstruction with out-of-band recovery and continuous re-check rebuild.
+Q106 | A | Fixes for shared dependencies, runbook, origin sizing, recovery target.
+Q107 | B | Adds reconnect load on primary store; tripwires and kill criteria.
+Q108 | B | Cross-DC replica default change, rehearsal, staffed authority, tripwires.
+Q109 | B | Production canary, automatic stop conditions, combined load test.
+Q110 | A | Partitioning, gray-failure detection, retry budgets, pre-shift traffic fixes.
+Q111 | B | Health gate, tiered objectives, abort criteria, collision-avoidance first.
+Q112 | A | Shadow traffic, bypass, exit criteria, off-switch verification.
+Q113 | B | Specific fixes: cross-DC promotion, second on-call, dated checkpoint.
+Q114 | B | Tripwires, percentage rollout, reconciliation, rehearse off path.
+Q115 | A | Success levels, hardware-in-loop review, reduced sequence for partial health.
+Q116 | A | Map state dependencies, latency limits, decouple gates, isolate quotas.
+Q117 | A | Setup as go-live gate, one change at a time, disk quotas, rollback path.
+Q118 | B | Documented exercised bypass, second customer route, survivable failure statement.
+Q119 | A | Tripwires, kill criteria, cross-DC replica, rehearsal, replication lag policy.
+Q120 | B | Go-live gate checklist, quotas, neighbour isolation tripwires.

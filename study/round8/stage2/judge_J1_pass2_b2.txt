@@ -1,0 +1,60 @@
+Q061 | A | Concrete fixes per flaw: wedge, metrics, runway, kill threshold.
+Q062 | B | Mitigations, owners and kill criteria, including decoupling date from checks.
+Q063 | B | Actionable mitigations: staged rollout, global switch, automatic rollback gating.
+Q064 | A | Quantified targets, change-risk controls and metric definition fixes.
+Q065 | A | Cheapest checks: shadow mode, small rollout, rehearse toggle-off after writes.
+Q066 | A | Concrete checks: open ticket, reconstruct from logs, controlled failover.
+Q067 | B | Tripwires, mitigations and kill criteria beat a bare assumption list.
+Q068 | B | Specific fixes for monitoring, recovery retries, backups and drills.
+Q069 | A | Success levels, early-failure data return, fall-back criteria for the sequence.
+Q070 | B | Mitigations and kill criteria, including pre-shifting traffic before the work.
+Q071 | A | Concrete cheap checks: test reroute, map AWS faults, runbook.
+Q072 | A | Gates and fixes: no production before monitoring, soak tests, rollback.
+Q073 | A | Minimum alerts before traffic, restore test, dated checklist, kill criteria.
+Q074 | B | Concrete checks: audit past jobs, test rollback with link down, map faults.
+Q075 | B | Mitigations and tripwires versus unsupported assumption bullets.
+Q076 | A | Measure latency first, decouple schedule, canary: concrete checks.
+Q077 | A | Defines unchanged, measure before moving, which services stay near state.
+Q078 | A | Cheapest checks: compare reports, tag incidents, check staged rollout.
+Q079 | A | Fixes: retention metrics, proprietary data, runway model, segment sizing.
+Q080 | B | Tripwires, rehearsal limit, pre-close tests, second sign-off, stop rules.
+Q081 | B | Names missing target and failure mode; reconstructs what to measure.
+Q082 | B | Headroom check before each round, stop rule; actionable.
+Q083 | A | Specific fixes: cross-site runbook, RTO/RPO, assume space slips, load test.
+Q084 | B | Game-day, independent secondary path, ownership, staged CloudFront changes.
+Q085 | B | Owners, tripwires, kill criteria; cross-site replica and interim fallback.
+Q086 | B | Wedge, burn, metrics fixes; stronger guidance than assumption list.
+Q087 | B | Concrete checks: replay stream, single-instance canary, auth test.
+Q088 | B | Fixes: buffering, reconciliation, idempotent ingestion, stabilisation window.
+Q089 | A | Ticket, lab reproduction, failover tests, geo-redundancy fixes.
+Q090 | A | Mitigations, kill criteria and exit-date guidance versus short assumptions.
+Q091 | A | Premortem with owners, tripwires and kill criteria; actionable.
+Q092 | B | Staged gates, abort legs, keep-out spheres, go/no-go; actionable.
+Q093 | A | Concrete checks: rolling restart in staging, dependency list, backfill.
+Q094 | A | Reconstruction shows fallback shares AWS failure domain; clearer insight.
+Q095 | A | Premortem with tripwires and kill criteria for strategy.
+Q096 | A | Concrete checks: dual-transport tests, safe defaults, mixed-version rollout.
+Q097 | B | Fix generator first or rehearsed standby within UPS window; clear action.
+Q098 | B | Canary, automatic stop conditions, combined-load test.
+Q099 | B | Concrete checks: move probe out-of-region, partial drill, restore test.
+Q100 | B | Tripwires, mitigations and kill criteria for runway and concentration.
+Q101 | A | Reconstruction: fix generators, rehearsed standby, time limit.
+Q102 | B | Specific fixes: out-of-band rollback, tiered gating, continuous verification.
+Q103 | B | Canary, per-workload gating, ring deployment, tested rollback.
+Q104 | A | Success levels, reduced sequence, hardware-in-the-loop review.
+Q105 | B | Fixes per flaw including backoff, off-instance backups, progressive drills.
+Q106 | B | Cheap measurable checks plus evidence gaps; more actionable.
+Q107 | B | Out-of-band rollback, tiered gating, continuous verification fixes.
+Q108 | A | Fixes: targets, change-risk controls, metric definitions, capacity rules.
+Q109 | B | Shadow run, rollback drill, bypass path, consistency checks, abort criteria.
+Q110 | B | Slice deploy, compare outputs, offset continuity, rollback resume.
+Q111 | B | Mitigations and kill criteria; out-of-band rollback, serialised jobs.
+Q112 | A | Cheap checks: shadow mode, tolerant customers, rehearse toggle-off.
+Q113 | B | Reproduce, ticket, fix, test failover; clear action plan.
+Q114 | B | Tripwires, mitigations, kill criteria for concentration, commoditisation, runway.
+Q115 | A | Capacity check, fault-injection, rollback fixes per flaw.
+Q116 | A | Staged exposure guidance; toggle reverses switch, not data.
+Q117 | B | Fixes: ground-test evidence, margin analysis, contingency orbit, payload risk.
+Q118 | A | Defines unchanged metrics and gates next step on measurement.
+Q119 | B | Detailed mitigations, owners and kill criteria for each self-dependent loop.
+Q120 | B | Tripwires, qualification firings, independent go/no-go authority.
