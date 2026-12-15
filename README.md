@@ -20,6 +20,13 @@ Every round has:
 - the raw judge decisions;
 - for rounds 6 and 7 and the SkillsBench check, a scoring script that needs only the Python standard library (`python -I score7.py` etc.). Rounds 1 and 2 were scored by judge agents; see their `judge_scores.md`.
 
+## Study 2 data (`study/round8/`)
+20 new plans from public post-mortems; write-up at `study-2.md`.
+- `PREREG.md`, `PREREG_stage2.md`, `PREREG_stage2b.md`: frozen rules.
+- `RESULTS_stage1_partial.md`, `RESULTS_stage2.md`, `RESULTS_stage2b.md`, `RESULTS_scorer2.md`: results.
+- `stage2/`: briefs, arms, blind lists, scores and `analyze8.py`.
+- `judge8.py`, `judge_log.jsonl`, `analyze_stage1.py`, `keys_check.py`, `score_gemini.py`, `scores_gemini.json`: judge and scoring scripts and logs.
+
 ## Notes
 - **SkillsBench data is not redistributed.** Fetch it with `study/skillsbench-judge/fetch.py` from Hugging Face (`benchflow/skillsbench-trajectories-apr2026`). This repo holds only derived keys, judge picks and scores.
 - **Third-party skills are not redistributed.**
@@ -30,6 +37,6 @@ Every round has:
 - **Models:** all arms and judges are Claude (Sonnet, plus Opus as one judge). See the Limits section of the write-up.
 
 ## Paper and article
-- [paper.pdf](paper.pdf): the 4-page paper.
+- [paper.pdf](paper.pdf): the 10-page paper.
 - [article.md](article.md): the formal short article (served at `/article/`).
 - [tester/](tester/): `skilltest.py`, a one-command check for your own skill.

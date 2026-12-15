@@ -19,7 +19,7 @@ last_modified_at: 2026-12-14
 
 *By [Arjun Patil](https://github.com/arjunpatil0), a solo builder who writes and tests Claude Code skills. Tested 2026-12-11 to 2026-12-13.*
 
-**Read it your way:** this page is the short version. For the formal write-up, read the [article]({{ '/article/' | relative_url }}) or the [full paper (PDF, 9 pages)]({{ '/paper.pdf' | relative_url }}). A follow-up on 20 new plans is in [Study 2]({{ '/study-2/' | relative_url }}).
+**Read it your way:** this page is the short version. For the formal write-up, read the [article]({{ '/article/' | relative_url }}) or the [full paper (PDF, 10 pages)]({{ '/paper.pdf' | relative_url }}). A follow-up on 20 new plans is in [Study 2]({{ '/study-2/' | relative_url }}).
 
 <details markdown="1"><summary>Abstract (from the paper)</summary>
 
@@ -31,7 +31,7 @@ A thinking skill is a text file of instructions that tells a coding assistant ho
 >
 > — Plato, *Gorgias*, Socrates speaking (translated by Benjamin Jowett)
 
-**TLDR:** I asked an AI judge to compare answers written with three popular Claude Code skills against answers from a plain prompt. The judge picked the skills almost every time. Then I checked the answers against what really happened, and the plain prompt did best. The judge was mostly picking the longer answer.
+**TLDR:** I asked an AI judge to compare answers written with three popular Claude Code skills against answers from a plain prompt. The judge picked the skills almost every time. Then I checked the answers against what really happened, and the plain prompt did best. In Study 1 the judge was mostly picking the longer answer. [Study 2]({{ '/study-2/' | relative_url }}) repeated the test on 20 new plans. The judge again picked every skill over plain 20 to 0, and no skill beat plain on the real cause. But length explained only part of it: the longer answer won 74% of consistent picks, and against a long no-method prompt RedTeam won 19 to 0, premortem 13 to 2 and FirstPrinciples lost 0 to 18.
 
 I write Claude Code skills. A skill is a text file of instructions that Claude reads before it starts a task. I've written two, and in blind tests neither beat a plain prompt. The usual way to test a skill is to show two answers to an AI and ask which is better. If that judge can't tell a good answer from a long one, a pass on that test tells you very little. I tested the judge instead.
 

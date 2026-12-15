@@ -1,7 +1,7 @@
 """Stage 1: non-Claude judges on round 7 pairs. Usage: python -I analyze_stage1.py G1L [Q1 ...]"""
 import json, os, re, sys
 from math import comb, sqrt
-R7 = os.path.join(os.path.expanduser("~"), "startup", "bedrock-eval", "round7") + "/"
+R7 = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "bedrock-eval", "round7") + "/"
 KEY = json.load(open(R7 + "key7.json"))
 def sign(w, l):
     n = w + l
