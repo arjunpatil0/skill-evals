@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Agent Skills: AI Judges Reward Length"
-description: "AI judges picked three Claude Code skills 17–19 times out of 19. A plain prompt still ranked the real problem highest. Full data inside."
+description: "AI judges preferred three Claude Code skills over a plain prompt in every clear pick across 39 plans in two studies, yet a plain prompt ranked the real cause as well as any skill. Full data inside."
 author: Arjun Patil
 lang: en
 image:
