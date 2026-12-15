@@ -69,7 +69,7 @@ Read more, from shortest to longest:
 - [Blog post](https://arjunpatil0.github.io/skill-evals/): the short version, about 5 minutes.
 - [article.md](article.md): a short formal article (served at `/article/`).
 - [study-2.md](study-2.md): the follow-up on 20 new plans (https://arjunpatil0.github.io/skill-evals/study-2/).
-- [paper.pdf](paper.pdf): the 10-page paper, with all the tables.
+- [paper.pdf](paper.pdf): the 11-page paper, with all the tables.
 
 Try it on your own skill: [tester/](tester/) holds a small program, `skilltest.py`, that runs this kind of test for you. It asks Claude the same question three ways (plain, with your skill, and with a long answer-style prompt with no special method). It then checks where the true cause lands in each answer and asks an AI judge to pick. It ends with a one-line verdict: HELPS, LOOKS HELPFUL ONLY, or NO EFFECT FOUND. The commands are in the developer section below.
 

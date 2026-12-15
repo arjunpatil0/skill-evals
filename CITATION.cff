@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it.
+title: "skill-evals: do method skills help, or only look like they help to AI judges?"
+authors:
+  - family-names: Patil
+    given-names: Arjun
+repository-code: https://github.com/arjunpatil0/skill-evals
+url: https://arjunpatil0.github.io/skill-evals/
+abstract: "Popular \"method skills\" are instruction files that tell a language model how to think, for example to run a premortem or to red-team a plan. They are usually judged by asking a second model which answer is better. We ask whether that preference tracks real help. We take 39 plans of real failures whose true cause we sealed in advance, and ask a model to name the plan's weakest assumptions under five conditions: a plain prompt, three public skills (RedTeam, FirstPrinciples, premortem), and a long no-method prompt that is about as long as the skills' answers. We score each answer by where it ranks the real cause. In two pre-registered studies, every skill beats the plain prompt in judge preference (17-19 of 19 plans, then 20 of 20), but no skill ranks the real cause reliably higher than the plain prompt. The judge picks the longer answer in 70-99% of consistent picks, yet length is only part of the story: against a length-comparable prompt, two skills still win preference in the second study and one loses badly. A judge from another model family reproduces the sweep over the plain prompt and the length preference. A second, non-Claude outcome scorer agrees only moderately with the first (kappa 0.33). Checks run after the main results were seen, as the pre-registration promised, show the same pattern over all 39 plans, and the skills do not name the real cause anywhere in the answer significantly more often than the plain prompt; a second, non-Claude model re-scoring those labels agreed on 82 of 100. Adding the main extra files that ship with each skill does not change the result. We conclude that, for these skills, preference does not measure outcome. All models in the main results are Claude models, and human ratings are not yet collected."
+keywords:
+  - LLM-as-a-judge
+  - evaluation
+  - agent skills
+  - pre-registration
+date-released: 2026-12-15
+preferred-citation:
+  type: article
+  title: "Judges Prefer Method Skills, Outcomes Do Not: A Pre-Registered Test Against Known Failure Causes"
+  authors:
+    - family-names: Patil
+      given-names: Arjun
+  year: 2026
+  status: preprint
