@@ -6,6 +6,31 @@ Do agent skills (SKILL.md) actually help, or do they only look helpful?
 
 ![headline](assets/headline.png)
 
+## Design and result at a glance
+
+<img src="assets/schematic-design.svg" alt="Schematic: a real failure with a sealed cause, the same plan answered five ways, then two independent checks, an AI judge's preference and a blind outcome check." width="880">
+
+Each case is a real failure whose cause is written down and sealed before any answer exists. The same plan is answered five ways, then scored twice: by an AI judge that picks the better answer (order swapped, consistent picks only), and by a blind check of whether the sealed cause is ranked in the top 3. The two checks do not see each other.
+
+<img src="assets/schematic-result.svg" alt="Schematic: over 39 plans the judge preferred each skill to plain almost every time, but outcome points were not higher than plain, and the longer answer won 81 percent of consistent picks." width="880">
+
+Pooled over 39 plans (Study 1 and Study 2), the judge preferred each skill to the plain prompt in every consistent pair. Outcome did not follow: plain scored 61 of 117 points, at or above every skill. None of the outcome differences survives correction, and 39 plans cannot show that the arms are equal. The longer answer won 174 of 214 consistent picks (81 percent).
+
+<details>
+<summary>Numbers behind the figure</summary>
+
+| Arm | Judge wins vs plain (consistent picks) | Outcome points (of 117) | Outcome hits (of 39) |
+|---|---|---|---|
+| plain | n/a | 61 | 23 |
+| RedTeam | 39-0 | 57 | 23 |
+| FirstPrinciples | 38-0 | 56 | 22 |
+| premortem | 39-0 | 51 | 19 |
+| long, no method | not tested vs plain | 56 | 21 |
+
+Outcome tests vs plain (paired sign test, Holm over the 3 skills): RedTeam 5-8 (p 0.604), FirstPrinciples 5-10 (p 0.604), premortem 5-12 (p 0.430). Source: `study/round8/pooled/RESULTS_pooled.md`, sections 1 and 2.
+
+</details>
+
 ## What's here
 | Folder | What it is |
 |---|---|
