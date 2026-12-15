@@ -6,7 +6,7 @@ author: Arjun Patil
 lang: en
 image:
   path: /assets/headline.png
-  alt: "Bar charts: skills win 17–19 of 19 AI judge picks; the plain prompt scores highest on ranking the real problem first (43 of 57 points)"
+  alt: "The question 'Can an AI judge tell true from long?' above a balance scale in a hall of Greek columns. The scale tips toward a tall stack of pages while a short plain answer with its key line in orange sits high, lit by a glow."
 twitter:
   card: summary_large_image
 seo:
