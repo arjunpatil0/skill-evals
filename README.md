@@ -73,7 +73,7 @@ Read more, from shortest to longest:
 - [study-2.md](study-2.md): the follow-up on 20 new plans (https://arjunpatil0.github.io/skill-evals/study-2/).
 - [paper.pdf](paper.pdf): the 11-page paper, with all the tables.
 
-Try it on your own skill: [tester/](tester/) holds a small program, `skilltest.py`, that runs this kind of test for you. It asks Claude the same question three ways (plain, with your skill, and with a long answer-style prompt with no special method). It then checks where the true cause lands in each answer and asks an AI judge to pick. It ends with a one-line verdict: HELPS, LOOKS HELPFUL ONLY, or NO EFFECT FOUND. The commands are in the developer section below.
+Try it on your own skill: [tester/](tester/) holds a small installable program, `skilltest`, that runs this kind of test for you. It asks Claude the same question three ways (plain, with your skill, and with a long answer-style prompt with no special method). It then checks where the true cause lands in each answer and asks an AI judge to pick. It ends with a one-line verdict: HELPS, LOOKS HELPFUL ONLY, or NO EFFECT FOUND. The commands are in the developer section below.
 
 <details>
 <summary>For developers: run it yourself and check the work</summary>
@@ -83,10 +83,10 @@ Try it on your own skill: [tester/](tester/) holds a small program, `skilltest.p
 You need Python 3 and the `claude` command (Claude Code), logged in. No packages. The commands below run the tester (the small program that compares your skill against plain).
 
 ```
-cd tester
-python skilltest.py --selftest                              # safe: fake model, no calls
-python skilltest.py --skill path/to/SKILL.md --limit 2      # real run, 2 cases first
-python skilltest.py --skill path/to/SKILL.md --cases my_cases.json
+pip install ./tester
+skilltest --selftest                              # safe: fake model, no calls
+skilltest --skill path/to/SKILL.md --limit 2      # real run, 2 cases first
+skilltest --skill path/to/SKILL.md --cases my_cases.json
 ```
 
 Real runs call the `claude` command-line program, so they use your own Claude usage (8 calls per case). `my_cases.json` is a list of `{"id","plan","cause"}` written before you know how the skill does. Read `tester/README.md` before you trust the verdict. Five cases only show large effects.
@@ -118,7 +118,7 @@ Real runs call the `claude` command-line program, so they use your own Claude us
 | `study/round8/stage2c/` | Check of whether the real cause is named anywhere in an answer, not only the top three |
 | `study/round8/stage2/fullfiles/` | Five third-party skill files, unmodified copies under their own licences (see `NOTICE.md` there) |
 | `study/round8/pooled/` | The combined 39-plan analysis |
-| `tester/` | `skilltest.py`, the check for your own skill |
+| `tester/` | `skilltest`, the installable check for your own skill (`pip install ./tester`) |
 | `assets/` | Figures |
 | `paper.pdf`, `article.md`, `study-2.md`, `index.md` | Paper, article, second-study page, blog landing text |
 

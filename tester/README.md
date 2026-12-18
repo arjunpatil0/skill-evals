@@ -3,10 +3,11 @@
 Does your "thinking skill" beat a plain prompt, or does it only look better to an AI judge?
 
 ```
-python skilltest.py --skill path/to/SKILL.md
+pip install ./tester        # from the skill-evals folder
+skilltest --skill path/to/SKILL.md --limit 2
 ```
 
-You need Python 3 and the `claude` command (Claude Code), logged in. No API key, no packages.
+You need Python 3.8+ and the `claude` command (Claude Code), logged in. No API key, no other packages. `python -m skilltest` works too.
 
 ## What it does
 For each plan in `cases_public.json` (5 real failures with the real cause sealed), it asks Claude three ways:
@@ -30,4 +31,16 @@ You get a table and a one-line verdict: **HELPS**, **LOOKS HELPFUL ONLY** (the j
 - The judge and the scorer are Claude too. No human check.
 - Why this exists: [the write-up](https://arjunpatil0.github.io/skill-evals/).
 
-`python skilltest.py --selftest` runs the logic against a fake model, with no calls.
+`skilltest --selftest` runs the logic against a fake model, with no calls.
+
+## Judge with a different model
+The answers, the truth check and the AI judge are all Claude by default, so a shared Claude bias can hide. `--judge-cmd` sends the truth check and the judge prompts to any command that reads a prompt on stdin and prints the answer:
+
+```
+skilltest --skill SKILL.md --judge-cmd "python my_gemini_judge.py"
+```
+
+The answers still come from `claude`. Your command runs through the shell, so only use commands you trust. Keep the same judge command when you compare skills.
+
+## License
+MIT, see `LICENSE`.

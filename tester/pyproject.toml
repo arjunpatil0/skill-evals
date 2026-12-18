@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skilltest"
+version = "0.1.0"
+description = "Does your AI thinking skill beat a plain prompt, or only look better to an AI judge?"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { file = "LICENSE" }
+dependencies = []
+authors = [{ name = "Arjun Patil" }]
+
+[project.urls]
+Homepage = "https://github.com/arjunpatil0/skill-evals"
+
+[project.scripts]
+skilltest = "skilltest:main"
+
+[tool.setuptools]
+packages = ["skilltest"]
+
+[tool.setuptools.package-data]
+skilltest = ["cases_public.json"]
