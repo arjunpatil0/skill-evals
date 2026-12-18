@@ -7,7 +7,7 @@ pip install ./tester        # from the skill-evals folder
 skilltest --skill path/to/SKILL.md --limit 2
 ```
 
-You need Python 3.8+ and the `claude` command (Claude Code), logged in. No API key, no other packages. `python -m skilltest` works too.
+You need Python 3.10+ and the `claude` command (Claude Code), logged in. No API key, no other packages. `python -m skilltest` works too.
 
 ## What it does
 For each plan in `cases_public.json` (5 real failures with the real cause sealed), it asks Claude three ways:
