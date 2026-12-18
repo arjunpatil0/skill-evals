@@ -1,0 +1,22 @@
+name: tester
+
+on:
+  push:
+    paths: ["tester/**", ".github/workflows/tester.yml"]
+  pull_request:
+    paths: ["tester/**", ".github/workflows/tester.yml"]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install ./tester
+      - run: python -m unittest discover -s tester/tests -v
+      - run: skilltest --selftest

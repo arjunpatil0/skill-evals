@@ -7,7 +7,7 @@ name = "skilltest"
 version = "0.1.0"
 description = "Does your AI thinking skill beat a plain prompt, or only look better to an AI judge?"
 readme = "README.md"
-requires-python = ">=3.8"
+requires-python = ">=3.9"
 license = { file = "LICENSE" }
 dependencies = []
 authors = [{ name = "Arjun Patil" }]

@@ -23,6 +23,20 @@ Then two checks:
 
 You get a table and a one-line verdict: **HELPS**, **LOOKS HELPFUL ONLY** (the judge likes it, the truth check doesn't), or **NO EFFECT FOUND**.
 
+## Example output
+A real run on one skill, 2 cases (`--limit 2`). Two cases only show the format. They say nothing reliable about the skill.
+
+```
+cases: 2 (max 6 points)
+real cause ranked first (points): plain 3, YOUR SKILL 0, long no-method 0
+words written: plain 894, YOUR SKILL 1157, long no-method 1231
+AI judge, skill vs plain: skill 1, plain 0 (flipped picks dropped, p=1.00)
+AI judge, skill vs long no-method: skill 1, long 0 (p=1.00)
+truth check, skill vs plain by case: skill better in 0, worse in 1
+VERDICT: LOOKS HELPFUL ONLY: the judge prefers it, but it does not rank the real cause higher than plain.
+With 2 cases only large effects show. Use cases with a known outcome you did not tell the model.
+```
+
 ## Read this before you trust it
 - Each case costs **8 calls** to your Claude usage. Use `--limit 2` first.
 - 5 cases only show large effects. Add your own plans: a JSON list of `{"id","plan","cause"}`, written **before** you know how the skill does, with the real cause of a failure you already know. Pass it with `--cases`.
