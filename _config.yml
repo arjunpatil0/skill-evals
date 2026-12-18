@@ -10,6 +10,6 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
 exclude:
-  - study
+  - study/
   - README.md
   - tester
