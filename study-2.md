@@ -2,6 +2,7 @@
 layout: default
 title: "Study 2: Do Skills Still Win on 20 New Plans?"
 description: "A follow-up on 20 new plans: AI judges still prefer three Claude Code skills 20 to 0 over a plain prompt, but the 'it's just length' story only half holds."
+permalink: /study-2/
 author: Arjun Patil
 lang: en
 image:
